@@ -1,0 +1,493 @@
+Discussion Name:
+Why does something exist rather than nothing?
+
+1. Question:
+Why does something exist instead of nothing? [1]
+
+  1.1. Thesis:
+  The question is too flawed to have (an) answer(s) to it but it can be rescoped or reframed in a logical way that makes it possible for it to get answered.
+
+    1.1.1. Pro:
+    The verb "exists" describes the context of the existent object - not the object itself. It doesn't make sense to say that "fundamental reality" exists within a more fundamental context, and therefore, "fundamental reality exists" fails to find a target to substantively describe. However, fundamental reality could be said to subsist [2] instead, which can avoid the pitfalls of the word "exist" and provide a more coherent path to explaining the nature of "something instead of nothing".
+
+      1.1.1.1. Con:
+      The use of the word "something" is only a remnant of human language – a more accurate phrasing that is less understood would be "Why is existence?". What is referred to is the ultimate context that "something" can refer to even though it's not really anything.
+
+      1.1.1.2. Con:
+      When it comes to the choice of the term exist versus subsist, it is not entirely clear what improvement or clarity using "subsist" or "bestehen" (Bestand) [3] would bring. There could be different types of "exist" and some may refer also to abstract / ideal subjects. For example, "exist" may be better understood and a novel word that only refers to this concept may be better.
+
+        1.1.1.2.1. Con:
+        The usage of "exist" may involve conceptual baggage rooted in a naive understanding of what it means for an object to exist within the universe, which may not apply to the universe itself and can lead to assuming superfluous requirements. "Subsist" can be used to refer to an object retaining a specific nature regardless of whether or not it is said to be "actual", or to exist, and this may be enough to account for the apparent existence of things.
+
+      1.1.1.3. Pro:
+      Using "subsist" instead of "exist" allows us to detach the original question from our naive understanding of existence, which is derived from causal concepts that seem to apply inside the universe, but which we have no reason to conclude apply outside of it. Then, an explanation for the existence of all things in the universe is that they are just features of an abstract universe, the subsistence of which is explained by its self-contained coherent nature.
+
+      1.1.1.4. Con:
+      Using the word subsist or bestehen requires that the abstract subject endures – however it could exist and then turn back [4] to nothingness as is the case with quantum fluctuations [5]. Existence is the better concept as it can be considered to be broader. It doesn't only refer to a subtype of existence that people know and usually refer to when using that word.
+
+        1.1.1.4.1. Con:
+        In an eternalist view of time [6], past and future are considered to exist as well as the present, and therefore quantum fluctuations do not come into or go out of existence, but exist at a specific position in spacetime, which as a whole does not change.
+
+    1.1.2. Con:
+    The question is phrased not for perfect accuracy but for communicating the conceptual semantics of the subject, thereby suboptimality or minor issues doesn't imply the question is intrinsically, deeply or characteristically flawed. A short, relatively easily-understood, grammatically correct sentence using common already-existing words is the best way to phrase this question.
+
+      1.1.2.1. Pro:
+      In-depth philosophical issues and nuances can be pointed out within the scope of a somewhat suboptimally or inaccurately phrased question that is more widely accessible and well-understood in the general broad sense.
+
+      1.1.2.2. Pro:
+      Accuracy and issues can be sorted out in claims beneath theses, mainly this thesis. Ultimately, conclusions in the sense of summaries could be built from the overall debate tree that considers such.
+
+    1.1.3. Pro:
+    According to metaphysical relationalism [7], reality is fundamentally relational; that is, the existence and nature of things are reducible to pure relations. If proposed as an explanation of origins, this could be seen as a relative of modal realism [8] with much less conceptual baggage, as it does not recognize a difference between any (real) world and that same world as a potential.
+
+      1.1.3.1. Pro:
+      If all facts of reality correspond to relations between things, then any facts there can be are modelable as arrows in a generalized concept of a directed graph [9]. In such a model, there is no way to embed the meaning of "X's existence is grounded in Y"; the grounding relation would reduce simply into "X is related to Y by a new class of relation". As a result, there are no relationalist facts about why anything exists; only facts about what things are (relationally).
+
+      1.1.3.2. Con:
+      This is not reframing the question or describing the tautological answer in way that is meaningful to the broader or reframed subject.
+
+      1.1.3.3. Con:
+      This is about the nature of reality, not why it exists in contrast to the counterfactual hypothetical absolute absense of anything or nothingness. The difference between any (real) world and the same world potential is not what this question is about.
+
+        1.1.3.3.1. Con:
+        It is absolutely related to the question, because if the mere potential of something had no being because there wasn't a reason giving it that being (an answer to the "why"), then there would be nothingness.
+
+          1.1.3.3.1.1. Con:
+          There is nothing that substantiates why relationalism or modal realism in particular would be useful for describing why mere potential has some being, especially in this context, assuming that doing so is a meaningful approach to the main question.
+
+            1.1.3.3.1.1.1. Con:
+            The properties of a potential or possibility are not themselves merely potential but already specified. In relationalism, those properties, which we might often call "things" or "objects" exist from the "perspective" of each other, which relationalism makes clear and states is the only kind of existence there can be.
+
+              1.1.3.3.1.1.1.1. Con:
+              This just shows how it's about something different than this question and offtopic.
+
+    1.1.4. Pro:
+    Human language is substantially limited [10] and one cannot presume human brains have evolved [11] in a way that makes it naturally possible for them to define, convey and delineate this question in a sufficiently precise and accurate way. One can't assume advanced extraterrestrials and/or AIs and/or any other kinds of non-human intelligences [12] and/or collective intelligences and/or future (post-)humans could phrase the question in such a way either, but it may be more likely or not unlikely.
+
+      1.1.4.1. Con:
+      A way to organize and structure thoughts about this question as well as enable collective intelligence, crowdsourcing, collaborative improving, and public scrutiny would help with that. Kialo is such a technical system.
+
+      1.1.4.2. Pro:
+      The concepts of Being (or something existing) and Nothing are two sides of the same coin. In that sense, nothing only makes sense in relation to something existing.
+
+    1.1.5. Pro:
+    None of the currently available answers are suitable and we cannot yet determine the answer to this question unless new information and methods of approach are invented or discovered.
+
+      1.1.5.1. Pro:
+      The thesis of the question being poorly phrased is one possible interpretation of this. If we’re asking the wrong question or ask the question in the wrong way then we’re not likely to get any good answer. However it could also be the case that we are asking a good question but just lack the sufficient ability and information to answer it.
+
+        1.1.5.1.1. Con:
+        This itself is not an answer/approach to answering this question.
+
+      1.1.5.2. Con:
+      That we can't determine the answer is not a good approach to addressing this question. It's not even trying and doesn't reframe the question or add anything else that is constructive. None of the other branches except likely the one about God do imply or claim that the answer is known or that it can be determined.
+
+        1.1.5.2.1. Con:
+        It is not intended to reframe the question as reframing the question is one possible way to try to solve the lack of answers not the other way around. The perspective this provides differs in the fact that it also allows for the question to be acceptable but the answer to be wrong. Categorically this supersedes the thesis it was placed under and the order of the flow of argumentation should be reversed
+
+          1.1.5.2.1.1. Con:
+          Pointing out that we don't know is not a constructive approach when the other claims don't claim so and doesn't add anything.
+
+      1.1.5.3. Con:
+      This is basically just calling for not debating or thinking about this subject.
+
+        1.1.5.3.1. Con:
+        It explicitly states we need to look for new information and methods of approach. Debating and thinking about this subject are two ways to find new information and methods of approach. You’re literally stating the exact opposite of the claim
+
+          1.1.5.3.1.1. Con:
+          Exactly this is what this debate and especially is this branch is also about. Just raising that current information and approaches may not suffice is not itself another approach or pointing at any particular area where information is or may be missing or explaining why it would be missing.
+
+    1.1.6. Con:
+    As Derek Parfit has argued [13], Why does the Universe exist entails two separate questions: "First, why is there a Universe at all? It might have been true that nothing ever existed: no living beings, no stars, no atoms, not even space or time […] Second, why does this Universe exist? […] why is the Universe as it is?".
+
+    1.1.7. Pro:
+    According to Bertrand Russell [14] and others, existence of something is a "brute fact [15]" that cannot be explained in terms of a deeper, more "fundamental" way. Russell said, "I should say that the universe is just there, and that's all [16]." The more meaningful question thus may be substantially different.
+
+      1.1.7.1. Pro:
+      If existence of something always was or simply is an as or more natural state than nothingness [17], the questions of interest may be entirely different or require substantial modification of the question.
+
+    1.1.8. Pro:
+    For example, a better question or variant of it would [18]" be asking why non-existence or 'nothingness' is (or was) impossible".
+
+      1.1.8.1. Con:
+      This can be a subject or aspect of the broader question and therefore wouldn't be an improvement over the original phrasing but make it more narrow and include more assumptions.
+
+      1.1.8.2. Pro:
+      'Nothing' does not exist outside out of language/imagination.
+
+        1.1.8.2.1. Pro:
+        The idea of space being 'nothing' is flawed. There is always an object and/or observer to relate to the space.
+
+          1.1.8.2.1.1. Con:
+          Space is not the nothing referred to here which refers to absolute nothing/absence that also precludes empty space, empty spacetime [19] or anything else.
+
+        1.1.8.2.2. Con:
+        If something can be expressed or described inside our language/imagination then there is some form of existence to said something.
+
+        1.1.8.2.3. Pro:
+        The absence of something is not 'nothing'- The absence of something is rather no current quantifiable of this 'something'.
+
+    1.1.9. Pro:
+    The popular culture trope of 42 [20] as an answer [21] to the ultimate question(s) alludes to that we would not understand the answer to such a question in the way we phrase it and/or would not phrase it sufficiently well.
+
+      1.1.9.1. Con:
+      The question there is more about why the (our) Universe exists [22], partly in terms of a potential purpose of it which is different from this question. The result "42" also alludes to that the purpose could be mundane such as if the Universe has a [23] purpose [24] but it is not adding meaning – and is a quite unexpected/surprising one – as would be the case if Earth or the Universe was a simulation for weather prediction for aliens living in a Universe of equivalent physical laws.
+
+    1.1.10. Con:
+    The question has been asked since at least [25] the ancient Greek Parmenides [26] who lived ca. 2500 years ago and phrased in many ways ever since, with no better variant of it that keeps the spirit of the question being known.
+
+      1.1.10.1. Pro:
+      That the question has not been successfully altered in general or among thinkers who engaged with this question throughout this long time indicates that it is reasonable and phrased fairly well.
+
+      1.1.10.2. Pro:
+      Multiple other major philosophers have not only thought extensively and written about this question, but also pointed out its validity and importance [27]: Leibniz called it "the first question that should rightly be asked", and Heidegger called it "the fundamental question of metaphysics" as well as "‘the first of all questions".
+
+    1.1.11. Con:
+    The question is reasonable, comprehensible, and meaningful even if the answer is too difficult or simple for us to understand and even if there are associated questions that some would consider more meaningful.
+
+      1.1.11.1. Pro:
+      The shape of the question is also used by the largest modern media releases on this subject or in general by large-audience media outlets, such as and especially CloserToTruth [28] that is accessible online and on public media stations like PBS.
+
+      1.1.11.2. Pro:
+      A Google/DuckDuckGo Web search engine query for "why something rather than nothing" or similar shows many people have asked this question or made it the subject of news outlet articles, philosophical articles, essays, reddit threads, Q&A website questions, videos, and so on.
+
+  1.2. Thesis:
+  God.
+
+    1.2.1. Pro:
+    According to the [29] kalam cosmological argument [30], since whatever begins to exist has a cause, there must exist a transcendent cause of the universe, which could be God.
+
+      1.2.1.1. Con:
+      The argument is self-contradicting since God must therefore also have a cause, implying this approach doesn't solve or answer anything.
+
+      1.2.1.2. Con:
+      There is no reason why such a essentially naturalist type of God would match the major theist or even polytheist conceptions of a God even when only considering key aspects or attributes and not all the details of religious texts like the Bible.
+
+    1.2.2. Pro:
+    The explanation of a God provides additional explanatory power for other features [31] of the universe, like the order of the universe.
+
+      1.2.2.1. Con:
+      This does not relate to the question and is more narrowly about a) the form of b) our Universe while the question is about c) existence of anything in contrast to nothingness.
+
+      1.2.2.2. Con:
+      Natural forces, dynamics and laws can be the driver(s) of order in the Universe. Science and cosmology show and indicate [32] that they are, while nothing tangible points to a well-defined God that is not effectively natural forces, dynamics and laws but 'supernatural' as the common use of the term may require.
+
+    1.2.3. Con:
+    God is [33] not sufficiently defined [34]. It is unclear what it refers to and concepts of the last millennia so far turn out to be quite unreasonable.
+
+      1.2.3.1. Pro:
+      -> See discussion #3491: The God of classical monotheism (omniscient, omnipotent, and omnibenevolent mind) exists.
+
+      1.2.3.2. Pro:
+      -> See discussion #2629: God [35] exists.
+
+      1.2.3.3. Pro:
+      Using other terms is simply more precise and makes it clearer what is meant, allowing concepts and ideas to be communicated and thought about – mainly in the context of cosmology, astrophysics and metaphysics.
+
+      1.2.3.4. Pro:
+      We don't know yet, and maybe we'll never know, but at the very least our need for a "God" or any other supernatural explanation decreases in proportion to our accumulation of understanding.
+
+      1.2.3.5. Con:
+      God is sufficiently defined. Most philosophers of religion today accept definitions commensurate with perfect being theology. Alvin Plantinga, for example, defines God as a maximally great being. According to a weak version of the Principle of Sufficient Reason, everything that exists has an explanation of its existence. This includes God. The explanation for the existence of God lies in his metaphysical necessity. Thus, something exists (and not nothing) due to metaphysical necessity.
+
+    1.2.4. Con:
+    God or any similar concept isn't nothing; the issue is why anything [36], like God(s), exists.
+
+      1.2.4.1. Pro:
+      If God is said to cause the Universe, what caused God remains unexplained, but if God "just is" or "always existed" that is also applicable to the Universe, math, or natural forces, leaving the question unanswered.
+
+      1.2.4.2. Pro:
+      The idea of God is the opposite of nothingness, since God might have always been there.
+
+      1.2.4.3. Pro:
+      Philosopher Roy Sorensen clarifies [37] that if we answer 'There is something because the Universal Designer wanted there to be something', "then our explanation [already presupposes, assumes, ignores or] takes for granted the existence of the Universal Designer".
+
+      1.2.4.4. Pro:
+      God can't be the explanation to "something", since that refers to anything that is not nothing. God would not be nothing.
+
+        1.2.4.4.1. Pro:
+        "Nothing" refers to (total) absence or nonexistence as in "North of the north pole". God would not be nothing. Thus, it can't be the explanation. "Something" does not refer to any "thing" as the word suggests, but only to (NOT [38] nothing) – the negation of nothingness in the sense of total absence (there is nothing north of the north pole applied to totality).
+
+        1.2.4.4.2. Pro:
+        If God was nothing, he would not exist which means that, by definition, he/it can't be the explanation.
+
+        1.2.4.4.3. Pro:
+        As specified in the question "something" in this debate refers 'anything that is not nothing' such as empty space, God, quantum fluctuations, mathematical laws/maths/numbers, physical laws, time, the Universe or multiverse, the Big Bang, any principles of causality, any kind of changes, any principles of logic, or any kind of consciousness – all of these can be contrasted to hypothetical complete nothingness (where neither nothing exists nor anything else).
+
+  1.3. Thesis:
+  There is no reason for why 'nothingness' would be more likely, more to be expected, or a more natural state in contrast to something. Existence itself or the potential for existentials necessarily always was.
+
+    1.3.1. Con:
+    If we understand 'nothingness' as the void of empty space [39], then it is more likely that they would be more 'nothingness' in contrast to something.
+
+      1.3.1.1. Pro:
+      In science, nothingness can be understood as the ideal lowest-energy state possible for spacetime [40].
+
+        1.3.1.1.1. Con:
+        This only relates to a relative or embedded nothingness, not absolute nothingness. For example, nothingness, may be the ideal lowest-energy state possible within something like empty space or in the form of constant self-annihilation of quantum foam. These two examples are not absolute absence, which is what this question is about. Empty spacetime is not nothing. In science nothingness isn't understood or defined this way.
+
+      1.3.1.2. Con:
+      Void(s) of empty space(s) are not nothing and the speculations about likelihood, possibility, or implications of empty space (or something similar) are unfounded. For example, it only reasons backwards from subtracting elements from the current reality until nothing is left for hypothetical conceptual construct.
+
+    1.3.2. Pro:
+    Potential explanations for why permanent total nothingness would be expected instead of something are missing and/or not convincing. The natural default of fundamental reality is existence. There never was nothingness. Nothingness is impossible.
+
+      1.3.2.1. Pro:
+      It is an ontological impossibility for there to be nothing; therefore, there must be something.
+
+      1.3.2.2. Pro:
+      Many thinkers have argued that [41] nothing is not an ontological possibility.
+
+        1.3.2.2.1. Con:
+        That does not imply it is not a reasonable hypothetical to consider/use at all or for this particular metaphysical question.
+
+      1.3.2.3. Pro:
+      The more interesting or appropriate question in this regard may be how from something over nothing our Universe came into existence [42] – or any world at all (e.g. the first 'world' or complexity more broadly).
+
+    1.3.3. Pro:
+    That nothingness is not a given to be the natural state means that the existence of something is a fundamental potential that could come into actual existence. Hence, something necessarily exists: at least the abstract potential for some existence.
+
+      1.3.3.1. Pro:
+      An approach for taking this concept further toward an explanation is that the bare minimum could come to existence and hypothetically vanish back to nothing-but-abstract-potential. Such flickering may give rise to more.
+
+        1.3.3.1.1. Pro:
+        A very simple solution explanation would likely be needed to answer the fundamental question which asks for an explanation [43] – this could be a framework that is straightforward, minimal, and simple. Complex explanations wouldn't be complex if they didn't imply the existence of various subjects and thus can't explain why these subjects exist.
+
+        1.3.3.1.2. Pro:
+        The flickering would not occur in linear time but could be 'in parallel', which may be a framework to approach explaining how the first moment or prototime came to be. It could be thought of as the sum of, interactions between, or combination of such one-dimensional potentials.
+
+    1.3.4. Con:
+    Naively, the existence of "something" seems to require justification, whereas "nothingness" does not entail the existence of anything that would require such a justification. This is half the reason why the topic is so enigmatic and draws so much interest from philosophers.
+
+      1.3.4.1. Con:
+      Hypothetical counterfactual nothingness would also require explanation, it is just less reasonable to consider it since there obviously is something. It only seems that the existence of anything requires more of an explanation than absolute absence.
+
+    1.3.5. Pro:
+    If time has a start, there was no 'before' there was something – something [44] always existed.
+
+      1.3.5.1. Con:
+      That may contribute to how one could think about the question and potential approaches to answer them but doesn't itself contribute to answering why that something always existed.
+
+      1.3.5.2. Pro:
+      According to the Big Bang theory, there was a beginning of time (t = 0).
+
+        1.3.5.2.1. Pro:
+        According to the Hartle–Hawking state [45] hypothesis, intra-Big Bang there is only space and no time and the universe, and time itself, had a beginning in the Big Bang.
+
+          1.3.5.2.1.1. Pro:
+          Hawking proposed that when modelled with so-called 'imaginary time' [46], the singularity can be removed [47] from the Big Bang model and that "well-defined" mathematical imaginary time could help explain the earliest stage. A description of it [48] is that "Imaginary time would be perpendicular to [time as in our concept of time] allowing for many things to happen at once".
+
+      1.3.5.3. Pro:
+      It is a necessity that there is real, actual or physical finite past because infinity is only a potential but not a physical reality. There is the potential to count numbers for an infinite time but such can't ever be achieved in physical reality.
+
+    1.3.6. Pro:
+    If time does not have a start, which would contradict current thinking and major theories, nothing never existed because time, pre-time, prototime or some other pendant was always running.
+
+      1.3.6.1. Con:
+      This would not explain why time was always running.
+
+      1.3.6.2. Con:
+      The nature of time requires that something else or underneath time exists because otherwise there is no change in time: something such as entropy has to change to enable time to exist. It is not explained why that and/or time would exist.
+
+      1.3.6.3. Pro:
+      One hypothesis in which there is no beginning is what has been described as the idea of a Rainbow Universe [49].
+
+      1.3.6.4. Pro:
+      Time-symmetric hypotheses interpretations of quantum mechanics [50] may involve retrocausality [51] by which the future has effects on its past or time or reality is somewhat circular or holistic (as in 'coherent history') in nature.
+
+      1.3.6.5. Pro:
+      Some cyclic hypotheses may possibly involve infinite cycles [52] of which some may reach into an infinite past from the human perspective.
+
+      1.3.6.6. Pro:
+      The nature of time may have been different but still have a nature for which the term 'time' sufficiently applies or which could be used in this context for e.g. a preliminary understanding.
+
+        1.3.6.6.1. Pro:
+        Time may have been running orthogonally to our universe's time or conventional time via variations in e.g. spontaneously arising universes/actualities and/or this process of potentials becoming actualities that each contain time.
+
+      1.3.6.7. Pro:
+      With closed timelike curves [53], spacetimes may return to their starting points.
+
+    1.3.7. Pro:
+    Nothingness can only exist in terms of ideas, as a thought experiment but nothingness cannot exist. This question is a problem of categories and has almost nothing to do with reality.
+
+      1.3.7.1. Pro:
+      In order to postulate nothing as the absence of matter and energy, one must be conscious. If consciousness did not exist, the existence of something would not be in question. The question would be a moot point. So even if nothing existed outside of consciousness, there certainly would be a "something": Consciousness.
+
+      1.3.7.2. Con:
+      It's a fact that something exists but it's still a valid question why there is not nothing even when such is only hypothetical.
+
+    1.3.8. Pro:
+    Nothing is the void or the field upon which something is created. Existence cannot not exist, by definition. Both the field (nothing) and something exist as energy potentials at the same time. Your body has void spaces,. without which you could not exist.
+
+    1.3.9. Pro:
+    Philosopher Brian Leftow [54] has concluded [55] that the question cannot have a causal [56] explanation (as any cause must itself have a cause) or a contingent [57] explanation (as the factors giving the contingency must pre-exist), and that if there is an answer it must be something that exists necessarily (i.e., something that just exists, rather than is caused).
+
+    1.3.10. Pro:
+    Various types of natural states of necessary existence have been proposed.
+
+      1.3.10.1. Con:
+      They don't explain why exactly these necessarily exist and don't really or meaningfully answer the question which also refers to any subjects of necessary existence with the colloquial "something".
+
+      1.3.10.2. Con:
+      Strickland notes [58] that "it is not clear why we should think that there had to be gravity, or the quantum vacuum, or strings, or even a universe at all. It seems entirely possible that instead of these things there could have been absolutely nothing."
+
+      1.3.10.3. Pro:
+      In the mathematical universe hypothesis [59], the physical universe is not "described" by mathematics, but "is" a mathematical structure which equals physical existence. According to the Max Tegmark, all structures that exist mathematically exist physically as well.
+
+        1.3.10.3.1. Con:
+        Mathematics describes relations, not specifics. 2+2=4 is a possible relation between any specifics, but doesn’t describe actual specifics and can’t account for them.
+
+        1.3.10.3.2. Pro:
+        He proposes that all possible mathematical structures exist(ed), where our universe is one of them. He states time and space exist within mathematical structures, not the other way around [60]. It is impossible for mathematical structures not to exist and they are timeless – mathematics is universal and have no choice but to exist while impossible mathematics do not start to exist and diminish or similar, but are simply impossible.
+
+      1.3.10.4. Pro:
+      Some hypotheses may suggest quantum physics or associated physics necessarily exist and spontaneously cause actual existence. In quantum cosmology [61], wave function(s) may be fundamental. Physicists Stephen Hawking [62], Lawrence Krauss [63], authors of this study [64] and others seem to support such notions.
+
+        1.3.10.4.1. Con:
+        By "nothing", they mean a universe equipped with quantum physical laws and containing metastable false vacuum everywhere, and by "something", they mean an entropic bubble of spacetime like ours that emerged in a particular region of it, but the hypothesis does not attempt to explain the existence of that universe, and so cannot address the fundamental question of metaphysics.
+
+        1.3.10.4.2. Pro:
+        -> See 1.3.5.2.1.
+
+    1.3.11. Pro:
+    Nothing would be a logically impossible state to maintain. The absence of all things would mean there is an absence of any physical constraints. There would be no laws preventing some “thing” from immediately manifesting itself.
+
+      1.3.11.1. Con:
+      In order for "physical constraints" to make sense, there would have to be something physical there that could possibly be constrained to begin with, and since the initial assumption is that there is no such thing, this argument is nonsense.
+
+      1.3.11.2. Pro:
+      Modal realism [65] states that all possible worlds are real in the same way as the actual world (our world). This can be interpreted to mean that possibility alone entails a form of existence like ours, which renders nothingness impossible as long as there is at least one possibility.
+
+        1.3.11.2.1. Con:
+        This already presupposes worlds and is only about the quality of their existence or whether or not they are real.
+
+          1.3.11.2.1.1. Con:
+          It does not presuppose anything; it allows for anything that's possible. "World" is simply a way of making reference to a collection of facts that are simultaneously true.
+
+            1.3.11.2.1.1.1. Con:
+            If something states that "all possible worlds are real as …" then it already presupposes "possible worlds" or "real worlds" no matter how one tries to sidestep this fact and does not address the question of why anything is.
+
+              1.3.11.2.1.1.1.1. Con:
+              It does not presuppose them, it is the claim that they exist. To presuppose is to treat it as if it's true before making another claim. In this case, it is the claim. And it does address why anything is because it provides a stepping stone connecting the hypothetical nothingness with the observed something, by removing a requirement for its reality (namely, the requirement that it has to be actual - presumably for some reason - and not just possible).
+
+                1.3.11.2.1.1.1.1.1. Con:
+                If so it doesn't address why they exist. Why this potential exist, giving it another name or changing how one approaches their nature does essentially nothing in regards to explaining why the potential, no matter the nature or realness of it, is.
+
+                  1.3.11.2.1.1.1.1.1.1. Con:
+                  The nature of a hypothetical thing is the only way to approach the problem of how it is possible without presupposing some kind of entity or principle that "decides" that it's possible. Afterwards, it is not clear that there is a difference between a possible thing and the actual thing.
+
+                    1.3.11.2.1.1.1.1.1.1.1. Con:
+                    It may be relevant to some potential approach that is not offtopic but addresses the question – however, it itself doesn't.
+
+                1.3.11.2.1.1.1.1.2. Con:
+                Modal realism does not connect the hypothetical nothingness with the observed something. Nothing substantiates that it would do so. "Possible worlds [66]" in modal realism refers to parallel worlds or possible worlds after things began, especially worlds like ours but different but not initial possibility of existence itself or anything similar.
+
+                  1.3.11.2.1.1.1.1.2.1. Con:
+                  This argument takes one interpretation of "possible worlds" (from a set of various pre-formulated definitions) and tries to force it when another definition is already given in context. As such, it is a straw man argument.
+
+                    1.3.11.2.1.1.1.1.2.1.1. Con:
+                    No other definition of "possible worlds" is given in context. This claim is objectively false.
+
+                1.3.11.2.1.1.1.1.3. Con:
+                Stalnaker has pointed out [67] that a way things could have been is not itself a world, but rather a property that such a world can have. It is besides the question.
+
+                  1.3.11.2.1.1.1.1.3.1. Con:
+                  This merely addresses one definition of "possible worlds" that is not related to the question.
+
+        1.3.11.2.2. Pro:
+        One definition of "possible world" that allows this claim to address the main question is: a hypothetical complete state of affairs, independent of any others, which is not impossible. "Impossible" can be defined by various means such as being internally inconsistent, incompletely-defined or metaphysically dependent on such things. This can answer the main question where other definitions do not allow because it is about ANY state of affairs, and not merely alternative histories.
+
+      1.3.11.3. Con:
+      There would also be no mechanism that could manifest something from nothing.
+
+    1.3.12. Pro:
+    They are both equally likely; we're just able to have this conversation because we ended up on the path where we exist. It is what it is, because if it wasn't...
+
+      1.3.12.1. Con:
+      If there was something that gave it equal likelihood then there would already be something.
+
+      1.3.12.2. Con:
+      The anthropic principle [68] does not explain how and why it came to be or why e.g. these possibilities would exist.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Why_is_there_anything_at_all?
+[2] https://plato.stanford.edu/entries/possible-objects/#SubVsExi
+"Meinong distinguishes two ontological notions: subsistence and existence. Subsistence is a broad ontological category, encompassing both concrete objects and abstract objects. Concrete objects are said to exist and subsist. Abstract objects are said not to exist but to subsist. [...] For Meinong, the nature of an object does not depend on its being actual. This seems to give objects reality that is independent of actuality."
+[3] https://www.spektrum.de/lexikon/philosophie/gegenstandstheorie/770
+[4] https://www.kialo.com/that-nothingness-is-not-a-given-to-be-the-natural-state-means-that-the-existence-of-something-is-a-fundamental-potential-63748.22
+[5] https://en.wikipedia.org/wiki/Quantum_fluctuation
+[6] https://en.wikipedia.org/wiki/Eternalism_\(philosophy_of_time\)
+"In the philosophy of space and time, eternalism is an approach to the ontological nature of time, which takes the view that all existence in time is equally real, as opposed to presentism or the growing block universe theory of time, in which at least the future is not the same as any other time."
+[7] https://en.wikipedia.org/wiki/Relationalism#Relationalism_\(philosophical_theory\)
+[8] https://en.wikipedia.org/wiki/Modal_realism
+[9] https://en.wikipedia.org/wiki/Directed_graph
+[10] https://en.wikipedia.org/wiki/Linguistic_relativity
+[11] https://en.wikipedia.org/wiki/Evolution_of_the_brain
+[12] https://en.wikipedia.org/wiki/Human_intelligence#Non-human_intelligence
+[13] https://www.sfu.ca/~rpyke/cafe/parfit.pdf
+[14] https://en.wikipedia.org/wiki/Bertrand_Russell
+[15] https://en.wikipedia.org/wiki/Brute_fact
+[16] http://www.scandalon.co.uk/philosophy/cosmological_radio.htm
+[17] https://www.kialo.com/there-is-no-reason-for-why-nothingness-would-be-more-likely-more-to-be-expected-or-a-more-natural-state-in-contrast-to-63748.6
+[18] https://en.wikipedia.org/wiki/Why_there_is_anything_at_all#Non-existence
+[19] https://en.wikipedia.org/wiki/Spacetime
+[20] https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker%27s_Guide_to_the_Galaxy#The_Answer_to_the_Ultimate_Question_of_Life,_the_Universe,_and_Everything_is_42
+[21] https://simple.wikipedia.org/wiki/42_\(answer\)
+[22] https://www.kialo.com/how-did-our-universe-start-to-exist-63772
+[23] https://en.wikipedia.org/wiki/Meaning_of_life
+[24] https://academic.oup.com/book/47090?login=false
+"Why? The Purpose of the Universe
+[…] 
+Through an exploration of contemporary cosmology, as well as cutting-edge philosophical research on the nature of consciousness, Goff argues for cosmic purpose: the idea that the universe is directed towards certain goals, such as the emergence of intelligent life. However, in contrast to religious thinkers, Goff argues that the Omni-God (defined as all-knowing, all-powerful, and perfectly good) is a bad explanation of cosmic purpose. Instead, we explore a range of alternative possibilities for accounting for cosmic purpose. Perhaps our universe was created by an evil or morally indifferent designer, or a designer with limited abilities. Perhaps we live in a computer simulation."
+[25] https://en.wikisource.org/wiki/Fragments_of_Parmenides
+"I shall not let thee say nor think that it came from what is not; for it can neither be thought nor uttered that anything is not. And, if it came from nothing, what need could have made it arise later rather than sooner?
+[…]
+Or how could it come into being?"
+[26] https://en.wikipedia.org/wiki/Parmenides
+[27] https://philosophy.acadiau.ca/tl_files/sites/philosophy/resources/documents/Maitzen_SAWTA.pdf
+[28] https://closertotruth.com/playlist/why-is-there-something-rather-than-nothing-part-1/
+"Why is There 'Something' Rather Than 'Nothing'? [playlist – see the video titles]"
+[29] https://www.kialo.com/the-kalam-cosmological-argument-demonstrates-the-universe-requires-a-cause-and-the-best-candidate-for-this-cause-is-god-2629.7648
+[30] https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Craig_KalamCosmologicalArgument.pdf
+[31] https://www.str.org/w/why-would-god-be-the-best-explanation-for-the-existence-of-the-universe
+[32] https://en.wikipedia.org/wiki/Chronology_of_the_universe
+[33] https://www.atheistalliance.org/blog/why-is-there-something-rather-than-nothing/
+"Doesn’t it make more sense that a universe came first, and minds are things that evolve in universes? If you ask what or who created the universe and you answer “god”, there is then the problem of who or what created “god”. How could you have access to that knowledge and reliably demonstrate this being’s existence and nature? Which god? Could “god” be an unconscious force, the sum total of the universe, or just advanced alien life? Could god be mortal and dead now? Could there be an afterlife and no god and vice versa? Don’t omnipotence and omniscience conflict logically? Doesn’t god explain complexity with more complexity, a mystery with a bigger mystery? Isn’t this a non-explanation which merely shifts all the same questions from the universe to “god”?"
+[34] https://www.kialo.com/what-is-god-30906
+[35] https://en.wikipedia.org/wiki/Classical_theism
+[36] https://www.sfu.ca/~rpyke/cafe/parfit.pdf
+"There could not be a causal explanation of why the Universe exists, why there are any laws of nature, or why these laws are as they are. Nor would it make a difference if there is a God, who caused the rest of the Universe to exist. There could not be a causal explanation of why God exists."
+[37] https://plato.stanford.edu/entries/nothingness/#TheExpFraForQue
+[38] https://en.wikipedia.org/wiki/Negation
+[39] https://bigthink.com/starts-with-a-bang/4-meanings-nothing/
+[40] https://www.forbes.com/sites/startswithabang/2020/05/01/the-four-different-meanings-of-nothing-to-a-scientist/?sh=6e3e374a6394
+[41] https://en.wikipedia.org/wiki/Why_there_is_anything_at_all#Argument_that_%22nothing%22_is_impossible
+[42] https://www.kialo.com/how-did-our-universe-come-into-existence-63772
+[43] https://en.wikipedia.org/wiki/Explanation
+[44] https://www.atheistalliance.org/blog/why-is-there-something-rather-than-nothing/
+"You will inevitably hear: “God always existed.” Well, why can’t the universe be the thing that’s always existed? It’s simpler than a god with much clearer and greater evidence for its existence. The Big Bang Theory tells us that the universe used to be very small, not that the universe started there from nothing. It could have always existed like that. Matter and energy are interchangeable, and energy could be eternal, as well could be the quantum foam. We could go through cycles of eternal expansions and collapses per a lot of Eastern mythological ideas. Or, it could have been a phase transition from another universe. Our universe could have been a quantum fluctuation birthed from another universe that’s part of an eternal multiverse."
+[45] https://en.wikipedia.org/wiki/Hartle%E2%80%93Hawking_state
+[46] https://en.wikipedia.org/wiki/Imaginary_time#Application_to_cosmology
+[47] https://www.bbc.co.uk/programmes/p00bfv8x
+[48] https://owlcation.com/stem/What-Is-Imaginary-Time
+[49] https://www.scientificamerican.com/article/rainbow-gravity-universe-beginning/
+[50] https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics#Time-symmetric_theories
+[51] https://en.wikipedia.org/wiki/Retrocausality#Quantum_physics
+[52] https://en.wikipedia.org/wiki/Cyclic_model
+[53] https://en.wikipedia.org/wiki/Closed_timelike_curve
+[54] https://en.wikipedia.org/wiki/Brian_Leftow
+[55] https://www.kialo.com/philosopher-brian-leftow-has-concluded-that-the-question-cannot-have-a-causal-explanation-as-any-cause-must-itself-have-63748.41?path=63748.0~63748.7_63748.41&active=_63748.41&action=comments
+"Philosopher Brian Leftow has argued that the question cannot have a causal explanation (as any cause must itself have a cause) or a contingent explanation (as the factors giving the contingency must pre-exist), and that if there is an answer it must be something that exists necessarily."
+[56] https://en.wikipedia.org/wiki/Causal
+[57] https://en.wikipedia.org/wiki/Contingency_\(philosophy\)
+[58] https://theconversation.com/answering-the-biggest-question-of-all-why-is-there-something-rather-than-nothing-65865
+[59] https://en.wikipedia.org/wiki/Mathematical_universe_hypothesis
+[60] https://space.mit.edu/home/tegmark/crazy.html
+[61] https://en.wikipedia.org/wiki/Quantum_cosmology
+[62] https://en.wikipedia.org/wiki/The_Grand_Design_\(book\)
+[63] https://en.wikipedia.org/wiki/A_Universe_from_Nothing
+[64] https://doi.org/10.1103%2FPhysRevD.89.083510
+[65] https://en.wikipedia.org/wiki/Modal_realism
+[66] https://en.wikipedia.org/wiki/Possible_world
+[67] https://doi.org/10.2307%2F2214477
+[68] https://en.wikipedia.org/wiki/Anthropic_principle

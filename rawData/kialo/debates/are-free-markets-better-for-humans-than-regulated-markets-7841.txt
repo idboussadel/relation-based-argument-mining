@@ -1,0 +1,664 @@
+Discussion Name:
+Are free markets better for humans than regulated markets?
+
+1. Thesis:
+Free markets are better than regulated markets.
+
+  1.1. Con:
+  Free markets, unlike regulated markets, generate monopolies.
+
+    1.1.1. Pro:
+    Regulated markets protect and empower small businesses [1], rather than large corporations that could evolve into monopolies.
+
+      1.1.1.1. Pro:
+      Free markets give more power to big players and create a higher entry barrier for small businesses.
+
+        1.1.1.1.1. Pro:
+        Without regulations, it is very hard for a small company to successfully compete against a large corporation. Regulations are needed to level the playing field [2], so the best can rise to the top.
+
+        1.1.1.1.2. Con:
+        Regulated markets are more likely to create laws against newer and better ideas/products that foster competition so as to protect the interests of an already existing business.
+
+          1.1.1.1.2.1. Con:
+          Free markets are more likely to promote innovation that correlates with the financial benefits of corporate CEOs.
+
+      1.1.1.2. Con:
+      Even well-meaning regulations create added costs to doing business [3] that affect small businesses more than corporations, meaning that regulations solidify large corporations' positions in the market.
+
+        1.1.1.2.1. Pro:
+        Unlike large corporation, small companies might not have the financial reserves available to adjust when new regulations are enacted.
+
+    1.1.2. Con:
+    A monopoly [4], defined as a single person or enterprise being the only supplier of a good or service, is not inherently a bad thing if the monopolist is the most efficient producer of that good or service.
+
+      1.1.2.1. Con:
+      A monopoly could be the most efficient at a given moment, but it will lack the incentive to continue to innovate [5] or find new methods of greater efficiency.
+
+        1.1.2.1.1. Con:
+        Many monopolies have responsibly invested in R&D that has resulted in world changing inventions [6].
+
+      1.1.2.2. Pro:
+      A monopoly would operate at a maximum economy of scale [7], which improves efficiency.
+
+        1.1.2.2.1. Con:
+        Economies of scale alone are not sufficient [8] to result in maximum efficiency.
+
+    1.1.3. Con:
+    Public bodies and nationalised industries are monopolies in and of themselves, meaning the government creates monopolies.
+
+      1.1.3.1. Con:
+      The fact that the government can be a monopoly does not support that only the government creates monopolies.
+
+        1.1.3.1.1. Pro:
+        The question is not whether governments can create monopolies, but whether monopolies are more common under a regulated or free market system.
+
+      1.1.3.2. Con:
+      Government monopolies are not necessarily a bad thing, when their primary goal is not to maximise shareholder capital but rather to maximise citizens' living standards.
+
+        1.1.3.2.1. Con:
+        Monopolies are always bad, because they are the opposite of competitiveness [9] which is unquestionably a good thing.
+
+        1.1.3.2.2. Con:
+        Per the Iron Law of Bureaucracy [10], the goal of organisations tends to be the persistence of that organisation; so governments' primary goal is not to maximise citizens' living standards.
+
+          1.1.3.2.2.1. Con:
+          This law was created by a science fiction writer [11]. It is not necessarily a valid argument about all bureaucracies.
+
+      1.1.3.3. Pro:
+      Government have the power to introduce regulation that prohibits any businesses from competing with a nationalised company [12].
+
+        1.1.3.3.1. Con:
+        Under a regulated economy in which private business still has control over the flow of goods and services, the government cannot by definition [13] be a monopoly.
+
+          1.1.3.3.1.1. Con:
+          Governments claim the monopoly on violence [14]. This extends to the government having the monopoly on providing security and courts in most cases. Therefore, governments are by definition a monopoly.
+
+            1.1.3.3.1.1.1. Con:
+            A monopoly on violence is not the same as a monopoly on security, as the existence of many private security firms [15] attests to.
+
+    1.1.4. Pro:
+    Under a global free market, the natural trend is towards corporatism [16]. As this trend accelerates, corporations become more and more powerful and thus establish monopolies.
+
+      1.1.4.1. Con:
+      In a truly free market, natural competition will arise to level out the domination of monopolies.
+
+        1.1.4.1.1. Con:
+        Regulation and taxation of the rich can make the markets more free, because then small business can have a better chance.
+
+        1.1.4.1.2. Con:
+        For a market to be 'truly free,' regulation may be needed when a monopolist stamps out competition early on and has exorbitant access to policymakers.
+
+      1.1.4.2. Pro:
+      Unless governments intervene to oppose collusion, companies can buy their way towards an unfair market advantage that creates monopolistic economies.
+
+        1.1.4.2.1. Pro:
+        Monopolies that already exist have built out the wealth to buy out any local competition.
+
+    1.1.5. Pro:
+    Historically, monopolies have been more common under a free market.
+
+      1.1.5.1. Con:
+      Historical examples are not relevant to today, as the modern economy is more digitized and interconnected than at any point in the past.
+
+        1.1.5.1.1. Con:
+        There are monopolistic tendencies [17] for companies in the cyber realm, just as there are in traditional sectors.
+
+      1.1.5.2. Pro:
+      During the Gilded Age [18] of US history, where there were very few regulations of any sort, monopolies were quite common.
+
+        1.1.5.2.1. Con:
+        The Gilded Age was also a period of rapid economic growth, which doubled the per capita income [19], indicating that organically formed monopolies (as opposed to monopolies imposed by regulations) could be beneficial for overall living standards.
+
+        1.1.5.2.2. Con:
+        An alternative explanation for monopolies formed during the Gilded Age could be the rapid technological advances [20] that took place at the time, enabling companies that first entered a particular market to establish a monopoly until competitors started to emerge.
+
+  1.2. Con:
+  Regulated markets provide more non-economic social benefits than free markets.
+
+    1.2.1. Con:
+    Free markets lead to more improved human development than regulated markets.
+
+      1.2.1.1. Con:
+      Unregulated economies favour those who already have the greatest economic power.
+
+        1.2.1.1.1. Pro:
+        Government interventions such as anti-trust laws [21] can actually increase economic freedom for most people.
+
+      1.2.1.2. Pro:
+      Free markets encourage individuals to actively contribute their skills and ideas, which will ultimately improve society.
+
+        1.2.1.2.1. Pro:
+        Entrepreneurs are often motivated [22] by a desire to make money and spread their ideas. Only a free market allows for this to happen.
+
+      1.2.1.3. Pro:
+      Regulation leads to black markets [23], which opens the way for illicit activities to take place.
+
+        1.2.1.3.1. Con:
+        Regulation against black markets minimises the frequency with which they occur. Without them, illicit activities like organ donation, drug trade, and prostitution would be even more commonplace.
+
+      1.2.1.4. Con:
+      A deregulated market introduces economic barriers to education by removing government subsidies that lower education costs, thus restricting education to a smaller segment of the populace.
+
+        1.2.1.4.1. Pro:
+        As economic inequality increases [24] when education is low, due to reduced social mobility, this effect will worsen.
+
+      1.2.1.5. Pro:
+      The extension of regulation is communism, which leads to the oppression of human freedom and development.
+
+        1.2.1.5.1. Pro:
+        Communism promotes authoritarian powers, as seen in the communist Soviet Union [25] or Cuba [26].
+
+        1.2.1.5.2. Con:
+        There is no proof or reason why moderate economic regulation would lead to communism.
+
+          1.2.1.5.2.1. Pro:
+          Today, every country on earth has some form of market regulation, but only five countries [27] are communist.
+
+        1.2.1.5.3. Pro:
+        Communism has failed [28] to achieve any success in the past, causing poverty in the countries where it has been established.
+
+    1.2.2. Pro:
+    Without regulation, free markets do not provide public goods, as there is little profit in helping the public.
+
+      1.2.2.1. Pro:
+      Regulated markets benefit those in need.
+
+        1.2.2.1.1. Con:
+        We cannot know what humans need or want 'a priori', so a regulated market is doomed in principle.
+
+          1.2.2.1.1.1. Con:
+          At the most basic level [29], it is generally understood that humans need food, shelter, and basic safety and health.
+
+            1.2.2.1.1.1.1. Pro:
+            Under a regulated market, these human needs are regulated to ensure more equal access. Under a free market, these needs are not meted out on a need-based metric but rather according to who can afford it. Thus, a regulated market is strictly better at meeting needs than a free one.
+
+        1.2.2.1.2. Pro:
+        A free market allows companies to withhold lifesaving services. Under a regulated system, the government ensures that all people have equal access to those services.
+
+          1.2.2.1.2.1. Pro:
+          This determination is more accurate than under a free market, where those services are meted out not on a need-based metric, but based on the wealth of the recipients.
+
+          1.2.2.1.2.2. Pro:
+          Turing Pharmaceuticals [30] is an example of a private company extortionately raising the price of a lifesaving drug, meaning many were unable to afford it.
+
+      1.2.2.2. Con:
+      If a good is possible to produce and there is demand for it, it will be produced. Companies will find ways to monetize it.
+
+        1.2.2.2.1. Pro:
+        Google Maps are non-rivalrous and non-excludable. They are provided by a for profit company.
+
+          1.2.2.2.1.1. Con:
+          Google collects valuable data [31], providing the business a profit-driven incentive to provide this service. Not all public goods provide such incentive.
+
+      1.2.2.3. Pro:
+      Generally, government-run public systems are cheaper than non-government run ones. For example, countries with universal health care spend less [32] across the board than those without.
+
+        1.2.2.3.1. Con:
+        Health care is not a public good [33] in the strictly economic definition of the word. It is both excludable and rivalrous.
+
+    1.2.3. Pro:
+    Regulated markets are the only way to ensure companies are environmentally and socially responsible.
+
+      1.2.3.1. Pro:
+      Free markets allow for sub-optimal outcomes, such as nepotism, racism [34], classism, and misogyny.
+
+        1.2.3.1.1. Con:
+        Free markets operate on profitability and profitability alone. A company doesn't care what race or sex an employee is so long as they're more productive than the people they didn't hire.
+
+          1.2.3.1.1.1. Pro:
+          The moment a business starts denying services to customers based on prejudice [35], a competitor will pop up that doesn't discriminate and drive the other business out.
+
+          1.2.3.1.1.2. Con:
+          Race discrimination [36] in hiring is still very prevalent in the US. Studies have shown that employers are subject to bias when presented with candidates with the same value but different sounding names in resumes.
+
+            1.2.3.1.1.2.1. Pro:
+            White applicants [37] receive 36% more callbacks than equally qualified African Americans and 24% more callbacks than Latinos.
+
+      1.2.3.2. Con:
+      Companies are already expected to go beyond existing ESG regulations through public pressure.
+
+        1.2.3.2.1. Pro:
+        There are plenty of examples [38] of companies who act socially and environmentally responsible, even though there aren't any regulations that would force them to.
+
+        1.2.3.2.2. Pro:
+        Relying on regulation instead of moral pressure to determine corporate activity can create complacency to improve standards further, because the company can just comply with the minimum of the existing regulations.
+
+        1.2.3.2.3. Con:
+        Public pressure may vary depending on location, with less environmentally conscious regions not exerting pressure.
+
+      1.2.3.3. Con:
+      Regulations are prone to influence by powerful non-business entities like politicians, which prevents innovation and protects bad actors.
+
+        1.2.3.3.1. Con:
+        Politicians in democratic countries can be voted out if they are found engaging in unscrupulous dealings like market manipulation.
+
+          1.2.3.3.1.1. Con:
+          Politicians who rig the system in their favor can afford to buy influence that reduces their chances of getting voted out of office.
+
+        1.2.3.3.2. Pro:
+        As politicians are tasked with creating regulations, they have strong motivating factors to create regulations that benefit themselves, rather than what is best for society.
+
+          1.2.3.3.2.1. Pro:
+          Politicians are often swayed to pass legislation that benefits minor interest groups [39], even if it not in the majority's interest.
+
+      1.2.3.4. Pro:
+      Without regulations, the most powerful and least ethical companies would be free to exploit their workers.
+
+        1.2.3.4.1. Pro:
+        Worker conditions are likely to be better in a regulated market.
+
+          1.2.3.4.1.1. Pro:
+          Minimum wage could prevent [40] workers from being stuck in poverty.
+
+          1.2.3.4.1.2. Pro:
+          A regulated market can force companies to agree to certain conditions such as paid vacations, maternity leave, sick leave, limits in working hours or notification before termination.
+
+        1.2.3.4.2. Con:
+        Exploitation of poor workers also happen in regulated markets [41]. This means that exploitation is not a regulation issue.
+
+          1.2.3.4.2.1. Con:
+          A large number of regulations are explicitly designed [42] to reduce exploitation of workers.
+
+      1.2.3.5. Pro:
+      Environmental market regulations are necessary for ecological sustainability and human health.
+
+        1.2.3.5.1. Pro:
+        Dumping garbage into the sea is a lot cheaper than recycling it, but it's also a lot more harmful to the environment, sea life, and human health.
+
+        1.2.3.5.2. Con:
+        Companies respond to consumer demand. As such, if citizens demand through their purchase choices that companies should be environmentally responsible, companies will respond. There is no need for explicit regulation on the matter.
+
+          1.2.3.5.2.1. Con:
+          A regulated market better accomplishes this by holding all companies and all market sectors to the same standard instead of waiting for the market to regulate itself over many years. For time-sensitive issues [43] like climate change, this may make an important difference.
+
+          1.2.3.5.2.2. Con:
+          This relies on the idea that citizens will demand that companies be environmentally responsible in large enough numbers to offset the cost to those companies of engaging in those practices, which is not a guarantee.
+
+            1.2.3.5.2.2.1. Pro:
+            Some consumers may be uninformed about a company's impact on the environment.
+
+              1.2.3.5.2.2.1.1. Con:
+              This is where private certification and watchdog agencies come into play, which are forced to be more efficient and trustworthy than government agencies, due to competition.
+
+                1.2.3.5.2.2.1.1.1. Con:
+                Not all consumers are aware or follow watchdog agencies. Actors like asbestos sellers, lead paint sellers, snake oil sellers, etc. were successful and trusted. When people finally found out these things were bad, the damage was already done.
+
+                1.2.3.5.2.2.1.1.2. Con:
+                There is no better watchdog than regulation, laws, inspectors, and police.
+
+              1.2.3.5.2.2.1.2. Pro:
+              In a deregulated market, information is restricted due to the lack of net neutrality [44] and other economic barriers to information access. Thus, consumers are less likely to be informed.
+
+              1.2.3.5.2.2.1.3. Pro:
+              Even the average educated consumer may not know about or understand externalities, as not every educated person has an economics degree.
+
+            1.2.3.5.2.2.2. Pro:
+            Citizens generally do not organize themselves to demand environmentally responsible action.
+
+              1.2.3.5.2.2.2.1. Pro:
+              When citizens do demand environmentally responsible action, it is generally not clear what environmentally responsible actually means, because the multiplicity of all the environmental challenges the world is facing.
+
+              1.2.3.5.2.2.2.2. Pro:
+              Even when there is a demand from citizens that companies do something about their environmental impact, this generally ends up with nothing more than greenwashing [45].
+
+          1.2.3.5.2.3. Pro:
+          One survey found that 59% [46] of consumers said they would boycott companies that aren't environmentally responsible.
+
+    1.2.4. Con:
+    Regulations are often implemented to benefit individuals rather than society as a whole.
+
+      1.2.4.1. Con:
+      A regulated market implies that regulations can be tested in court [47], with unfair policies being struck down if necessary.
+
+        1.2.4.1.1. Con:
+        Courts in countries like the US are often politically biased [48], making judgements based on ideology rather than objective analysis.
+
+      1.2.4.2. Pro:
+      When the government gave bailout money [49] to corporations following the financial crisis of 2008, they were not used for the intended purpose of saving jobs, but rather to pay CEO bonuses [50].
+
+        1.2.4.2.1. Con:
+        Given that the businesses decided to funnel the money provided by the government to the top, at great cost to others, we should not trust businesses in a free market.
+
+  1.3. Pro:
+  Free markets are better for consumers than regulated markets.
+
+    1.3.1. Pro:
+    Freer markets offer a wider array of goods than regulated markets.
+
+      1.3.1.1. Pro:
+      Socialist, mixed or command economies heavily regulate [51] what can be sold to public, ruining business incentive to innovate.
+
+        1.3.1.1.1. Con:
+        Market regulation [52] in capitalist societies is not about curbing its ability to be "free" in terms of flexibility to adjust to consumers' needs, but to be able to find a mid-point between what the market's participants want and potential market excesses.
+
+        1.3.1.1.2. Pro:
+        Consumers in highly regulated economies like Cuba [53] are often faced with a lack of choices.
+
+      1.3.1.2. Con:
+      A wider array of goods does not mean that those goods are high quality.
+
+        1.3.1.2.1. Con:
+        Through free market competition, goods of lower quality will be out competed and cease to exist.
+
+      1.3.1.3. Con:
+      This can be problematic in that more labor is required, production is inefficient or redundant, and things are not interoperable, meaning they do not adhere to standards that would enable reuse and repair.
+
+        1.3.1.3.1. Pro:
+        What is valuable in that regard are arrays of quality products, not quantity (or high product diversity very broadly). Some diversity of high-quality options (e.g. cheap, local, durable and/or sustainable) can be good and not reduced by regulations, possibly even get boosted by such.
+
+      1.3.1.4. Con:
+      Having a wider array of goods can result in the problem of having too many choices [54].
+
+        1.3.1.4.1. Pro:
+        Studies have found that people's satisfaction level over their choices decreases [55] the more choices they are given.
+
+          1.3.1.4.1.1. Con:
+          More recent surveys have found [56] that consumers are more likely to suffer from choice deprivation than choice overload.
+
+    1.3.2. Con:
+    Free markets will always result in income inequality [57], which is bad for consumers.
+
+      1.3.2.1. Con:
+      Income inequality is a threat to capitalism [58], which will cause capitalist markets to self regulate.
+
+        1.3.2.1.1. Con:
+        Given the fact that many capitalist countries have become more unequal [59] over time, there does not seem to be any ability to self regulate.
+
+      1.3.2.2. Pro:
+      Income inequality is associated with a number of negative social effects [60].
+
+        1.3.2.2.1. Pro:
+        Income inequality is correlated [61] with effects as disparate as lower life expectancy to higher crime.
+
+    1.3.3. Pro:
+    Free markets allow for transactions to occur based on factual human needs, rather than artificial oversight.
+
+      1.3.3.1. Con:
+      Innovation in free markets is geared to business profits [62], and do not necessarily benefit the population.
+
+        1.3.3.1.1. Con:
+        A business cannot make profits without offering some benefit to people. Nobody would voluntarily hand over their money to a business if they didn't think they were getting a benefit from it.
+
+          1.3.3.1.1.1. Con:
+          Business may offer benefits to few people, while the negative externalities [63] may impact the rest of society. Therefore, business can actually make profit on something harmful to society.
+
+      1.3.3.2. Pro:
+      Free markets enable decentralized resource allocation [64].
+
+        1.3.3.2.1. Con:
+        Centralized allocation of resources is important in crisis situations [65], like after a natural disaster.
+
+      1.3.3.3. Pro:
+      Any attempt to centralize decision making through price-setting, quotas, or regulations inevitably suffers from the lack of accurate, localized information.
+
+        1.3.3.3.1. Pro:
+        Government officials cannot allocate prices, labor, and capital as well as the vast, non-coercive, distributed computation machinery [66] of the free market.
+
+        1.3.3.3.2. Con:
+        A cartel can set prices and agree to regulations using each others' information.
+
+        1.3.3.3.3. Con:
+        Local governments can source accurate, localized information.
+
+      1.3.3.4. Con:
+      Free markets do not value human needs, but rather reward profitability, which can go against human needs.
+
+        1.3.3.4.1. Pro:
+        In a laissez-faire economy, without governmental interference, the only thing determining business decisions would be profit. Just because something is more profitable, that doesn't mean it benefits society more.
+
+        1.3.3.4.2. Pro:
+        The majority of the world's most valuable companies [67] today are technology firms. Since most of this technology didn't exist a generation ago, they clearly do not represent human needs.
+
+      1.3.3.5. Pro:
+      What does well in the market is determined by the consumer, instead of by political leaders and lobbyists.
+
+        1.3.3.5.1. Con:
+        Consumers don’t always make the best decisions for their lives, their families, or their communities.
+
+          1.3.3.5.1.1. Con:
+          Politicians and lobbyists don't always make the best decisions for other people's lives, their families, or their communities either.
+
+          1.3.3.5.1.2. Pro:
+          This represents a fallacious belief in Homo economicus [68], where humans are thought to always and consistently make fully rational, coherently self-interested decisions and have a state of perfect knowledge and data about all available products and associated contextual information.
+
+            1.3.3.5.1.2.1. Pro:
+            Regulations that establish some level of product information and production transparency [69] would also be made by collective decision-making such as current mechanisms of indirectly delegated policy-makers.
+
+        1.3.3.5.2. Con:
+        It is not determined by the consumer in the way implied here – only purchase decisions have impacts, not deliberations about which products, production-methods, etc. are best for people and society overall.
+
+          1.3.3.5.2.1. Pro:
+          In laissez-faire markets, selfishness and what is cheapest will be the (even larger) determining factors. Better decision-making methods for associated regulations are needed but they are needed even more in free markets which do not have any collective intelligence or means to implement such decisions.
+
+            1.3.3.5.2.1.1. Pro:
+            Prominent proponents of quite fully laissez-faire markets like Ayn Rand [70] regard selfishness as a kind of virtue and a societal beneficial source of morality [71]. The economic culture of the recent centuries has been promoting selfish behaviour [72] as it moved towards more free markets. The logic of free markets is based on attributes like self-seeking, greed, selfishness, profiteering, price gouging, etc [73]. Free-market economists view greed as not only inevitable but a desirable societal logic [74].
+
+  1.4. Pro:
+  Free markets are better for producers than regulated markets by allowing the potential for greater economic growth.
+
+    1.4.1. Con:
+    Free markets only work effectively on paper, as the conditions needed for it to function are never seen in real life.
+
+      1.4.1.1. Pro:
+      The "free market" is a myth. Public policy (which is forged through regulation, among other things) precedes [75] any functioning market.
+
+        1.4.1.1.1. Pro:
+        Free markets under "laissez-faire economics" [76] do exist but only on paper. Businesses are taught to avoid such a system.
+
+          1.4.1.1.1.1. Pro:
+          In reality, liberal market economies (LME [77]s) (U.S., U.K., Canada, Australia, New Zealand, Ireland) and coordinated market economies (CME [78]s) (Germany, Japan, Sweden, Austria) are widespread.
+
+        1.4.1.1.2. Con:
+        People have bartered and exchanged goods [79] well before any governmental structures or public policy had been established.
+
+        1.4.1.1.3. Pro:
+        Any business transaction that interacts with a state economy adheres to some sort of regulatory policy that determines the value of goods.
+
+      1.4.1.2. Pro:
+      Effective free markets rely on the participants to adhere to the non-aggression principle [80], which is a highly questionable assumption.
+
+        1.4.1.2.1. Pro:
+        The non-aggression principle can make companies worse off in a free market by not actively trying to capture the greatest market share.
+
+      1.4.1.3. Con:
+      Even if truly free markets are only theoretical, it could still be an ideal to aspire to.
+
+        1.4.1.3.1. Pro:
+        Some important [81] economic [82] institutions [83] and scholars [84] have argued that as long as the free market is able to give an effective outcome, no regulation should be set up.
+
+    1.4.2. Pro:
+    Free markets allow for greater economic growth than regulated markets.
+
+      1.4.2.1. Pro:
+      Free markets are better able to adapt to constant and infinite changes in complexity.
+
+        1.4.2.1.1. Con:
+        Regulated markets are better in dealing with externalities.
+
+          1.4.2.1.1.1. Pro:
+          Air pollution and greenhouse gas emissions are threatening to reduce [85] living quality for humanity. Under free market conditions, there are no effective incentives to reduce air pollution or greenhouse gas emissions.
+
+          1.4.2.1.1.2. Con:
+          Markets in America are partly regulated [86], yet they fail to address a wide range of clearly harmful externalities which persist to this day.
+
+            1.4.2.1.1.2.1. Con:
+            It does not follow that fewer regulations would better deal with these externalities.
+
+          1.4.2.1.1.3. Con:
+          A consumer is less likely to support a company that produces externalities, and the company is more likely to change or to fail because of this.
+
+            1.4.2.1.1.3.1. Con:
+            Most consumers tend to consider the price more important than the sustainability of a product. Not being environmentally sustainable as a company pays off, because it can typically produce and market products at a lower price than their environmentally sustainable competitor.
+
+            1.4.2.1.1.3.2. Con:
+            Most consumers either do not have enough product information [87] (e.g. supply chain info) or background information (e.g. impact on beef consumption on climate and deforestation) or no options for the most sustainable options (e.g. microplastics-free chewing gum missing in a supermarket).
+
+        1.4.2.1.2. Pro:
+        Free markets work because no regulator can possibly have complete information from which to make decisions.
+
+          1.4.2.1.2.1. Pro:
+          The process would be so time consuming that by the time implementation has started to have an effect, conditions may have changed to such a degree that it does more harm than good.
+
+        1.4.2.1.3. Pro:
+        Free markets are better able to adapt to rapid improvements in technology, which occur much faster [88] than government regulatory bodies can handle.
+
+          1.4.2.1.3.1. Con:
+          Without regulation, new technologies could quickly spiral out of our control [89] if used in nefarious ways.
+
+      1.4.2.2. Con:
+      Economic growth is not really needed, because our consumption is already unsustainable and economic growth only leads to more consumption.
+
+        1.4.2.2.1. Con:
+        A global economy that is not based on growth will result in a lower quality of life for future generations.
+
+      1.4.2.3. Con:
+      Free markets are less effective than regulated ones at identifying national competitive advantages [90], making it harder for a country to specialise.
+
+        1.4.2.3.1. Con:
+        With the ever increasing importance of multinational corporations [91], an individual state's advantages are less important than the advantages that the corporation can acquire.
+
+      1.4.2.4. Pro:
+      Countries with freer markets are generally richer [92] than countries with more regulated markets.
+
+        1.4.2.4.1. Pro:
+        Free markets don't have costs associated with regulations [93], allowing them to use more of the wealth they create.
+
+      1.4.2.5. Pro:
+      Free markets incentivise further innovation.
+
+        1.4.2.5.1. Pro:
+        Free markets allow people to be economically autonomous, allowing them to develop, share, and exercise their ideas without government intrusion.
+
+          1.4.2.5.1.1. Pro:
+          The government should aim to maximize the freedom which individuals have, not to unnecessarily hinder it.
+
+          1.4.2.5.1.2. Con:
+          Government intrusion is sometimes required in order to prevent people from inflicting harm onto others in society.
+
+        1.4.2.5.2. Con:
+        If that innovation creates products that are detrimental to profit, corporations would do anything to stop it from happening.
+
+        1.4.2.5.3. Pro:
+        With property rights free from extractive government powers, citizens are incentivised to develop new industries that they can profit from.
+
+          1.4.2.5.3.1. Con:
+          Property rights are guaranteed [94] by the government.
+
+    1.4.3. Pro:
+    Regulated markets often create unintended negative economic consequences.
+
+      1.4.3.1. Pro:
+      Regulation is often written with current business models, technologies, and conditions in mind. Thus, when a new category of business emerges, existing regulation can be a poor fit and can hamper the development of the new category.
+
+        1.4.3.1.1. Pro:
+        Experts have warned that current regulations for emerging technologies like AI [95] are ill suited to its potentially world changing possibilities.
+
+      1.4.3.2. Con:
+      There is no 'intent' guiding a free market - all of its consequences are unintended.
+
+        1.4.3.2.1. Con:
+        These consequences are more likely to be positive, as they reflect the will of the consumers, rather than those of artificial regulations.
+
+Sources:
+[1] https://executivegov.com/articles/the-impact-of-government-regulations-on-small-business-enterprises/
+[2] https://theconversation.com/regulations-can-burden-small-businesses-but-our-research-shows-they-can-also-help-them-grow-193484
+[3] https://www.investopedia.com/articles/economics/11/government-regulations.asp
+[4] https://en.wikipedia.org/wiki/Monopoly
+[5] https://www.investopedia.com/insights/history-of-us-monopolies/
+"Monopolies also lead to a lack of innovation. There is little incentive to find new ways to make better products."
+[6] https://hbr.org/2005/12/no-monopoly-on-innovation
+[7] https://www.investopedia.com/terms/e/economiesofscale.asp
+[8] https://timeular.com/blog/business-efficiency/
+[9] https://competition-policy.ec.europa.eu/about/why-competition-policy-important-consumers_en
+[10] https://en.wikipedia.org/wiki/Jerry_Pournelle#Pournelle's_iron_law_of_bureaucracy
+[11] https://en.wikipedia.org/wiki/Jerry_Pournelle#
+[12] https://weownit.org.uk/blog/top-10-countries-where-public-ownership-totally-normal
+[13] http://www.dictionary.com/browse/monopoly
+[14] https://en.wikipedia.org/wiki/Monopoly_on_violence
+[15] https://www.securitydegreehub.com/most-powerful-private-security-companies-in-the-world/
+[16] https://www.ft.com/content/3a845850-13e5-11e4-8485-00144feabdc0
+[17] https://www.justice.gov/opa/pr/justice-department-sues-google-monopolizing-digital-advertising-technologies
+[18] https://en.wikipedia.org/wiki/Gilded_Age
+[19] https://en.m.wikipedia.org/wiki/Economic_history_of_the_United_States#Commerce,_industry_and_agriculture_2
+[20] https://www.history.com/news/most-important-gilded-age-inventions
+[21] https://www.investopedia.com/terms/a/antitrust.asp
+[22] https://www.linkedin.com/pulse/what-motivates-entrepreneurs-alexey-orap
+[23] https://www.investopedia.com/articles/economics/12/mechanics-black-market.asp
+[24] http://onlinelibrary.wiley.com/doi/10.1111/1475-4991.00060/abstract?systemMessage=Please+be+advised+that+we+experienced+an+unexpected+issue+that+occurred+on+Saturday+and+Sunday+January+20th+and+21st+that+caused+the+site+to+be+down+for+an+extended+period+of+time+and+affected+the+ability+of+users+to+access+content+on+Wiley+Online+Library.+This+issue+has+now+been+fully+resolved.++We+apologize+for+any+inconvenience+this+may+have+caused+and+are+working+to+ensure+that+we+can+alert+you+immediately+of+any+unplanned+periods+of+downtime+or+disruption+in+the+future.
+[25] http://psych.utoronto.ca/users/peterson/psy430s2001/McFarland%20SG%20Authoritarianism%20in%20Soviet%20Union%20JPSP%201992.pdf
+[26] https://www.hrw.org/news/2016/11/26/cuba-fidel-castros-record-repression
+[27] https://www.thoughtco.com/communist-countries-overview-1435178
+[28] https://www.heritage.org/progressivism/commentary/these-are-the-most-telling-failures-socialism
+[29] https://blanchethouse.org/5-levels-of-human-needs/
+[30] https://www.reuters.com/business/healthcare-pharmaceuticals/martin-shkreli-founded-drug-company-files-bankruptcy-2023-05-10/
+[31] https://royal.pingdom.com/how-google-collects-data-about-you-and-the-internet/
+[32] http://www.pnhp.org/facts/single-payer-system-cost
+[33] https://en.wikipedia.org/wiki/Public_good
+[34] https://econofact.org/can-discrimination-thrive-in-a-free-market
+[35] https://freemarketsdestroy.com/en/racism/
+[36] https://www.vox.com/identities/2017/9/18/16307782/study-racism-jobs
+[37] https://www.vox.com/identities/2017/9/18/16307782/study-racism-jobs
+[38] https://www.virgin.com/virgin-unite/10-global-companies-are-environmentally-friendly
+[39] https://www.u4.no/publications/influence-of-interest-groups-on-policy-making
+[40] https://www.cbo.gov/publication/55681
+[41] https://www.theguardian.com/technology/2023/mar/02/amazon-safety-citations-osha-department-of-justice
+[42] https://www.bls.gov/opub/mlr/2015/article/pdf/labor-law-highlights-1915-2015.pdf
+[43] https://www.edf.org/climate/why-fighting-climate-change-so-urgent
+[44] https://www.wired.com/story/guide-net-neutrality/
+[45] https://www.emerald.com/insight/content/doi/10.1108/MEQ-10-2015-0191/full/html
+[46] https://www.thedrum.com/news/2021/12/07/59-consumers-say-they-ll-boycott-brands-don-t-address-climate-emergency
+[47] https://supreme.justia.com/cases-by-topic/antitrust/
+[48] https://www.politico.com/news/magazine/2023/08/30/supreme-court-partisanship-unpopular-00113401
+[49] https://www.investopedia.com/articles/economics/08/government-financial-bailout.asp
+[50] http://www.nytimes.com/2009/07/31/business/31pay.html
+[51] https://www.studysmarter.co.uk/explanations/microeconomics/economic-principles/command-economy/
+"Decreased consumer choice: The government decides what goods and services will be produced and distributed, which may not reflect consumer preferences or needs."
+[52] https://analystprep.com/cfa-level-1-exam/equity/objectives-market-regulation/
+[53] https://www.bcg.com/publications/2016/globalization-consumer-products-understanding-evolving-cuban-consumer
+[54] https://thedecisionlab.com/biases/choice-overload-bias
+[55] https://insidebe.com/articles/choice-overload/
+[56] https://behavioralscientist.org/is-having-too-many-choices-versus-too-few-really-the-greater-problem-for-consumers/
+[57] https://www.huffingtonpost.com/howard-barbanel/in-a-freemarket-economy-i_1_b_4733621.html
+[58] https://www.usatoday.com/story/opinion/2014/07/14/bill-gross-economic-inequality-income-capitalism-tax-rates-column/12656247/
+[59] https://www.brookings.edu/articles/rising-inequality-a-major-issue-of-our-time/
+[60] https://equalitytrust.org.uk/about-inequality/impacts
+[61] https://www.york.ac.uk/research/impact/social-inequality/
+[62] https://www.tandfonline.com/doi/full/10.1080/1331677X.2019.1660199
+[63] https://www.economicshelp.org/micro-economic-essays/marketfailure/negative-externality/
+[64] https://www.economicsonline.co.uk/Competitive_markets/Economic_systems.html
+[65] https://www.fema.gov/about/strategic-plan/about-fema
+[66] https://www.investopedia.com/terms/i/invisiblehand.asp
+[67] https://companiesmarketcap.com/
+[68] https://en.wikipedia.org/wiki/Homo_economicus
+[69] https://en.wikipedia.org/wiki/Product_\(business\)#Product_information
+[70] https://blogs.scientificamerican.com/primate-diaries/ayn-rand-on-human-nature/
+[71] https://www.pbs.org/newshour/economy/column-what-ayn-rand-got-wrong-about-human-nature
+"Perhaps the key to understanding this contradiction lies in a journal entry in which she writes, “Selfishness does not mean only to do things for one’s self. One may do things, affecting others, for his own pleasure and benefit. This is not immoral, but the highest of morality.” [...] Alan Greenspan, an admirer of Objectivism and contributor to the 1986 re-issue of “The Virtue of Selfishness,” served as Chairman of the Federal Reserve from 1987 to 2006."
+[72] https://www.sciencedirect.com/science/article/abs/pii/S0921800907005034
+"In the context of historical processes over 400 years, cultural evolution “has been promoting” selfish behaviour; for example, it was widely presented in T. Hobbes' works and then for over 200 years, the theory of A. Smith has been supporting and moulding the institutional context of market and social behaviour"
+[73] https://www.econstor.eu/handle/10419/227522
+[74] https://www.scientificamerican.com/article/greed-how-economic-selfishness-harms-us-all/
+[75] http://theweek.com/articles/731841/there-no-such-thing-deregulation
+[76] https://www.huffingtonpost.com/ian-fletcher/free-market-economics-critique_b_1155820.html
+[77] http://oxfordindex.oup.com/view/10.1093/oi/authority.20110803100103832
+[78] http://oxfordindex.oup.com/view/10.1093/oi/authority.20110803095637561
+[79] https://www.linkedin.com/pulse/what-first-trade-history-trade-reboot
+"One of the oldest trades documented was that of shells used as tools, with evidence dating as far back as 3200BC.
+
+Without documentation, trade is believed to have begun well before recorded trade. One example is the bartering of food: if one person had pigeons and wanted wheat, they would have traded pigeons for wheat."
+[80] https://en.m.wikipedia.org/wiki/Non-aggression_principle
+[81] https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws
+[82] https://www.worldbank.org/en/topic/competition-policy
+[83] https://competition-policy.ec.europa.eu/about_en
+[84] https://business.columbia.edu/stiglitz
+[85] https://www.epa.gov/clean-air-act-overview/air-pollution-current-and-future-challenges
+[86] https://www.investopedia.com/ask/answers/031815/united-states-considered-market-economy-or-mixed-economy.asp
+[87] https://en.wikipedia.org/wiki/Product_\(business\)#Product_information
+[88] https://www.weforum.org/agenda/2018/06/law-too-slow-for-new-tech-how-keep-up/
+[89] https://news.un.org/en/story/2023/07/1138397
+[90] https://hbr.org/1990/03/the-competitive-advantage-of-nations
+[91] https://theconversation.com/who-is-more-powerful-states-or-corporations-99616
+[92] https://www.investopedia.com/ask/answers/040915/what-are-some-examples-free-market-economies.asp
+[93] https://www.forbes.com/sites/williamdunkelberg/2016/07/12/the-cost-of-regulations/
+[94] https://www.cato.org/cato-handbook-policymakers/cato-handbook-policy-makers-8th-edition-2017/property-rights-constitution#
+[95] https://www.csis.org/blogs/strategic-technologies-blog/ai-regulation-coming-what-likely-outcome

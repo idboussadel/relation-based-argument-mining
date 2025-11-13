@@ -1,0 +1,497 @@
+Discussion Name:
+Did Covid-19 originate from a lab leak?
+
+1. Thesis:
+The SARS-CoV-2 lab-leak hypothesis is likely to be true.
+
+  1.1. Pro:
+  Given the infectious nature of SARS-CoV-2, even relatively minor human errors during experimentation could potentially lead to its escape, making such an incident seemingly inevitable over time.
+
+    1.1.1. Pro:
+    One agency of the U.S. intelligence community assessed with moderate confidence that the pandemic was the result of a laboratory accident [1]. Like this argument map, its analysts "gave weight to [2] the risky nature of work on coronaviruses".
+
+    1.1.2. Con:
+    Given the high quality biosafety levels [3] at the laboratories in Wuhan, such errors seem unlikely. (p. 119)
+
+      1.1.2.1. Con:
+      Even the most secure level 4 facilities are thought to have leaks, such as [4] Pirbright Institute [5] during the 2007 foot-and-mouth disease outbreak in the UK.
+
+      1.1.2.2. Con:
+      Coronavirus research at the Wuhan Institute of Virology was conducted under biosafety level 2, rather than the most secure [6] level 4.
+
+    1.1.3. Pro:
+    The United States State Department claimed the Wuhan lab had ’inadequate safety’ [7].
+
+    1.1.4. Pro:
+    -> See 1.1.2.2.
+
+    1.1.5. Pro:
+    Many [8] dangerous biolaboratory accidents have occurred so far,[1] [9][2] [10][3] [11][4] [12][5] [13][6] [14][7] [15] including pathogens that caused civilian infections.[8] [16][9] [17][10] [18]
+
+  1.2. Con:
+  The lab-leak hypothesis differs from and should not be conflated with other engineered virus origin hypothesis which may also be possible, including the hypothetical scenario that a scientist got infected by a bat while doing fieldwork [19].
+
+    1.2.1. Con:
+    These could be considered part of the lab leak theory more loosely.
+
+    1.2.2. Pro:
+    Other possible hypothetical scenarios range from seemingly outlandish alien involvement to people using the Wuhan biolab as a cover for their intentional introduction of the virus when it wasn't a lab-leak.
+
+    1.2.3. Pro:
+    Wuhan researchers collected bat samples with improper PPE even after a researcher was bitten by one [20].
+
+    1.2.4. Pro:
+    There are some indications SARS-CoV-2 was already circulating in some places prior to November 2019 – September Italian cases [21] (criticized [22]) and March Spain detection in wastewater [23].
+
+      1.2.4.1. Con:
+      A subsequent retrospective surveillance report [24] concluded there was no evidence of SARS-CoV-2 circulation in Rome (Italy) during this period.
+
+      1.2.4.2. Con:
+      A WHO report stated [25]: "the study findings were not confirmed, methods used were not standardized, and serological assays may suffer from non-specific signals". It urged further investigation of these potential early events.
+
+      1.2.4.3. Con:
+      These findings, if they are true detections and not e.g. deliberate hoaxes or due to later contamination, may also support the lab-leak theory because if the virus was circulating earlier, a natural origin would be much less likely and e.g. detections in wastewater could possibly be due to laboratory water discharge.
+
+  1.3. Con:
+  Of eight U.S. intelligence agencies [26] with own investigations of the virus's origins, four agencies concluded with 'low' confidence that a natural spillover from animals is most likely, two are undecided, and two concluded that a lab leak is the likely explanation with 'low' or 'moderate' confidence. Most elements of the intelligence community lean toward the natural origins theory [27].
+
+    1.3.1. Con:
+    In 2023, a CIA whistleblower alleged [28] that six analysts there were bribed in their conclusion-making to have them reject the lab leak theory.
+
+      1.3.1.1. Con:
+      The whistleblower is anonymous [29] and seemingly somewhat unverified and to date no evidence has been provided.
+
+      1.3.1.2. Con:
+      A CIA statement strongly rejects this [30].
+
+      1.3.1.3. Con:
+      The source of this allegation is a press release [31] from the office of the Republican leading a congressional investigation into the pandemic.
+
+  1.4. Pro:
+  The virology institute in the city where the pandemic started experimented with gain-of-function mutation in bat borne SARS-like coronaviruses and the Wuhan Center for Disease Control and Prevention is located just 280 m [32] from the wet market.
+
+    1.4.1. Pro:
+    On December 2, 2019, the Wuhan Center for Disease Control and Prevention [33] (WHCDC) moved to a location 280 m from the wet market, about the time when the index case was recorded. The WHCDC was also studying coronaviruses in BSL-2 facilities which is a relatively low biosafety level.
+
+      1.4.1.1. Con:
+      The index case was already registered on 1 December so it would have to be pre-move, like preparations in the lab.
+
+    1.4.2. Pro:
+    According to Shi Zhenghli's statements [34] to Science, her group in Wuhan carried out [35] a project from the end of 2018 to the end of 2019 to genetically optimize bat sarscorona viruses for their ability to dock to human ACE2 receptors in living humanized laboratory mice.
+
+    1.4.3. Pro:
+    In a January 2025 statistical-spatial study [36] by Andrew T. Levin, Bayesian methods are used in conjunction with spatiotemporal and zoonotic data to assess the odds ratio for the two hypotheses regarding the origin of the COVID-19 pandemic. Overall, the study found an overall odds ratio of 14,900:1, indicating overwhelming evidence in favor of the hypothesis that the pandemic was caused by an accidental laboratory leak.
+
+    1.4.4. Con:
+    The senior coronavirus scientist at WIV said nobody in the lab got sick around the time SARS-CoV-2 emerged, claiming that "all staff and students in the lab" were tested negative [37] for SARS-CoV-2 and related coronaviruses. The 2021 WHO report [38] supports this, saying "There had been no reports of unusual diseases, none diagnosed, and all staff tested negative for SARS-CoV-2 antibodies."
+
+      1.4.4.1. Con:
+      A US State Department report [39] claims the opposite, saying the government has reason to believe several researchers within the WIV fell ill in the fall of 2019.
+
+    1.4.5. Con:
+    Today's virology is not advanced enough to create a virus like SARS-CoV2.
+
+  1.5. Pro:
+  Studies [40] suspect an artificial origin after analysis of some genetic data.
+
+    1.5.1. Pro:
+    A conspicuous sequence of SARS-CoV-2, consisting of 19 nucleotides and in particular comprising the 12 nucleotides of the furin cleavage site, is 100% complementary to a documented genetically modified sequence that fits seamlessly into human receptors. This is a patent filed by Moderna for cancer therapy. The probability of this segment of 19 nucleotides arising by chance is given as one in three trillion.[1] [41][2] [42]
+
+    1.5.2. Pro:
+    Results [43] from a research group at the University of Ulm have shown that the artificial replacement of a single amino acid in the spike protein of RaTG13 in the laboratory is sufficient for this protein to dock onto human cells via the ACE2 receptor and lead to their infection.
+
+  1.6. Con:
+  All previous human coronaviruses have zoonotic origins [44].
+
+    1.6.1. Pro:
+    According to a review, it displays similarities to SARS-CoV [45] that spilled over into humans in China in November 2002, and in 2003 also in China. Both were associated with markets selling live animals.
+
+    1.6.2. Pro:
+    SARS-CoV-2 shows similarities [46] to the four endemic human coronaviruses.
+
+    1.6.3. Con:
+    SARS-CoV-2 and the pandemic are sufficiently different from prior cases – starting with that the former resulted in a global pandemic.
+
+  1.7. Con:
+  The authorities would have found enough evidence by now if the virus came from the Wuhan Institute of Virology.
+
+    1.7.1. Con:
+    There are indications of active suppression of information potentially useful for determining the origin or most likely origin of the pandemic virus, including deletion of early online genetic information about the virus [47].
+
+      1.7.1.1. Pro:
+      The WIV for refused to share [48] its laboratory notebooks and electronic files related to some experiment(s) with mice infected with coronaviruses isolated from bats with an U.S. department.
+
+      1.7.1.2. Pro:
+      The WHO [49] called for further investigations in Wuhan to gather more evidence, but this is rejected by China. They essentially reiterated their requests to China in 2023, asking the Chinese government for [50] "information" and "full access".
+
+      1.7.1.3. Pro:
+      Chinese authorities had already attempted to “obscure” data [51] about early COVID-19 cases.
+
+      1.7.1.4. Pro:
+      Zhou Yusen, who was collaborating with Wuhan scientists at the time of the outbreak and invented the first COVID-19 vaccine in February 2020 [52], 35 days after China admitted publicly that the virus was infectious, died in mysterious circumstances [53] in May 2020, aged 54.
+
+        1.7.1.4.1. Pro:
+        Some media reports allege that "Chinese media [54]" reported that and that "US investigators are said to have been told [55]" that he has fallen from a roof suggesting this would be highly suspicious if that what the media reported is true and regardless of whether it is thought to be due to suicide, getting thrown to death [56] or an accident.
+
+          1.7.1.4.1.1. Con:
+          No proof has been provided that such is the case: no direct link to or recording of "Chinese media", especially not reliable Chinese media, that reported such is included in these reports and no proof that and which US investigators have been told that by whom has been provided.
+
+          1.7.1.4.1.2. Con:
+          None [57] of these news sources are reliable. These are tabloids which are not sufficiently reliable as a source for such news.
+
+          1.7.1.4.1.3. Con:
+          None of these sources claim that this has been confirmed by some specific or reliable entity.
+
+      1.7.1.5. Pro:
+      According to a report, in early 2023 the WHO "has quietly shelved [58] the second phase of its much-anticipated scientific investigation into the origins of the COVID-19 pandemic, citing ongoing challenges over attempts to conduct crucial studies in China".
+
+    1.7.2. Con:
+    It is highly unclear whether this assumption is true. Disentangling natural from artificial origin could be very difficult, if possible at all in this case. Hence, authorities may not have been able to find such evidence even with some kind of 'full' cooperation.
+
+    1.7.3. Con:
+    Chinese authorities have a strong incentive not to investigate or publish that it was a laboratory accident.
+
+      1.7.3.1. Con:
+      Their incentive to not investigate or publish anything pointing to a wildlife-trade-related one may be as high. They may also have an at least as high incentive to make the world learn the truth to e.g. better be able to prevent other pandemics.
+
+      1.7.3.2. Pro:
+      -> See 1.7.1.3.
+
+    1.7.4. Pro:
+    WHO did not find proof of a lab origin.
+
+      1.7.4.1. Con:
+      -> See 1.7.1.2.
+
+      1.7.4.2. Pro:
+      The WHO [59] said it had found no evidence of Covid-19 outbreaks in the city of Wuhan prior to its discovery in December 2019.
+
+      1.7.4.3. Con:
+      Not finding proof is not a meaningful argument and does not substantiate any theory except if their findings can e.g. preclude one particular theory via providing evidence against it or reduce its likelihood by providing evidence for another theory. For example, their investigations may have been ineffective.
+
+      1.7.4.4. Con:
+      -> See 1.7.1.5.
+
+      1.7.4.5. Con:
+      A member of the WHO taskforce [60], virologist Peter Daszak, created the declined grant proposal [61] found to be "high-risk research that could have led to the current pandemic".
+
+  1.8. Con:
+  Studies [62] seem to support a natural entirely zoonotic origin after analysis of some genetic data (16 studies published or released as preprints according to the review from mid-2022).
+
+    1.8.1. Pro:
+    An additional study from 2025 [63] finds that "viral genomic regions extremely closely related to SARS-CoV and SARS-CoV-2 were circulating in horseshoe bats" in Asia. Authors conclude this confirms the bats' importance as the reservoir species for SARS viruses. This was reported with the claim [64] that "There is nothing unique about how far SARS-CoV-2 had to travel to emerge in Wuhan".
+
+      1.8.1.1. Con:
+      Natural viruses can be modified and could have modified. Basically, this doesn't weaken the case for a lab-origin directly and just possibly makes the natural origin theory more plausible.
+
+  1.9. Con:
+  The Wuhan laboratory experiments with bats, not pangolins and other animals hypothesized to be an intermediary host of the virus before it infected humans.
+
+    1.9.1. Con:
+    A March 2021 WHO-convened report stated that [65] direct spillover from bats was next likely after a human spillover via an intermediate animal host.
+
+    1.9.2. Con:
+    It could have been a bat virus that infected an intermediary host, for example a dog in the lab.
+
+  1.10. Pro:
+  Head of the WHO COVID-19 origins investigative team, Peter Ben Embarek, has stated [66] that the Chinese authorities exerted pressure on the WHO report conclusions, and that he in fact considers an infection via a researcher's field samples to be a "likely" scenario.
+
+  1.11. Pro:
+  Microbiologist and president of the Robert Koch-Institute of Germany, its institute responsible for disease control and prevention, Lothar H. Wieler [67] stated that [68] "Given the current state of knowledge, [he] consider[s] the laboratory hypothesis to be more likely" in 2025.
+
+  1.12. Pro:
+  Project Evidence which has crowdsourced and integrated mountains of data [69] pointing to a Wuhan lab origin, which largely has not yet been integrated into this argument map, concludes a lab-leak was highly likely.
+
+  1.13. Pro:
+  The Wuhan biolab was [70] actively hiring researchers to study bat coronaviruses and how they can infect other species in late November and December 2019.
+
+  1.14. Con:
+  Studies [71] suspect the Wuhan Huanan Seafood Wholesale Market, where live animals are traded, to be the origin of the corona virus [72].
+
+    1.14.1. Pro:
+    A study "found four viruses related to SARS-CoV-2 [73]" in 342 bat samples of Yunnan [74] garden [75]. The nine individual samples with positive test results were collected in Yunnan province between May and July 2020.
+
+      1.14.1.1. Con:
+      As these dates are after the pandemic started, the bats may have gotten infected from lab-origin viruses via humans, humans-to-animals-to-bats spillovers or deliberately.
+
+      1.14.1.2. Con:
+      Yunnan is far from Wuhan.
+
+    1.14.2. Con:
+    Multiple studies did not find the virus or highly similar (i.e. related) viruses in wild bats in China/Wuhan.
+
+      1.14.2.1. Pro:
+      The so far closest known relative virus (with a 96.8% similarity) to SARS-CoV-2 was found in samples from wild horseshoe bats in/at caves in northern Laos.[1] [76][2] [77] No SARS-CoV-2 related viruses could be found in any samples collected in China, including from the only two domestic caves where RaTG13 and RmYN02 [78] were detected, indicating such viruses may currently or at the time not circulate in bats in the country.[3] [79][4] [80]
+
+      1.14.2.2. Pro:
+      A study of wild animals sampled in and around Wuhan at the beginning of COVID-19 emergence did not find [81] SARS-CoV-2 or its progenitor virus in these samples.
+
+        1.14.2.2.1. Con:
+        A virologist cautioned that their "sample sizes are not large enough" [82] – 334 bats instead of "tens of thousands of bats".
+
+      1.14.2.3. Pro:
+      A study [83] claims to have used "more than 17,000 bats" without finding SARS-CoV-2 relatives [84].
+
+        1.14.2.3.1. Con:
+        A conservation biologist – who worked on a study [85] that "found four viruses related to SARS-CoV-2" in 342 bat samples of a Yunnan [86] garden [87] – does not believe the study as does one of his coauthors, an evolutionary biologist.
+
+    1.14.3. Pro:
+    Human cases were clustered around the market in Wuhan [88].
+
+    1.14.4. Pro:
+    Raccoon dog DNA [89] was detected in the same place as genetic material from the virus, supporting a natural origin.
+
+      1.14.4.1. Con:
+      Raccoon dogs can also be infected, deliberately or inadvertently, by an engineered virus, including viruses researched or developed to emerge as zoonoses.
+
+      1.14.4.2. Con:
+      Samples "were taken nearly a month after symptoms [90] appeared in the first confirmed COVID cases, around December 10, 2019—and evolutionary genetic analyses suggest the virus began circulating in humans as early as mid-November".
+
+    1.14.5. Con:
+    Case reporting may be [91] "subject to sampling biases reflecting the density and age structure of the population in central Wuhan" and the exact location of a share of early cases is uncertain.
+
+    1.14.6. Con:
+    Researchers are unable to find [92] the animal of origin of the coronavirus that causes Covid-19.
+
+    1.14.7. Con:
+    The man who is the likely index case, or patient zero, wose symptoms began on 1 December had not been [93] to the Huanan Seafood Wholesale Market. His family was unaffected, and no epidemiological link was found between him and the other laboratory-confirmed cases as of 2 January.
+
+    1.14.8. Pro:
+    Numerous early cases of COVID-19 cases were related to the market [94].
+
+      1.14.8.1. Pro:
+      Two of the three earliest documented cases were directly linked to this market [95].
+
+      1.14.8.2. Pro:
+      28% of all cases reported in December 2019 were linked to this market [96].
+
+    1.14.9. Con:
+    The Wuhan Huanan Seafood Wholesale Market [97] could be an origin of the virus even if the virus is partly engineered or escaped due to a lab leak. The escaped virus could have first infected animals and only later infected humans or the escaped virus could have first spread there after a chain of transmissions.
+
+  1.15. Pro:
+  There were claims 'Patient Zero [98]' as well as two other early COVID-19 [99] cases have worked on gain-of-function research [100] on coronaviruses at the Wuhan Institute of Virology.
+
+    1.15.1. Con:
+    Acc to a 2023 NYT article [101], "The workers fell mildly ill, but the [ODNI] report cast some doubt on Covid as the cause. The report cites findings from the [WHO] that said investigators with China’s National Security Commission reported blood samples from the sick workers for Covid were negative. It is not clear from the report if intelligence agencies believe the work of the Chinese investigators, but [they] do not believe the workers' illness can help resolve questions of the pandemic’s origins."
+
+    1.15.2. Pro:
+    On 23 May 2021, The Wall Street Journal reported [102] that newly disclosed U.S. intelligence obtained that three researchers working at the BSL-4 laboratory of the Wuhan Institute of Virology were hospitalized with COVID-like symptoms.
+
+    1.15.3. Con:
+    Maybe people at such laboratories get monitored differently than everybody around them who gets sick, making it likely they'd be "patient zero" even if there were many earlier cases which weren't noticed and/or recorded who instead were at the wet market.
+
+    1.15.4. Pro:
+    Early US intelligence [103] discovered that three scientists [104] from the institute fell ill at the onset of the pandemic.
+
+      1.15.4.1. Con:
+      By August 2022, analysts dismissed earlier evidence [105] as irrelevant to lab leak or natural transmission hypotheses. Briefed officials stated that sick workers' cases provided no extra insight, with agencies viewing the data neutrally.
+
+    1.15.5. Pro:
+    China delayed access [106] to international investigators for months after the initial outbreak and genetic sequencing on the original samples that staff at the Wuhan lab were working on is or was unlikely to be allowed.
+
+    1.15.6. Con:
+    While the symptoms and timing would be consistent with COVID-19, they may also have had other disease/s. No unambiguous biological testing [107], e.g. a PCR test has been carried out and no biological samples for later testing are known to exist.
+
+    1.15.7. Pro:
+    No biological samples for later testing are known to exist despite that one may expect such practices from bio-laboratories in the case of illnesses of employees working with dangerous viruses.
+
+    1.15.8. Con:
+    The alleged Patient Zero Ben Hu denies he was sick at that time [108].
+
+      1.15.8.1. Con:
+      He has a severe conflict of interest and in addition may have been forced to say that.
+
+    1.15.9. Con:
+    A "newly released U.S. report of declassified information on COVID-19’s origin [109], from the Office of the Director of National Intelligence (ODNI), fails to name [Ben Hu as Patient Zero] or substantiate [110] that any WIV scientists had the initial cases of COVID-19". An ODNI report concludes that the available information about cases of mild illness(es) of WIV researchers in the fall of 2019 neither supports nor refutes either hypothesis [111].
+
+  1.16. Pro:
+  The origin of Covid-19 was traced back to Wuhan which hosts the Wuhan Institute of Virology.
+
+  1.17. Pro:
+  -> See 1.7.1.4.
+
+  1.18. Pro:
+  At least three agencies investigating the subject with access to some classified or nonpublic information came to the conclusion that the lab-leak hypothesis is the most likely: the U.S.' FBI [112], and U.S.' Department of Energy [113] as well as Germany's spy agency BND [114]. In 2025, the CIA [115] considers the lab-leak more likely.
+
+    1.18.1. Con:
+    Those may not have sufficient expertise in that subject and can't be considered very reliable and qualified regarding their conclusions regarding this subject.
+
+      1.18.1.1. Con:
+      There is [116] a lot of biogenetic research and development [117] in the Department of Energy.
+
+      1.18.1.2. Con:
+      Investigative data and analysis as well as intelligence are as much relevant expertise as biological scientific expertise. It could likewise be argued that biologists and related organizations don't have the necessary qualifications.
+
+      1.18.1.3. Con:
+      Organizations with as many resources as these can tap into top-level expertise and qualifications regarding this subject.
+
+    1.18.2. Pro:
+    Three other [118] agencies were "unable to coalesce around either of the explanations without additional information". Four agencies [119] in the U.S. "intelligence community had assessed with [only] low confidence that the virus likely jumped from animals to humans naturally in the wild".
+
+    1.18.3. Pro:
+    -> See 1.1.1.
+
+    1.18.4. Pro:
+    A House of Representatives committee led by Republicans investigating the pandemic released a report in 2024 that concludes [120] SARS-CoV-2 likely leaked from a lab in Wuhan.
+
+      1.18.4.1. Con:
+      Democrats on the panel released their own report [121] challenging many of their colleagues' conclusions, for example concluding that the viruses studied at WIV with EcoHealth funding were too distantly related to SARS-CoV-2 to cause the pandemic
+
+    1.18.5. Con:
+    The CIA concluded this after Trump has resumed the presidential office and is not trustworthy anymore due to being subservient to Trump. They did not explain why they conclude this theory to be more likely.
+
+    1.18.6. Con:
+    Confidence of that conclusion from the CIA was assessed to be low [122].
+
+    1.18.7. Pro:
+    BND investigations suggested [123] Wuhan researchers carried out gain-of-function experiments and that there had been numerous violations of safety regulations at the lab.
+
+    1.18.8. Pro:
+    BND assessed [124] a likelihood rating of 80% to 95% [for a non-natural or biolab origin of the virus], a conclusion which was kept from the public at the time.
+
+      1.18.8.1. Con:
+      It was made in 2020. At this point maybe not enough was known.
+
+    1.18.9. Pro:
+    A 2020 analysis [125] by the U.S.' Defense Intelligence Agency (DIA) released in 2025 [126] "points out that the lab in question – the Wuhan Institute of Virology – was highly capable of genetic manipulation, and includes an assessment that the genome of the coronavirus strain that caused COVID-19 is “consistent with the hypothesis” that it was “a lab-engineered virus” that “escaped from containment.”"
+
+      1.18.9.1. Pro:
+      According to a bioinformatics professor and researcher for DRASTIC cited in the report, the slides "show that a strong scientific basis supporting a potential lab leak was identified early on", where "Much of that basis has subsequently been fortified by new information, such as the absence of furin cleavage sites in newly sequenced coronaviruses related to SARS-CoV-2".
+
+Sources:
+[1] https://edition.cnn.com/2023/05/17/politics/senate-gop-covid-origins-report/index.html
+[2] https://www.nytimes.com/2021/08/27/us/politics/covid-origin-lab-leak.html
+[3] https://www.who.int/emergencies/diseases/novel-coronavirus-2019/origins-of-the-virus
+[4] https://web.archive.org/web/20070826171321/http://www.hse.gov.uk/news/archive/07aug/pirbright.htm
+[5] https://en.wikipedia.org/wiki/Pirbright_Institute#cite_note-4
+[6] https://www.technologyreview.com/2021/06/29/1027290/gain-of-function-risky-bat-virus-engineering-links-america-to-wuhan/
+"Two years later, Daszak and Shi published a paper reporting how the Chinese lab had engineered different versions of WIV1 and tested their infectiousness in human cells. The paper announced that the WIV had developed its own reverse-genetics system, following the Americans’ lead. It also included a troubling detail: the work, which was funded in part by the NIH grant, had been done in a BSL-2 lab. That meant the same viruses that Daszak was holding up as a clear and present danger to the world were being studied under conditions that, according to Richard Ebright, matched “the biosafety level of a US dentist’s office.”"
+[7] https://project-evidence.github.io/#%28part._cables%29
+[8] https://en.wikipedia.org/wiki/List_of_laboratory_biosecurity_incidents
+[9] https://blogs.scientificamerican.com/observations/nearly-400-accidents-with-dangerous-pathogens-and-bio-toxins-reported-in-u-s-labs-over-seven-years/
+[10] https://www.scientificamerican.com/article/bio-unsafety-level-3-could-the-next-lab-accident-result-in-a-pandemic/
+[11] https://eu.usatoday.com/story/news/2016/06/02/newly-disclosed-cdc-lab-incidents-fuel-concerns-safety-transparency/84978860/
+[12] https://www.theguardian.com/science/2014/dec/04/-sp-100-safety-breaches-uk-labs-potentially-deadly-diseases
+[13] https://en.wikipedia.org/wiki/List_of_laboratory_biosecurity_incidents
+[14] https://theintercept.com/2022/11/01/biosafety-lab-accident-chikungunya-virus/
+"- The Intercept obtained over 5,500 pages of NIH documents, including 18 years of laboratory incident reports, detailing hundreds of accidents.
+- Documents show that accidents happen even in highly secure BSL3 and BSL4 labs, and that in some cases they lead to infection."
+[15] https://www.vox.com/future-perfect/2019/3/20/18260669/deadly-pathogens-escape-lab-smallpox-bird-flu
+"Now, the vast majority of these mistakes never infect anyone. And while 1,059 is an eye-popping number of accidents, it actually reflects a fairly low rate of accidents — working in a controlled biological agents lab is safe compared to many occupations, like trucking or fishing.
+
+But a trucking or fishing accident will, at worst, kill a few dozen people, while a pandemic pathogen accident could potentially kill a few million. Considering the stakes and worst-case scenarios involved, it’s hard to look at those numbers and conclude that our precautions against disaster are sufficient."
+[16] https://www.barnesandnoble.com/w/pandoras-gamble-alison-young/1141978612
+[17] https://eu.usatoday.com/story/news/2015/05/28/biolabs-pathogens-location-incidents/26587505/
+"On a global scale, a lab accident is considered by many scientists to be the likely explanation for how an H1N1 flu strain re-emerged in 1977 that was so genetically similar to one that had disappeared before 1957 it looked as if it had been "preserved" over the decades. The re-emergence "was probably an accidental release from a laboratory source," according to a 2009 article in the New England Journal of Medicine."
+[18] https://en.wikipedia.org/wiki/Sverdlovsk_anthrax_leak
+"On 2 April 1979, spores of Bacillus anthracis (the causative agent of anthrax) were accidentally released from a Soviet military research facility in the city of Sverdlovsk, Soviet Union (now Yekaterinburg, Russia). The ensuing outbreak of the disease resulted in the deaths of at least 66 people, although the exact number of victims remains unknown. The cause of the outbreak was denied for years by the Soviet authorities, which blamed the deaths on consumption of tainted meat from the area, and subcutaneous exposure due to butchers handling the tainted meat."
+[19] https://www.scientificamerican.com/article/what-new-evidence-from-the-wuhan-market-tells-us-about-covids-origins1/
+[20] https://project-evidence.github.io/#%28part._lacking-ppe%29
+[21] https://journals.sagepub.com/doi/full/10.1177/0300891620974755
+[22] https://www.mdpi.com/1660-4601/17/22/8461
+[23] https://www.reuters.com/article/us-health-coronavirus-spain-science-idUSKBN23X2HQ
+[24] https://doi.org/10.3390%2Fijerph17228461
+[25] https://www.who.int/health-topics/coronavirus/origins-of-the-virus
+[26] https://www.scientificamerican.com/article/what-new-evidence-from-the-wuhan-market-tells-us-about-covids-origins1/
+[27] https://medicalxpress.com/news/2025-01-covid-lab-leak-natural-spillover.html
+[28] https://www.science.org/content/article/cia-bribed-its-own-covid-19-origin-team-reject-lab-leak-theory-anonymous-whistleblower
+[29] https://www.science.org/content/article/cia-bribed-its-own-covid-19-origin-team-reject-lab-leak-theory-anonymous-whistleblower
+[30] https://www.science.org/content/article/cia-bribed-its-own-covid-19-origin-team-reject-lab-leak-theory-anonymous-whistleblower
+[31] https://www.science.org/content/article/cia-bribed-its-own-covid-19-origin-team-reject-lab-leak-theory-anonymous-whistleblower
+[32] https://onlinelibrary.wiley.com/doi/full/10.1111/risa.14291
+[33] https://onlinelibrary.wiley.com/doi/full/10.1111/risa.14291
+[34] https://www.science.org/doi/10.1126/science.369.6503.487
+[35] https://www.thetimes.com/uk/article/inside-wuhan-lab-covid-pandemic-china-america-qhjwwwvm0
+"The investigators spoke to two researchers working at a US laboratory who were collaborating with the Wuhan institute at the time of the outbreak. They said the Wuhan scientists had inserted furin cleavage sites into viruses in 2019 in exactly the way proposed in Daszak’s failed funding application to Darpa."
+[36] https://www.nber.org/papers/w33428
+[37] https://www.science.org/content/article/why-many-scientists-say-unlikely-sars-cov-2-originated-lab-leak
+[38] https://www.who.int/docs/default-source/coronaviruse/who-convened-global-study-of-origins-of-sars-cov-2-china-part-annexes.pdf
+"[page 131]"
+[39] https://www.science.org/content/article/why-many-scientists-say-unlikely-sars-cov-2-originated-lab-leak
+[40] https://www.pnas.org/action/downloadSupplement?doi=10.1073%2Fpnas.2202871119&file=pnas.2202871119.sapp.pdf#%5B%7B%22num%22%3A38%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C69%2C440%2C0%5D
+[41] https://www.frontiersin.org/journals/virology/articles/10.3389/fviro.2022.834808/full
+[42] https://www.biospace.com/tiny-covid-19-gene-sequence-raises-question-but-is-it-only-a-quirky-observation
+[43] https://www.uni-ulm.de/home/uni-aktuell/article/wie-wird-ein-fledermaus-coronavirus-zum-pandemie-ausloeserder-austausch-einer-aminosaeure-laesst-ratg13-mit-menschlichen-zellen-interagieren/
+[44] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[45] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[46] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[47] https://www.nytimes.com/2021/06/23/science/coronavirus-sequences.html
+[48] https://www.science.org/content/article/why-the-us-has-banned-funding-for-chinese-lab-at-center-of-pandemic-origin-dispute
+[49] https://www.cfr.org/backgrounder/will-world-ever-solve-mystery-covid-19s-origin
+[50] https://medicalxpress.com/news/2023-09-china-full-access-covid-ft.html
+[51] https://www.science.org/content/article/why-many-scientists-say-unlikely-sars-cov-2-originated-lab-leak
+[52] https://www.skynews.com.au/world-news/a-mountain-of-circumstantial-evidence-new-us-report-finds-origin-of-covid19-most-likely-a-lab-leak/news-story/a1b106b774f2b8c9dd36ad0b1b9f2fc5
+[53] https://www.nationalreview.com/corner/do-wuhan-institute-of-virology-scientists-often-fall-from-the-buildings-roof/
+[54] https://nypost.com/2023/06/19/10-reasons-we-know-that-covid-19-leaked-from-the-wuhan-lab/
+[55] https://www.dailymail.co.uk/news/article-12205705/Chinese-military-expert-filed-patent-Covid-vaccine-died-mysterious-circumstances.html
+[56] https://www.thesun.co.uk/news/22732205/chinese-scientist-vaccine-patent-dead-wuhan-lab-leak/
+[57] https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources/Perennial_sources#Legend
+[58] https://www.nature.com/articles/d41586-023-00283-y
+[59] https://www.voanews.com/a/covid-19-pandemic_who-finds-no-evidence-covid-19-outbreaks-wuhan-december-2019/6201813.html
+[60] https://www.science.org/content/article/weve-done-nothing-wrong-ecohealth-leader-fights-charges-research-helped-spark-covid-19
+[61] https://theintercept.com/2021/09/06/new-details-emerge-about-coronavirus-research-at-chinese-lab/
+[62] https://www.pnas.org/action/downloadSupplement?doi=10.1073%2Fpnas.2202871119&file=pnas.2202871119.sapp.pdf#%5B%7B%22num%22%3A38%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C69%2C440%2C0%5D
+[63] https://www.cell.com/cell/fulltext/S0092-8674\(25\)00353-8
+[64] https://www.discovermagazine.com/the-sciences/evidence-of-origins-of-the-covid-19-outbreak-disputes-the-lab-leak-theory
+[65] https://en.wikipedia.org/wiki/SARS-CoV-2#Reservoir_and_origin\)\(
+[66] https://www.washingtonpost.com/world/2021/08/12/who-origins-embarek/
+[67] https://en.wikipedia.org/wiki/Lothar_H._Wieler
+[68] https://www.zeit.de/wissen/2025-03/lothar-wieler-ursprung-coronavirus-laborhypothese
+[69] https://project-evidence.github.io/
+[70] https://project-evidence.github.io/#%28part._job-posts%29
+[71] https://www.nytimes.com/interactive/2022/02/26/science/covid-virus-wuhan-origins.html
+[72] https://www.pnas.org/action/downloadSupplement?doi=10.1073%2Fpnas.2202871119&file=pnas.2202871119.sapp.pdf#%5B%7B%22num%22%3A38%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C69%2C440%2C0%5D
+[73] https://www.biorxiv.org/content/10.1101/2021.03.08.434390v1.full
+[74] https://en.wikipedia.org/wiki/Yunnan
+[75] https://en.wikipedia.org/wiki/Xishuangbanna_Tropical_Botanical_Garden
+[76] https://doi.org/10.1038%2Fd41586-021-02596-2
+[77] https://hal.archives-ouvertes.fr/hal-03417488/file/986c09ca-d494-4a7c-a65b-9eec9c0a06b8.pdf
+[78] https://en.wikipedia.org/wiki/RmYN02
+[79] https://doi.org/10.1038%2Fd41586-021-02596-2
+[80] https://www.researchsquare.com/article/rs-885194/v1
+[81] https://doi.org/10.1093%2Fve%2Fveac046
+[82] https://www.nytimes.com/2022/06/09/science/covid-origins-who-report-china.html
+[83] https://doi.org/10.21203%2Frs.3.rs-885194%2Fv1
+[84] https://www.science.org/content/article/pandemic-start-anywhere-but-here-argue-papers-chinese-scientists-echoing-party-line
+[85] https://doi.org/10.1016%2Fj.cell.2021.06.008
+[86] https://en.wikipedia.org/wiki/Yunnan
+[87] https://en.wikipedia.org/wiki/Xishuangbanna_Tropical_Botanical_Garden
+[88] https://www.nytimes.com/interactive/2022/02/26/science/covid-virus-wuhan-origins.html
+[89] https://www.nytimes.com/2023/03/16/science/covid-wuhan-market-raccoon-dogs-lab-leak.html
+[90] https://www.scientificamerican.com/article/what-new-evidence-from-the-wuhan-market-tells-us-about-covids-origins1/
+[91] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[92] https://www.technologyreview.com/2021/03/26/1021263/bat-covid-coronavirus-cause-origin-wuhan/
+[93] https://doi.org/10.1016%2FS0140-6736%2820%2930183-5
+[94] https://nypost.com/2022/02/26/new-study-finds-wuhan-china-market-likely-source-of-covid/
+[95] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[96] https://www.cell.com/cell/fulltext/S0092-8674\(21\)00991-0
+[97] https://en.wikipedia.org/wiki/Huanan_Seafood_Wholesale_Market
+[98] https://public.substack.com/p/first-people-sickened-by-covid-19
+[99] https://www.wsj.com/amp/articles/u-s-funded-scientist-among-three-chinese-researchers-who-fell-ill-amid-early-covid-19-outbreak-3f919567
+[100] https://theintercept.com/2023/06/17/covid-origin-wuhan-patient-zero/
+[101] https://www.nytimes.com/2023/06/23/us/politics/covid-lab-leak-wuhan-report.html
+[102] https://www.wsj.com/articles/intelligence-on-sick-staff-at-wuhan-lab-fuels-debate-on-covid-19-origin-11621796228
+[103] https://www.nytimes.com/2023/06/21/us/politics/covid-pandemic-lab-leak-intelligence.html
+[104] https://www.nbcnews.com/health/health-news/u-s-intel-report-identified-3-wuhan-lab-researchers-who-n1268327
+[105] https://www.nytimes.com/2023/06/21/us/politics/covid-pandemic-lab-leak-intelligence.html
+[106] https://edition.cnn.com/2021/05/23/politics/us-intelligence-report-wuhan-lab-researchers-coronavirus-origin/index.html
+[107] https://en.wikipedia.org/wiki/COVID-19_testing
+[108] https://www.science.org/content/article/ridiculous-says-chinese-scientist-accused-being-pandemic-s-patient-zero
+[109] https://www.dni.gov/files/ODNI/documents/assessments/Report-on-Potential-Links-Between-the-Wuhan-Institute-of-Virology-and-the-Origins-of-COVID-19-20230623.pdf
+[110] https://www.science.org/content/article/ridiculous-says-chinese-scientist-accused-being-pandemic-s-patient-zero
+[111] https://medicalxpress.com/news/2023-06-evidence-covid-chinese-lab-intelligence.html
+[112] https://www.bbc.com/news/world-us-canada-64806903
+[113] https://www.cnn.com/2023/02/26/politics/covid-lab-leak-wuhan-china-intelligence/index.html
+[114] https://www.dw.com/en/covid-pandemic-likely-unleashed-by-lab-mishap-germanys-bnd/a-71897701
+[115] https://dnyuz.com/2025/01/25/c-i-a-now-favors-lab-leak-theory-to-explain-covids-origins/
+[116] https://arpa-e.energy.gov/news-and-events/news-and-insights/us-department-energy-announces-15-million-develop-new-technologies-bioenergy-crop-genetic-engineering
+[117] https://www.energy.gov/science/ber/biological-and-environmental-research
+[118] https://edition.cnn.com/2023/05/17/politics/senate-gop-covid-origins-report/index.html
+[119] https://edition.cnn.com/2023/02/26/politics/covid-lab-leak-wuhan-china-intelligence/index.html
+[120] https://www.science.org/content/article/house-panel-concludes-covid-19-pandemic-came-lab-leak
+[121] https://oversightdemocrats.house.gov/news/press-releases/ranking-member-ruiz-leads-select-subcommittee-democrats-releasing-final-report
+[122] https://www.theguardian.com/society/2025/jan/26/cia-now-backs-lab-leak-theory-to-explain-origins-of-covid-19
+[123] https://www.dw.com/en/covid-pandemic-likely-unleashed-by-lab-mishap-germanys-bnd/a-71897701
+[124] https://www.dw.com/en/covid-pandemic-likely-unleashed-by-lab-mishap-germanys-bnd/a-71897701
+[125] https://usrtk.org/wp-content/uploads/2025/03/6-20200625-SARS-CoV-2-Genome-Analysis.pdf
+[126] https://usrtk.org/covid-19-origins/dia-analysis-covid-may-have-come-from-wuhan-lab/

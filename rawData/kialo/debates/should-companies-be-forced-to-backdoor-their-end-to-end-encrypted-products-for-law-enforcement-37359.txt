@@ -1,0 +1,196 @@
+Discussion Name:
+Should companies be forced to backdoor their end-to-end encrypted products for law enforcement?
+
+1. Thesis:
+Companies should not be forced to backdoor end-to-end encryption in their products for law enforcement agencies.
+
+  1.1. Con:
+  Access to unencrypted data would make it easier for law enforcement agencies to prevent crime and terrorism.
+
+    1.1.1. Pro:
+    Law enforcement agencies today cannot analyse the communicated content as it is mostly encrypted and are thus not able to detect crimes before these are acted out.
+
+    1.1.2. Con:
+    This would not help law enforcement, unless you outlaw open source software and general computing devices, as these allow people, and criminals, to write and use their own non-backdoored end-to-end encrypted services.
+
+      1.1.2.1. Pro:
+      Outlawing the distribution and use of non-backdoored end-to-end encrypted services will not prevent criminals and terrorists from using these, if the crimes they commit face more dire sentences than the crime of using aforementioned services, which is quite likely to be the case.
+
+        1.1.2.1.1. Pro:
+        Using secure end-to-end encrypted services would not carry a sentence worse than participating in terrorist activities.
+
+      1.1.2.2. Pro:
+      Outlawing general computing devices is a ridiculous idea and not possible.
+
+      1.1.2.3. Pro:
+      Outlawing people people to write their own software seems like a ridiculous and unworkable idea.
+
+  1.2. Pro:
+  This would break all trust in e2e encryption.
+
+    1.2.1. Con:
+    Very few users pay more than lip service to the importance of privacy.
+
+      1.2.1.1. Pro:
+      Most people are absolutely fine using services that do not e2e encrypt data. Look at the popularity of Snapchat, Instagram, Twitter, Facebook Messenger, Gmail and email in general.
+
+        1.2.1.1.1. Con:
+        Facebook announced [1] in 2019 that their new Messenger will work across WhatsApp, Instagram, and Facebook, and will be e2e encrypted.
+
+          1.2.1.1.1.1. Con:
+          One of FB's leading privacy engineers said [2] in early 2020 that fully encrypted FB Messenger is "years away".
+
+          1.2.1.1.1.2. Con:
+          This interoperability has nothing to do with privacy, but with them doing this to make a breaking up and splitting off of Instagram and Whatsapp harder/impossible.
+
+        1.2.1.1.2. Con:
+        FB Messenger actually has the ability to encrypt messages e2e, but I have never seen anyone use it. If you activate it you can't use the web client anymore.
+
+    1.2.2. Pro:
+    Businesses that operate in other nations than the one that the service provider offering the encrypted communication is in, would be afraid and sometimes forbidden, to use a service that could easily be spied upon by the intelligence services of whichever nation the service provider is located in.
+
+  1.3. Con:
+  Companies would have more control over what content gets shared on their services.
+
+    1.3.1. Pro:
+    Companies will be able to deliver more tailored content to users.
+
+      1.3.1.1. Con:
+      Companies are already able to tell a lot [3] from online behavior.
+
+    1.3.2. Con:
+    Companies do not want to have more control over what gets shared on their services, as they are required by law to police these and it just makes it more expensive for them to operate their services.
+
+      1.3.2.1. Pro:
+      This is the reason why Facebook, for now, stopped getting rid of Whatsapp's e2e encryption.
+
+    1.3.3. Pro:
+    Messenger forbids sharing certain links etc, they get auto-deleted. Same for certain illegal materials. They are able to do this because they can analyse the messages. If these were e2e encrypted they won't be able to do this anymore. 1 [4] 2 [5] 3 [6]
+
+      1.3.3.1. Pro:
+      For instance images are fingerprinted for pedophile materials etc. and you will get into trouble for sharing these.
+
+      1.3.3.2. Pro:
+      It's a major problem for FB with Whatsapp in India, where it's used to disseminate misinformation via private groups and FB can't stop this.
+
+  1.4. Pro:
+  If a service would backdoor e2e encryption for one nation, all other nations, some of which would not be considered democratic, would force the service to provide them with the same decryption capabilities, which would allow them to see everybody's unencrypted messages.
+
+    1.4.1. Pro:
+    If services wouldn't comply, they would not be allowed to offer their services in a country. As businesses are rational commercial actors, this would mean that they would lose market share, which they wouldn't want. Thus shareholders would, in a way, force them to comply and offer the decryption capabilities to most countries.
+
+    1.4.2. Pro:
+    Many governments could use this capability to crack down on protestors and agitators.
+
+      1.4.2.1. Pro:
+      For example, the Chinese government already monitors users' messages on apps like WeChat [7]. This would give other authoritarian governments the ability to surveil political opponents.
+
+      1.4.2.2. Pro:
+      Even democratic governments could use to crackdown on opposition. If Trump designates 'Antifa' a terrorist organization [8], backdoors would allow him to enact violence on protestors.
+
+  1.5. Pro:
+  This would lower everybody's security / privacy, as the keys required to decrypt data would most probably leak over time.
+
+    1.5.1. Pro:
+    Disastrous security incidents, like the recent Solar Winds incident, where even the US National Nuclear Security Administration and the Energy Department were compromised, would certainly lead to golden keys being compromised too. 1 [9] 2 [10] 3 [11]
+
+    1.5.2. Pro:
+    Even if governments were to have perfect security and were able to secure the golden keys, all the companies that also have to secure the golden keys for their respective services, often would not be able to properly do so, as they lack the resources.
+
+    1.5.3. Pro:
+    End-to-end encryption has the nice property that you do not have to trust the operators of the underlying services as much, as even if they get compromised, attackers would only get the encrypted data and metadata, but not the actual content.
+
+    1.5.4. Pro:
+    It would quite likely not be noticed for some time if universal decryption keys leak, and everybody's security during that time would be compromised.
+
+    1.5.5. Pro:
+    The law enforcement agencies that would use these services would not want to share the data that they want to decrypt with the commercial entities, thus they would want the ability to decrypt the messages themselves. For that they would need to have the keys themselves.
+
+      1.5.5.1. Pro:
+      National entities would not want to share with the commercial operator, situated in one nation, who they are investigating, as this could be counter to the national interests of the country that the commercial operator is situated in.
+
+    1.5.6. Pro:
+    Law enforcement agencies are often underfunded, often have lacking IT security and thus the decryption keys would be extracted via sophisticated hacking attacks.
+
+    1.5.7. Pro:
+    Eventually, not only state actors but also criminals and perhaps even the general public, would have access to the decryption keys.
+
+      1.5.7.1. Pro:
+      Exploits usually percolate to the general public, the same would happen here with hacked keys.
+
+      1.5.7.2. Con:
+      Many firms hire former hackers [12] to stress test their systems. Perhaps some information will leak, but firms will be able to constantly update their systems to ensure those leaks cause little harm.
+
+        1.5.7.2.1. Con:
+        If encryption keys leak, then companies would have to create a new key and repeat the process.
+
+  1.6. Pro:
+  Many organizations and individuals rely on encryption for their safety.
+
+    1.6.1. Con:
+    Many people are overly reliant [13] on E2E encryption.
+
+      1.6.1.1. Pro:
+      Encrypted messaging apps, for example, are vulnerable to being read while a phone is unattended.
+
+        1.6.1.1.1. Pro:
+        Privacy advocates suggest protecting [14] both your phone and the app with passwords.
+
+    1.6.2. Pro:
+    Backdoors may inhibit firms from expanding to foreign countries if they worry a government may monitor their communications to steal intellectual property [15].
+
+  1.7. Con:
+  Providing such backdoors would make it easier for law enforcement to find evidence.
+
+    1.7.1. Con:
+    The FBI was able to unlock an encrypted iPhone [16] without Apple's help, suggesting that they can break encryption when needed.
+
+    1.7.2. Con:
+    People who really care about privacy would start using open source, non-mainstream e2e encrypted messengers that cannot be forced to have "front doors".
+
+      1.7.2.1. Con:
+      Even these need central infrastructure on the net for storing messages before they could be deleted and those could be blocked on a country level or the entities that pay for them sued / embargoed.
+
+    1.7.3. Con:
+    This would also provide a lot of personal information that isn't necessarily the evidence law enforcement was looking for.
+
+      1.7.3.1. Pro:
+      For example, a data dump of a person's personal messages might reveal medical information.
+
+    1.7.4. Pro:
+    Monitoring people's online activity might help law enforcement to prevent violence from 'lone wolves' [17].
+
+    1.7.5. Con:
+    -> See 1.1.2.
+
+  1.8. Pro:
+  -> See 1.7.2.
+
+  1.9. Pro:
+  People would face further surveillance.
+
+    1.9.1. Con:
+    Most people are not doing anything illegal, so it doesn't matter if law enforcement can look at their online messages.
+
+      1.9.1.1. Con:
+      Many do not trust their government [18], and thus will still feel uncomfortable even if they are not doing anything illegal.
+
+Sources:
+[1] https://www.engadget.com/2019-04-30-facebook-will-let-users-chat-across-messenger-instagram-and-wha.html
+[2] https://www.wired.com/story/facebook-messenger-end-to-end-encryption-default/
+[3] https://www.forbes.com/sites/bernardmarr/2016/03/08/21-scary-things-big-data-knows-about-you/#5debba866e7d
+[4] https://www.reddit.com/r/facebook/comments/bds5ip/messenger_is_censoring_certain_links_in_personal/
+[5] https://www.thewrap.com/facebook-says-it-scans-messenger-conversations/
+[6] https://www.bloomberg.com/news/articles/2018-04-04/facebook-scans-what-you-send-to-other-people-on-messenger-app
+[7] https://www.npr.org/2019/08/29/751116338/china-intercepts-wechat-texts-from-u-s-and-abroad-researcher-says
+[8] https://www.bbc.co.uk/news/world-us-canada-52868295
+[9] https://www.politico.com/news/2020/12/17/nuclear-agency-hacked-officials-inform-congress-447855
+[10] https://msrc-blog.microsoft.com/2020/12/31/microsoft-internal-solorigate-investigation-update/
+[11] https://www.wsj.com/articles/agencies-hacked-in-foreign-cyber-espionage-campaign-11607897866
+[12] https://online.maryville.edu/blog/why-top-companies-hire-hackers/
+[13] https://www.wired.com/story/encrypted-messaging-isnt-magic/
+[14] https://www.expressvpn.com/blog/password-protect-messaging-apps/
+[15] https://www.cnbc.com/2019/02/28/1-in-5-companies-say-china-stole-their-ip-within-the-last-year-cnbc.html#:~:text=One%20in%20five%20North%20American,them%20over%20the%20past%20decade.
+[16] https://www.nytimes.com/2016/03/29/technology/apple-iphone-fbi-justice-department-case.html
+[17] http://visionofhumanity.org/terrorism/increase-in-self-radicalised-lone-wolf-attackers-2/
+[18] https://www.oecd.org/gov/trust-in-government.htm

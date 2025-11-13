@@ -1,0 +1,884 @@
+Discussion Name:
+Should Laptops be Allowed in University Classrooms?
+
+1. Thesis:
+Laptops should be allowed in the classroom.
+
+  1.1. Pro:
+  Laptops in the classroom can make education more accessible.
+
+    1.1.1. Con:
+    Laptops can discourage students from engaging with others in the classroom.
+
+      1.1.1.1. Con:
+      Not using a laptop does not ensure better engagement with others.
+
+      1.1.1.2. Con:
+      Studies indicate that the majority of students believe that a laptop ban would either have no effect on their own class involvement or affect it negatively (Borbone, p. 64 [1]).
+
+      1.1.1.3. Pro:
+      Laptop use may mean that students are narrowly focused on the screen in front of them rather than on the classroom environment as a whole.
+
+    1.1.2. Pro:
+    Laptops give students access to more educational resources.
+
+      1.1.2.1. Pro:
+      Laptops provide students with a convenient and fast way to look up simple information, such as the meaning of a word, or to fact check something said in class.
+
+        1.1.2.1.1. Con:
+        Much of the information available online may be incomplete, missing context or factually incorrect.
+
+      1.1.2.2. Con:
+      Many online academic libraries or journals require a paid subscription [2] to access.
+
+        1.1.2.2.1. Pro:
+        Many e-books are more expensive than the print version of the same publication [3].
+
+        1.1.2.2.2. Pro:
+        Many of these subscriptions to academic journals are expensive [4].
+
+        1.1.2.2.3. Con:
+        Educational insitutions often provide their students with access [5] to academic libraries and online journals. Thus, there is no additional cost required on part of the student.
+
+      1.1.2.3. Pro:
+      If a publication is not available at a local library, students may be able to access a publication through use of their laptop.
+
+      1.1.2.4. Pro:
+      Students can carry a limited number of physical books with them at any given point in time. When accessing online publications via their laptops, they are under no such limitations.
+
+        1.1.2.4.1. Pro:
+        JSTOR [6] provides access to over 12 million resources across 75 different disciplines.
+
+        1.1.2.4.2. Pro:
+        If students have multiple classes in different subjects on the same day, using a laptop to access publications online is likely to be more practical than carrying physical books.
+
+    1.1.3. Pro:
+    Students have more opportunities to contribute if laptops are used.
+
+      1.1.3.1. Pro:
+      Tools for in-class use can allow students to ask questions without disrupting the lecture and without doing so in front of others, for example if they are shy (Shaw at al., p. 9 [7]).
+
+        1.1.3.1.1. Pro:
+        Laptops create the opportunity for students to participate in an anonymous fashion which can encourage those who are shy or insecure - or hold contentious views - to engage with teachers and other students.
+
+        1.1.3.1.2. Pro:
+        Beyond that, the questions students ask and the discussions they have via laptops are usually saved and can be accessed later, thus making them valuable beyond the time spent in the classroom.
+
+        1.1.3.1.3. Con:
+        If students are shy, they can stay behind after class or email the lecturer after class to ask any questions they have.
+
+      1.1.3.2. Con:
+      Allowing laptop use in the classroom does not guarantee that all students will have a laptop. Thus, teachers cannot plan classroom activites that involve laptop use without the risk that some students will not be able to contribute to those activities.
+
+      1.1.3.3. Pro:
+      Teachers can use tools [8] that facilitate the integration of polls, surverys or other participatory activities into the classroom.
+
+    1.1.4. Con:
+    In cases where educational institutions do not provide laptops to students, the cost of purchasing a laptop may undermine access to education for those who cannot afford to puchase one.
+
+      1.1.4.1. Con:
+      Students having the freedom to use a laptop in class does not require that they do so.
+
+      1.1.4.2. Con:
+      Laptops give free and easy access to a digital alternative [9] to otherwise expensive physical materials - such as textbooks, notepads and stationary.
+
+        1.1.4.2.1. Pro:
+        Students, educational organisations and teachers [10] often spend a significant amount of money on stationary and organisation. Using a laptop is likely to remove the need for this expenditure.
+
+        1.1.4.2.2. Pro:
+        Laptops allow students to use digital note-taking software [11] instead of notepads.
+
+      1.1.4.3. Pro:
+      Some students do not have access to reliable laptops outside of the classroom [12] and thus may struggle to develop technological competence outside of the classroom.
+
+    1.1.5. Pro:
+    Software-based testing and instruction can better adapt to the varying needs of students.
+
+      1.1.5.1. Pro:
+      -> See 1.1.3.1.
+
+      1.1.5.2. Con:
+      Students tend to have similar learning requirements. For example, the idea of different learning styles working better for some students has proven to be false [13].
+
+      1.1.5.3. Pro:
+      Laptops can facilitate the use of screen readers [14] and speech synthesizers.
+
+        1.1.5.3.1. Con:
+        Students with particular needs can be exempt from any general ban of laptops in classrooms.
+
+  1.2. Pro:
+  Laptops improve the learning process.
+
+    1.2.1. Con:
+    Laptop use in the classrom leads to worse academic performance for students.
+
+      1.2.1.1. Con:
+      Laptops can help students better understand curriculum content.
+
+        1.2.1.1.1. Pro:
+        Students in a study on the use of laptops in combination with programs designed for class purposes indicated that they believe their learning benefited and that they learned more than they would have otherwise (Samson, p. 17, 18 [15]; Zhu et al., p. 3 [16]).
+
+        1.2.1.1.2. Pro:
+        Laptops help students with understanding material in situations when they are not able to comprehend the teacher.
+
+          1.2.1.1.2.1. Pro:
+          Students are able to look up alternative explanations of the same concept or idea, often given by other academics or experts which may help the student understand better.
+
+        1.2.1.1.3. Pro:
+        Laptops in the classroom allows many students to complete learning tasks faster. This enables students to cover more ground.
+
+          1.2.1.1.3.1. Pro:
+          Many college students, as digital natives, type faster than they can write on paper (Horne et al., p. 7 [17]).
+
+            1.2.1.1.3.1.1. Con:
+            The speed of taking notes is in no way a reflection of the benefits laptops could bring to note-taking or learning. Taking more/faster notes is not equal to taking better notes (quantity/quality).
+
+              1.2.1.1.3.1.1.1. Pro:
+              The notes students take with laptops are worse than those they write by hand as they tend to transcribe lectures verbatim instead of processing them. Consequently, this hurts their learning (Mueller/Oppenheimer, p. 1159 [18]).
+
+                1.2.1.1.3.1.1.1.1. Con:
+                As critics of this argument point out, different students may have different styles of note-taking and learning. Laptops allow those who prefer verbatim notes to effectively take them during class (Murray, p. 202 [19]).
+
+                1.2.1.1.3.1.1.1.2. Con:
+                In a study among law students, seven out of ten stated that they are not taking verbatim notes but rather processing and summarizing class contents (Murray, p. 204 [20]).
+
+                  1.2.1.1.3.1.1.1.2.1. Con:
+                  Self-reported evidence [21] is nowhere close to an accurate form of data-collection. The students might think their note-taking is not verbatim, this does not mean their notes are actually processed or summarized in a learning-advancing way.
+
+                1.2.1.1.3.1.1.1.3. Pro:
+                In some studies it is shown that students who take notes by hand produce better notes (in regards to learning results) than digital note-takers (2014, Mueller, Oppenheimer [22]).
+
+        1.2.1.1.4. Con:
+        Laptops give students immediate access to a variety of information available online that may ultimately undermine their understanding of the topic at hand.
+
+          1.2.1.1.4.1. Con:
+          -> See 1.1.2.1.
+
+          1.2.1.1.4.2. Pro:
+          -> See 1.1.2.1.1.
+
+          1.2.1.1.4.3. Pro:
+          Classroom lectures are often structured in a way that intends to give the student a comprehensive knowledge base surrounding the topic at hand. Searching for information online would not provide a similarly well structured learning experience.
+
+      1.2.1.2. Pro:
+      The academic performance of students who were exposed to students (by sitting behind them) who are using a laptop and multitasking on it was worse than the performance of students without a laptop in sight (Sana et al., p. 29 [23]).
+
+      1.2.1.3. Pro:
+      The memory of students using laptops in the classroom is worse than that of students not using laptops (Hembrooke/Gay, p. 9 [24]; Wood et al, p. 369 [25]; Risko et al., p. 281 [26]).
+
+        1.2.1.3.1. Con:
+        At the same time, the precise nature of this relationship is not clear. As researchers emphasize for example, this effect can be observed for Facebook use - but not for answering emails (Wood at al., p. 372 [27]).
+
+      1.2.1.4. Pro:
+      Many studies have established a correlation between laptop use and declining academic performance.
+
+        1.2.1.4.1. Pro:
+        One study has established a negative correlation between the length of students' web-browsing on their laptops in class and their academic success (Grace-Martin/Gay, p. 102 [28]).
+
+          1.2.1.4.1.1. Con:
+          At the same time, this study notes that laptop use does not necessarily impede academic success. The number of web-browsing sessions during class, for example, correlated with higher academic performance (Grace-Martin/Gay, p. 102 [29]).
+
+        1.2.1.4.2. Pro:
+        A study conducted among students in several economics classes, some of which were allowed to use laptops or tablets, some of which were not, concluded that computer devices seem to have a "substantial negative effect on academic performance" (Carter et al, p. 25 [30]).
+
+          1.2.1.4.2.1. Pro:
+          As the study emphasizes, these results hold even true for cases in which devices are used in a manner that allows the professor to monitor them, e.g. by having tablets lying flat on the desk (Carter et al., p. 26 [31]).
+
+        1.2.1.4.3. Pro:
+        A study among students in a psychology course concluded that the "success in the class was negatively related to the level of laptop use" (Fried, p. 911 [32]).
+
+        1.2.1.4.4. Pro:
+        A study of various laptop-optional classes at a school that requires students to own a laptop concluded that there are indications that laptop "use significantly worsens academic performance" (Patterson/Patterson, p. 16 [33]).
+
+          1.2.1.4.4.1. Pro:
+          As the authors emphasize, they consider their study to be among the first to allow for conclusions about the causal linkage between laptop use and academic success (Patterson/Patterson, p. 5 [34]).
+
+        1.2.1.4.5. Pro:
+        Among students in a biology class, the percentage of laptop users earning A's was significantly lower than that of students not using a laptop (Aguilar-Roca et al., p. 1306 [35]).
+
+          1.2.1.4.5.1. Con:
+          The sample size of this study is limited to a single biology class.
+
+        1.2.1.4.6. Con:
+        Studies that correlate laptop use with academic success are generally unable to establish a causal connection, as many authors concede (Aguilar-Roca et al., p. 1304 [36]; Fried, p. 911 [37]; Carter et al., p. 25 [38]; Kraushaar/Novak, p. 249 [39]; Murray, p. 221 [40]).
+
+    1.2.2. Pro:
+    Students prefer using laptops in the classroom.
+
+      1.2.2.1. Con:
+      The use of laptops results in lower student satisfication levels.
+
+        1.2.2.1.1. Pro:
+        In one study among business students, those using laptops reported a lower satisfaction with their education than those not using laptops (Wurst et al., p. 1774 [41]).
+
+        1.2.2.1.2. Con:
+        Studies pointing in this direction usually caution that these effects might grow weaker as students grow accustomed to and proficient in working with the new technologies at their hands (Wurst et al, p. 1774 [42]; Kay, p. 1278 [43]).
+
+        1.2.2.1.3. Con:
+        Studies demonstrate that students tend to oppose the ban of laptops from classrooms.
+
+          1.2.2.1.3.1. Pro:
+          In one survey, less than 10% of students supported a laptop ban, regardless of whether they themselves use one to take notes or not (Aguilar-Roca et al., p. 1306 [44])
+
+          1.2.2.1.3.2. Pro:
+          -> See 1.1.1.2.
+
+      1.2.2.2. Pro:
+      Laptops are an easy method for students to organize their work.
+
+        1.2.2.2.1. Pro:
+        Laptops allow for a better note-taking experience.
+
+          1.2.2.2.1.1. Con:
+          -> See 1.2.1.1.3.1.1.1.
+
+          1.2.2.2.1.2. Pro:
+          Handwritten notes are difficult to share among students. Notes written on a laptop can though easily be shared and compared.
+
+            1.2.2.2.1.2.1. Pro:
+            The sharing of notes can facilitate the production of notes that are higher in quality, more thorough and including a variety of interpretations of the content studied.
+
+          1.2.2.2.1.3. Pro:
+          Taking digital notes doesn't use paper and avoids the need to print out lecture notes, which is better for the environment.
+
+            1.2.2.2.1.3.1. Con:
+            Students may still take their own notes and then choose to print them out.
+
+          1.2.2.2.1.4. Con:
+          Students self-report that they utilize a laptop for note-taking first and foremost out of convenience. Those who are primarily interested in learning outcomes tend to take notes on paper (Aguilar-Roca et al., p. 1304 [45]).
+
+          1.2.2.2.1.5. Pro:
+          Note-taking on a laptop allows the convenient revision and structuring of notes, and the linkage of notes with other materials, for example links to relevant online materials (see Murray, p. 205 [46]).
+
+            1.2.2.2.1.5.1. Pro:
+            If a lecturer uses PowerPoint presentations, laptops allow students to conveniently add comments to the slides.
+
+              1.2.2.2.1.5.1.1. Con:
+              You do not need a laptop to annotate PowerPoint presentations, the presentations could also be printed beforehand and annotated by hand.
+
+            1.2.2.2.1.5.2. Con:
+            Students employ different revision techniques [47]. Not all of these techniques require access to a laptop.
+
+          1.2.2.2.1.6. Pro:
+          Students seem to appreciate laptops for the purpose of note-taking. In one survey, nine out of ten laptop users stated that they use the device for this purpose (Murray, p. 211 [48]).
+
+            1.2.2.2.1.6.1. Pro:
+            -> See 1.2.1.1.3.1.
+
+            1.2.2.2.1.6.2. Pro:
+            In one survey, three out of four laptops users self-reported that their lecture notes were not as good as usual in classes that ban laptops (McCreary, p. 1035 [49]).
+
+              1.2.2.2.1.6.2.1. Con:
+              Self-reporting [50] is known to have many biases so it cannot be used as a solid argument.
+
+          1.2.2.2.1.7. Con:
+          Some studies [51] show virtually no difference between note-taking by hand versus using a laptop.
+
+        1.2.2.2.2. Pro:
+        It is more convenient to use a laptop to store, organise and search for documents and files.
+
+          1.2.2.2.2.1. Pro:
+          Tools like OneNote [52] and Evernote help students to organize their notes, back them up and synchronize them across multiple devices.
+
+          1.2.2.2.2.2. Con:
+          Laptops are only easy for students to organise their work if they have good digital literacy skills. Students who have limited digital literacy skills, a laptop is a poor device for organising work.
+
+            1.2.2.2.2.2.1. Con:
+            Those students can simply use another tools to organize their work
+
+            1.2.2.2.2.2.2. Con:
+            Computer literacy should be promoted even if some find using computers difficult. The primary way of promoting literachy is by by interacting and using computers.
+
+            1.2.2.2.2.2.3. Con:
+            Most modern students have grown up using computers and developed competence in using them.
+
+              1.2.2.2.2.2.3.1. Con:
+              One study [53] finds that having access to a computer does not necessarily equate to digital literacy.
+
+            1.2.2.2.2.2.4. Pro:
+            Files can be difficult to locate if not appropriately named and stored in a computer.
+
+            1.2.2.2.2.2.5. Pro:
+            With the growth of cloud storage [54], locating a file can be increasingly complicated.
+
+            1.2.2.2.2.2.6. Pro:
+            Students may not be accustomed to backing up their devices due to poor digital literacy. In such cases, files may be lost.
+
+          1.2.2.2.2.3. Pro:
+          Apps such as Google Keep [55] can enable students to keep track of all their notes by class, including colour coding. This allows easy retrieval of notes at exam period.
+
+        1.2.2.2.3. Con:
+        Students may find it easier to oranize their work through traditional methods such as using a folder or binder.
+
+      1.2.2.3. Con:
+      According to one study, about half of the students who generally do not use a laptop support restrictions on their use, and about a third a laptop ban (McCreary, p. 1307 [56]).
+
+        1.2.2.3.1. Con:
+        In the same study's sample, almost 80% of participants state that they always use a laptop. The number of students who support a ban is, as a share of the total sample, therefore less than one in ten (McCreary, p. 1018 [57]).
+
+      1.2.2.4. Pro:
+      Studies show that students generally prefer to use laptops in the classroom.
+
+        1.2.2.4.1. Pro:
+        Surveys indicate that more than half of all students believe that they learn best with the help of laptops and that they enjoy it the most compared to the use of other devices or the use of no electronic devices at all (Pearson, p. 29 [58]).
+
+        1.2.2.4.2. Pro:
+        Surveys indicate that about eight out of ten students would like to use a laptop frequently during the next school year, indicating students' appreciation of the technology in classroom settings (Pearson, p. 47 [59]).
+
+      1.2.2.5. Pro:
+      Adult students who pay for the education they receive should be able to make the decision of whether they want to use laptops in class on their own.
+
+        1.2.2.5.1. Con:
+        Laptop use can distract other students in the classroom.
+
+          1.2.2.5.1.1. Con:
+          Many students work in libraries where they are exposed to many other students using laptops.
+
+            1.2.2.5.1.1.1. Con:
+            The only students that work in libraries are those who do not have a serious issue with laptop noise. The students who do have problems with it don't go to the library.
+
+            1.2.2.5.1.1.2. Con:
+            Students are able to use noise cancelling earbuds in libraries. They are likely less able to do this in the classroom, as the teacher or lecturer demands their attention.
+
+          1.2.2.5.1.2. Con:
+          If students feel that they are distracted from the class because of their laptop, they can always choose to not use it.
+
+            1.2.2.5.1.2.1. Con:
+            The issue of banning laptops in educational settings is related to the concept of nudging [60] which aims at directing people's behaviour away from actions that might be detrimental for them even though they might enjoy a certain activity.
+
+              1.2.2.5.1.2.1.1. Pro:
+              It is difficult to forgo short-term distractions and pleasures. Students thus engage in a lot of behaviors that they know that their might go against their interests in the long-term, for example not doing their homework.
+
+            1.2.2.5.1.2.2. Pro:
+            The students is the person best able to accurately assess whether they are distracted by use of a laptop and whether they find it more useful to not use one in the classroom.
+
+          1.2.2.5.1.3. Pro:
+          Students who do not use laptops themselves often get distracted looking at the laptop screens of other students (McCreary, p. 1029 [61]).
+
+          1.2.2.5.1.4. Pro:
+          Seven out of ten students in one survey named curiosity as the reason for why they get distracted by other students' laptop use (Borbone, p. 50 [62]).
+
+          1.2.2.5.1.5. Pro:
+          In one survey, almost half of all students indicate that they are bothered, annoyed or distracted by the laptop use of other students (Borbone, p. 55 [63]).
+
+          1.2.2.5.1.6. Con:
+          As laptop use becomes more normalised in the classroom, students will be able to to better refocus their attention.
+
+          1.2.2.5.1.7. Pro:
+          No other factor has been described by students themselves as more distracting in classroom lectures than the laptop use of other students, including the talking and fidgeting of other students and one's own laptop use (Fried, p. 911 [64]).
+
+        1.2.2.5.2. Pro:
+        Most college students have the legal freedom to purchase a gun or enroll in the military. Prohibiting them from using a laptop in class is thus a disproportionate restriction.
+
+          1.2.2.5.2.1. Con:
+          Prohibiting laptop use in the classroom is less about restricting the freedom of students and more about an optimal envrionment for learning.
+
+        1.2.2.5.3. Con:
+        Enrolling in a course does not mean the student can make decision about how the course is run.
+
+          1.2.2.5.3.1. Pro:
+          In a classroom context, the authority for deciding what is taught and how assessment occurs, resides with educators. A decision regarding whether technology is integrated into the classroom also falls within this domain and thus should be decided by the educator.
+
+        1.2.2.5.4. Pro:
+        Students should be given the autonomy to choose whether they would like to bear the costs of a laptop.
+
+          1.2.2.5.4.1. Pro:
+          -> See 1.1.4.1.
+
+          1.2.2.5.4.2. Pro:
+          Many students are likely to purchase laptops regardless of whether laptops are used in the classroom or not. Thus, not allowing laptops in the classroom would not prevent students from incurring this expense.
+
+            1.2.2.5.4.2.1. Pro:
+            According to surveys, nine out of ten students own and use a laptop already. Few would therefore feel any pressure to buy one (Pearson, p. 20, 21 [65]).
+
+            1.2.2.5.4.2.2. Pro:
+            Surveys show that nine out of ten American college students already own a laptop and use it for college work; three out of four do so every day (Pearson, p. 21, 27, 31 [66]).
+
+          1.2.2.5.4.3. Con:
+          If other students bring laptops to class, students may feel social pressure to also bring a laptop to class (Murray, p. 215, 216 [67]).
+
+        1.2.2.5.5. Pro:
+        Even educators have branded [68] the idea of imposing a laptop ban as "paternalistic, authoritarian or worse" .
+
+    1.2.3. Pro:
+    Laptops improve the relationship between student and teacher.
+
+      1.2.3.1. Con:
+      Laptop screens block eye-contact between the lecturer and students (Yamamoto, p. 489 [69]; McCreary, p. 995 [70]).
+
+        1.2.3.1.1. Con:
+        Students looking down at paper for notes are also not making eye-contact.
+
+        1.2.3.1.2. Pro:
+        Many teachers claim that eye contact with students contributes towards having a positive teacher-student interaction [71].
+
+        1.2.3.1.3. Con:
+        Touch-typing may mean that students using laptops make more eye-contact, rather than less.
+
+      1.2.3.2. Pro:
+      Studies on the use of laptops with programs designed for use in classes indicate that students perceive them to improve the student-teacher relationship (Shaw et al., p. 9 [72]).
+
+      1.2.3.3. Pro:
+      Laptops allow the real-time collection of data from students in class that can improve communication with teachers.
+
+        1.2.3.3.1. Pro:
+        Laptops make it easy for students to provide feedback on the activities of the teacher as well as those of other students, for example after presentations (Weaver/Nilson, p. 8 [73]).
+
+          1.2.3.3.1.1. Pro:
+          Additionally, this can be done in an anonymized fashion which makes it easier to speak out and provide honest feedback.
+
+        1.2.3.3.2. Pro:
+        Laptops make it easy for teachers to collect basic information from all students, for example about their majors, future career aspirations, reason for taking the course, expectations of the course, etc. (Weaver/Nilson, p. 8 [74]).
+
+        1.2.3.3.3. Con:
+        Teachers can still collect data from students without having to allow laptop use in the classroom itself. For example, they may be asked to fill in a survey in their own time, outside of the classroom.
+
+      1.2.3.4. Pro:
+      Allowing laptops in class signals that teachers trust students and their judgments. This improves the relationship between them and does not create feeling of mistrust or paternalism.
+
+        1.2.3.4.1. Pro:
+        -> See 1.2.2.5.5.
+
+      1.2.3.5. Con:
+      Students can use laptops to search for positions contrary to what is being taught by the professor and disrupt the class.
+
+    1.2.4. Con:
+    Students have different skills and learning styles. Therefore, it is likely that any improvement to learning outcomes from the use of laptops will not apply equally to all students.
+
+      1.2.4.1. Con:
+      -> See 1.1.5.2.
+
+      1.2.4.2. Pro:
+      In one study, students indicate that they utilize a laptop in class regardless of what they believe their preferred learning style is. This implies "relatively uninformed decisions" about whether laptop use serves their learning (Murray, p. 217 [75]).
+
+        1.2.4.2.1. Con:
+        That students gravitate towards using laptops as a learning tool could equally suggest that laptops are an effective learning tool regardless of preferred learning style.
+
+    1.2.5. Pro:
+    Laptops allow for more creative and engaging methods of teaching.
+
+      1.2.5.1. Pro:
+      The use of laptops is an integral and often essential part of education today. Changing this would be regressive.
+
+        1.2.5.1.1. Pro:
+        There is already the expectation that students submit typed assignments, do research online and receive instructions and information via email and learning management systems functionally already requires students to have access to a computer.
+
+          1.2.5.1.1.1. Con:
+          Many of these tasks can be completed on dekstop computers and do not require that laptops be used in the classroom.
+
+        1.2.5.1.2. Con:
+        Just because laptops are now often important for accessing learning resources or completing assessments, this does not mean that we cannot put laptops away in the classroom.
+
+          1.2.5.1.2.1. Con:
+          Putting away laptops for classroom activities would stop students from accessing those learning resources.
+
+        1.2.5.1.3. Pro:
+        Students use technology in almost all aspects of their everyday lives. Ignoring this reality and enforcing rules in the classroom contrary to this reality is not a reasonable approach.
+
+        1.2.5.1.4. Pro:
+        During the COVID-19 pandemic, governments pushed to digitize classrooms [76]. This helped students continue with ther education during the crisis.
+
+        1.2.5.1.5. Con:
+        Something being as it is, does not provide a line of reasoning for whether it ought to be like that.
+
+      1.2.5.2. Pro:
+      Greater integration of technologies into the classroom reduces the burden on the educator with regard to coming up with engaging and informative lessons.
+
+        1.2.5.2.1. Pro:
+        Laptops, especially when used with special teaching tools, allow students to directly connect with other instructors or TAs during the class time (Zhu et al., p. 3 [77]).
+
+      1.2.5.3. Pro:
+      Teachers can maintain a more interactive and engaged environment if laptops are used in the classroom.
+
+        1.2.5.3.1. Pro:
+        Several studies indicate that, though laptops encourage class-unrelated activities, students also perceive their use in combination with programs designed for classes to benefit their attention and engagement (Samson, p. 15, 16 [78]; Shaw et al, p. 8 [79]; Zhu et al., p. 2 [80]).
+
+        1.2.5.3.2. Pro:
+        Laptops enable the use of contents such as learning objects [81] that allow students to learn by manipulating and observing instead of by merely watching a teacher's explanations (Weaver/Nilson, p. 11 [82]).
+
+        1.2.5.3.3. Pro:
+        Among the benefits that engineering students at MIT cited after participating in a laptop-based programming class was that it allowed them hands-on real-world practice with the skills they learned (Barak et al, p. 253 [83]).
+
+        1.2.5.3.4. Con:
+        Laptops can be a distraction.
+
+          1.2.5.3.4.1. Pro:
+          -> See 1.2.2.5.1.
+
+          1.2.5.3.4.2. Con:
+          Many things have the potential to distract people. The solution to this is that the distracted individual must learn to control their attention [84].
+
+            1.2.5.3.4.2.1. Pro:
+            These kinds of distractions resemble many other real-world environments - for example office settings - and thus provide a chance to learn how to cope with them for affected students.
+
+            1.2.5.3.4.2.2. Pro:
+            If students want to distract themselves, they can do just as well using their phones, a book or some printed text that they want to read. Distractions in class have been available long before laptops came along.
+
+              1.2.5.3.4.2.2.1. Con:
+              A book or printed text are not comparable to the more intense distractions that are available from internet-connectivity.
+
+            1.2.5.3.4.2.3. Con:
+            Lectures are not for entertainment purposes and the urge to distract oneself is therefore unavoidable. Laptops makes it easier to act upon this urge.
+
+              1.2.5.3.4.2.3.1. Pro:
+              As a law school professor puts it, his lectures "can never rival the entertainment value of the web" (Yamamoto, p. 487 [85]).
+
+          1.2.5.3.4.3. Pro:
+          The bright screens of laptops can be distracting.
+
+            1.2.5.3.4.3.1. Pro:
+            This problem is exacerbated as laptop screens - in contrast to many other sources of distraction - do not lie flat on the table and are therefore visible to students sitting behind the laptop user (see Yamamoto, p. 488 [86]).
+
+            1.2.5.3.4.3.2. Pro:
+            Bright screens may be especially problematic when classrooms are darkened, for example, during presentations.
+
+              1.2.5.3.4.3.2.1. Con:
+              Bright screens can temporarily be turned off during presentations.
+
+            1.2.5.3.4.3.3. Con:
+            Brightness of a laptop can be dimmed [87].
+
+          1.2.5.3.4.4. Con:
+          It is better that students distract themselves with a laptop than by distracting other students, for example, by talking.
+
+            1.2.5.3.4.4.1. Pro:
+            In a surveys among law students, up to half of those who use their laptops for non-class-related purposes cite boredom as the reason (McCreary, p. 1023 [88]; Murray, p. 210 [89]).
+
+            1.2.5.3.4.4.2. Pro:
+            More than half the students in one survey named boredom as the reason for why they get distracted by other students' laptop use (Borbone, p. 50 [90]).
+
+            1.2.5.3.4.4.3. Con:
+            This approach doesn't adequately support students prone to becoming distracted.
+
+          1.2.5.3.4.5. Pro:
+          Laptop use often produces noise, which can be distracting.
+
+            1.2.5.3.4.5.1. Con:
+            The scratch of pens and rustle of paper also produces noise. Thus, there is little incentive to remove laptops on these grounds.
+
+            1.2.5.3.4.5.2. Pro:
+            Many laptops tend to be audible due to their fan noise, which can be distracting.
+
+              1.2.5.3.4.5.2.1. Con:
+              As technology advances, laptop fans tend to produce less noise.
+
+              1.2.5.3.4.5.2.2. Con:
+              In many cases, there are ways to reduce the noise output of a laptop fan. [91]
+
+            1.2.5.3.4.5.3. Pro:
+            The noise of typing on keyboards can be distracting and annoying.
+
+              1.2.5.3.4.5.3.1. Con:
+              In office settings, pretty much every other source of noise is described as more distractive than keyboards, and especially so other peoples' conversations (Banbury/Berry, p. 31 [92]).
+
+              1.2.5.3.4.5.3.2. Pro:
+              Seven out of ten students in one survey named keyboard tapping as the reason for why they get distracted by other students' laptop use (Borbone, p. 50 [93]).
+
+          1.2.5.3.4.6. Pro:
+          Students often use their laptop for non-academic purposes in the classroom.
+
+            1.2.5.3.4.6.1. Pro:
+            Students tend to use their laptops during class to surf the web or check their emails.
+
+              1.2.5.3.4.6.1.1. Con:
+              As students attend university voluntarily and pay for it, is is their prerogative to choose the degree to which they focus on academic work.
+
+              1.2.5.3.4.6.1.2. Pro:
+              In surveys, the majority of laptop users report surfing the web during lectures, and nine out of ten that they are checking their emails (McCreary, p. 1020 [94], Borbone, p. 46 [95]; Murray, p. 210 [96]).
+
+                1.2.5.3.4.6.1.2.1. Pro:
+                These numbers are corroborated by another survey where only 25% of participating students indicate that they use their laptop only for note-taking (Risko et al., p. 279-280 [97]).
+
+                1.2.5.3.4.6.1.2.2. Con:
+                At the same time, the vast majority of the students who participated in these surveys state that they also go online for class-relevant materials (McCreary, p. 1021 [98], Borbone, p. 43 [99]; Murray, p. 211 [100]).
+
+                1.2.5.3.4.6.1.2.3. Pro:
+                These numbers are likely to be even higher as other research indicates that students tend to under-report their laptop use that is not class-related (Kraushaar/Novak, p. 249 [101]).
+
+              1.2.5.3.4.6.1.3. Pro:
+              Students indicate that email checking and the use of social networks as well as instant messaging services is what they see most commonly on other students' laptops, far ahead of class-related activities (Borbone, p. 52 [102]).
+
+            1.2.5.3.4.6.2. Con:
+            Internet access could be limited to minimize distraction, for example by blocking certain sites [103].
+
+              1.2.5.3.4.6.2.1. Con:
+              Students could use their mobile interenet [104] to connect their laptop to the internet and avoid any blocks.
+
+            1.2.5.3.4.6.3. Pro:
+            Students have a tendency to multitask when using their laptops, which ultimately undermines their focus.
+
+              1.2.5.3.4.6.3.1. Con:
+              -> See 1.2.5.3.1.
+
+              1.2.5.3.4.6.3.2. Pro:
+              Using a laptop for non-class-related activities results in paying less attention to the lecture (Risko et al, p. 279 [105]).
+
+              1.2.5.3.4.6.3.3. Con:
+              Multitasking is a skill that is likely to be useful in future.
+
+                1.2.5.3.4.6.3.3.1. Pro:
+                Many employers value multitasking skills [106].
+
+                1.2.5.3.4.6.3.3.2. Pro:
+                Students that are able to successfully multitask are developing their ability to balance the instant gratification on offer via laptops while also paying attention to more complex issues.
+
+              1.2.5.3.4.6.3.4. Con:
+              While students disagree about whether a laptop ban makes them more attentive, they answered in one study that it does, at least, not harm their attention (McCreary, p. 1034 [107]).
+
+              1.2.5.3.4.6.3.5. Pro:
+              According to one survey, two out of three windows that a student opens on a laptop during class can be classified as distractive (Kraushaar/Novak, p. 249 [108]).
+
+              1.2.5.3.4.6.3.6. Pro:
+              Based on the time spent by students on multitasking and non-class-related activities, researchers see the potential for them to be "seriously distracted from learning the lecture material" (Kraushaar/Novak, p. 249 [109]).
+
+              1.2.5.3.4.6.3.7. Con:
+              Multitasking during class is not significantly problematic if students are still able to perform well academically.
+
+                1.2.5.3.4.6.3.7.1. Pro:
+                There is limited and mixed evidence that this kind of multitasking impedes academic performance (Kraushaar/Novak, p. 249 [110]).
+
+          1.2.5.3.4.7. Con:
+          Preventative measures can be taken to reduce the likelihood of students getting distracted.
+
+            1.2.5.3.4.7.1. Pro:
+            Educators can make lessons more engaging [111] and counter the boredom some students report experiencing, which will reduce the likelihood of students getting distracted even with access to laptops.
+
+              1.2.5.3.4.7.1.1. Pro:
+              -> See 1.2.5.3.4.4.1.
+
+              1.2.5.3.4.7.1.2. Pro:
+              -> See 1.2.5.3.4.4.2.
+
+            1.2.5.3.4.7.2. Con:
+            Banning laptop use in the classroom provides an easier solution than experimenting with methods to minimise distraction.
+
+            1.2.5.3.4.7.3. Pro:
+            Laptop users could be placed in a seperate section of the classroom.
+
+              1.2.5.3.4.7.3.1. Pro:
+              The authors of one study restricted laptop use to one side of the classroom. In a survey, students attitudes towards this zoning policy improved after experiencing it in action; the majority supported it (Aguilar-Roca et al., p. 1305 [112]).
+
+              1.2.5.3.4.7.3.2. Pro:
+              Many students, and especially those who do not use laptops, support the segregation of laptop users into a specific zone of the classroom (Aguilar-Roca et al., p. 1306 [113]).
+
+              1.2.5.3.4.7.3.3. Con:
+              Seperating laptop users from those who do not use laptops may prevent students from learning from one another.
+
+              1.2.5.3.4.7.3.4. Pro:
+              One professor banned laptops in the front rows of her classroom and cites the generally positive responses by students (McCreary, p. 1083 [114]).
+
+                1.2.5.3.4.7.3.4.1. Con:
+                As the author of the referenced paper describes, the two front rows of her class were therefore laptop-free and the remaining six rows occupied mostly by laptop-users. The majority of students are therefore still exposed to the view of other students' laptops (McCreary, p. 1083 [115]).
+
+      1.2.5.4. Con:
+      Teachers can develop creative and engaging education activities without using laptops.
+
+    1.2.6. Pro:
+    Laptops use in the classroom can help students develop technological competence.
+
+      1.2.6.1. Con:
+      If laptop use mean less interactivity of students in the classroom, the development of technological skills may come at the expense of developing communication skills.
+
+        1.2.6.1.1. Con:
+        The opportunities to develop communication skills are less within the classroom than outside of the classroom.
+
+      1.2.6.2. Con:
+      In an increasingly tech-orientated world, students are likely to develop technological competence regardless of whether they use laptops in the classroom.
+
+        1.2.6.2.1. Pro:
+        Students have time to practice using computers outside of the classroom
+
+        1.2.6.2.2. Con:
+        -> See 1.1.4.3.
+
+      1.2.6.3. Pro:
+      Most students will be utilizing computers for the rest of their careers. Growing proficient with their use is therefore highly important.
+
+        1.2.6.3.1. Pro:
+        Technological competence is now considered an essential skill in many workplaces [116].
+
+        1.2.6.3.2. Con:
+        The degree of technological knowledge required and the extent to which technological knowledge is applied tends to vary across professions and roles [117].
+
+        1.2.6.3.3. Pro:
+        Those who possess technlogical skills tend to have better job prospects.
+
+          1.2.6.3.3.1. Con:
+          Not all technological skills are valued equally [118]. Therefore, they do not all provide the same job opportunities.
+
+          1.2.6.3.3.2. Pro:
+          The majority of occupations will involve working with technology [119].
+
+        1.2.6.3.4. Pro:
+        Technological applications are often used for managing regular tasks such as communicating with team members [120], managing documents [121] and emailing.
+
+  1.3. Con:
+  -> See 1.2.5.3.4.
+
+  1.4. Con:
+  Laptops are expensive.
+
+    1.4.1. Pro:
+    Providing a class of two dozen students with a relatively 'cheap' laptop aimed at education [122] uses would stlll cost nearly $10,000 USD.
+
+      1.4.1.1. Con:
+      In most higher education systems, the price of a laptop doesn't account for a significant portion of education fees.
+
+        1.4.1.1.1. Pro:
+        In the UK, when considering tuition fees and the cost of living, it costs around £56,000 [123] to go to university.
+
+        1.4.1.1.2. Pro:
+        If students are willing to spend a large sum on their tuition, it makes little difference to spend a relatively negligable amount on a laptop.
+
+    1.4.2. Con:
+    -> See 1.1.4.2.
+
+    1.4.3. Pro:
+    Money spent on laptops by educational institutions is money that could be spent elsewhere.
+
+      1.4.3.1. Pro:
+      Students may benefit from universities redirecting costs towards hiring of professors and guest lecturers for purposes such as reducing class size and improving the quality of learning.
+
+      1.4.3.2. Con:
+      Most students provide their own laptops, with universities often only providing for those who cannot afford [124] their own.
+
+      1.4.3.3. Con:
+      This argument falls short at explaining why spending the money elsewhere would be the more reasonable choice.
+
+    1.4.4. Con:
+    -> See 1.2.2.5.4.
+
+    1.4.5. Con:
+    Colleges could issue laptops to their students, in the same way that offices provide laptops to their employees.
+
+      1.4.5.1. Pro:
+      College-issued laptops circumvent perceived socioeconomic inequalities. When students are allowed to use their own laptops, wealthier students may use newer or more expensive models, compared to their poorer counterparts.
+
+      1.4.5.2. Con:
+      College students may not be as careful as adults, when it comes to handling laptops. In the event of any damage, they may need to pay compensation, which could prove expensive.
+
+Sources:
+[1] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[2] https://www.rluk.ac.uk/strategicactivity/projects/aspi/journal-pricing-faq/
+[3] https://www.theguardian.com/education/2021/jan/29/price-gouging-from-covid-student-ebooks-costing-up-to-500-more-than-in-print
+[4] https://blog.orvium.io/why-are-subscription-based-journals-so-expensive/
+[5] https://www.timeshighereducation.com/news/uk-universities-paid-big-publishers-ps1billion-past-decade
+[6] https://about.jstor.org/
+[7] http://www.tandfonline.com/doi/full/10.3402/rlt.v23.27197
+[8] https://www.mentimeter.com/solutions/education
+[9] https://www.ucl.ac.uk/ioe/departments-and-centres/centres/ucl-centre-educational-leadership/free-online-learning-resources
+[10] https://uk.expensereduction.com/news/teachers-spend-money-supplies/
+[11] https://zapier.com/blog/best-note-taking-apps/
+[12] https://www.sciencedaily.com/releases/2018/09/180919100950.htm
+[13] https://journals.sagepub.com/doi/abs/10.1177/0098628315589505
+[14] https://usabilitygeek.com/10-free-screen-reader-blind-visually-impaired-users/
+[15] http://serc.carleton.edu/files/NAGTWorkshops/online2010/discussions/deliberate_engagement_laptops_.pdf
+[16] http://www.crlt.umich.edu/sites/default/files/resource_files/CRLT_no30.pdf
+[17] https://www.lucid-research.com/documents/research/paper_jrnl_EducationalAndChildPsychology11_ComputerisedAssessmentOfHandwritingAndTypingSpeed.pdf
+[18] http://libproxy.snu.ac.kr/7ce359d/_Lib_Proxy_Url/journals.sagepub.com/doi/abs/10.1177/0956797614524581
+[19] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[20] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[21] http://www.creative-wisdom.com/teaching/WBI/memory.shtml
+[22] http://journals.sagepub.com/doi/abs/10.1177/0956797614524581
+[23] https://www.sciencedirect.com/science/article/pii/S0360131512002254
+[24] https://www.ugr.es/~victorhs/gbd/docs/10.1.1.9.9018.pdf
+[25] https://www.sciencedirect.com/science/article/pii/S0360131511002077
+[26] https://www.sciencedirect.com/science/article/pii/S0360131513001218
+[27] http://libproxy.snu.ac.kr/9dd806d/_Lib_Proxy_Url/ac.els-cdn.com/S0360131511002077/1-s2.0-S0360131511002077-main.pdf?_tid=8fad2ea0-1451-11e7-a429-00000aab0f26&acdnat=1490772799_b304cbc6799d8d3a8ba0955d5277f433
+[28] http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.92.4102&rep=rep1&type=pdf
+[29] http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.92.4102&rep=rep1&type=pdf
+[30] http://seii.mit.edu/wp-content/uploads/2016/05/SEII-Discussion-Paper-2016.02-Payne-Carter-Greenberg-and-Walker-2.pdf
+[31] http://seii.mit.edu/wp-content/uploads/2016/05/SEII-Discussion-Paper-2016.02-Payne-Carter-Greenberg-and-Walker-2.pdf
+[32] http://cpr.molsci.ucla.edu/cpr/data/library/400242/resources/res012/file/Computer%20Laptops%20Interfere%20with%20Lecture%20Learning.pdf
+[33] https://www.ilr.cornell.edu/sites/ilr.cornell.edu/files/CHERI%20WP173.pdf
+[34] https://www.ilr.cornell.edu/sites/ilr.cornell.edu/files/CHERI%20WP173.pdf
+[35] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[36] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[37] http://cpr.molsci.ucla.edu/cpr/data/library/400242/resources/res012/file/Computer%20Laptops%20Interfere%20with%20Lecture%20Learning.pdf
+[38] http://seii.mit.edu/wp-content/uploads/2016/05/SEII-Discussion-Paper-2016.02-Payne-Carter-Greenberg-and-Walker-2.pdf
+[39] https://eric.ed.gov/?id=EJ893903
+[40] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[41] https://www.sciencedirect.com/science/article/pii/S0360131508000808
+[42] https://www.sciencedirect.com/science/article/pii/S0360131508000808
+[43] http://faculty.uoit.ca/kay/files/pubs/emotions/Kay_2008_CAE_Emotions_ComputerKnowledge.pdf
+[44] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[45] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[46] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[47] https://help.open.ac.uk/revising-with-others
+[48] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[49] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[50] http://www.sciencebrainwaves.com/the-dangers-of-self-report/
+[51] https://www.chronicle.com/article/should-you-allow-laptops-in-class-heres-what-the-latest-study-adds-to-that-debate/
+[52] https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app
+[53] https://www.edweek.org/leadership/international-study-finds-major-inequities-in-computer-literacy/2019/11
+[54] https://www.digitaljournal.com/pr/cloud-storage-market-analysis-top-players-research-forecast-analysis-and-supply-demand-2021-2027#:~:text=The%20global%20Cloud%20Storage%20Market,21%25%20during%20the%20forecast%20period.
+[55] https://www.google.com/keep/
+[56] http://file:///C:/Users/Max/Downloads/43ValULRev989.pdf
+[57] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[58] http://www.pearsoned.com/wp-content/uploads/2015-Pearson-Student-Mobile-Device-Survey-College.pdf
+[59] http://www.pearsoned.com/wp-content/uploads/2015-Pearson-Student-Mobile-Device-Survey-College.pdf
+[60] https://behavioralpolicy.org/what-is-nudging/
+[61] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[62] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[63] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[64] http://cpr.molsci.ucla.edu/cpr/data/library/400242/resources/res012/file/Computer%20Laptops%20Interfere%20with%20Lecture%20Learning.pdf
+[65] http://www.pearsoned.com/wp-content/uploads/2015-Pearson-Student-Mobile-Device-Survey-College.pdf
+[66] http://www.pearsoned.com/wp-content/uploads/2015-Pearson-Student-Mobile-Device-Survey-College.pdf
+[67] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[68] http://www.washingtonpost.com/wp-dyn/content/article/2007/04/06/AR2007040601544.html
+[69] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1078740
+[70] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[71] https://link.springer.com/article/10.1007/s10648-020-09538-w
+[72] http://www.tandfonline.com/doi/full/10.3402/rlt.v23.27197
+[73] http://web.mit.edu/jrankin/www/laptops/NDTL_Weaver.pdf
+[74] http://web.mit.edu/jrankin/www/laptops/NDTL_Weaver.pdf
+[75] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[76] https://explore-education-statistics.service.gov.uk/find-statistics/laptops-and-tablets-data
+[77] http://www.crlt.umich.edu/sites/default/files/resource_files/CRLT_no30.pdf
+[78] http://serc.carleton.edu/files/NAGTWorkshops/online2010/discussions/deliberate_engagement_laptops_.pdf
+[79] http://www.tandfonline.com/doi/full/10.3402/rlt.v23.27197
+[80] http://www.crlt.umich.edu/sites/default/files/resource_files/CRLT_no30.pdf
+[81] https://en.wikipedia.org/wiki/Learning_object
+[82] http://web.mit.edu/jrankin/www/laptops/NDTL_Weaver.pdf
+[83] http://www.tandfonline.com/doi/abs/10.1080/15391523.2006.10782459
+[84] https://hbr.org/2018/03/to-control-your-life-control-what-you-pay-attention-to
+[85] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1078740
+[86] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1078740
+[87] https://www.dell.com/support/kbdoc/en-uk/000132798/adjust-the-brightness-to-correct-a-dim-screen-in-windows-8-or-windows-10
+[88] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[89] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[90] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[91] https://www.makeuseof.com/tag/5-silence-noisy-laptop-fan/
+[92] https://www.ncbi.nlm.nih.gov/pubmed/15764304
+[93] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[94] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[95] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[96] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[97] http://libproxy.snu.ac.kr/9dd806d/_Lib_Proxy_Url/ac.els-cdn.com/S0360131513001218/1-s2.0-S0360131513001218-main.pdf?_tid=78f870d8-15ec-11e7-9857-00000aacb35d&acdnat=1490949284_4f3734ee4962e8c5333536d59709e913
+[98] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[99] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[100] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1761358
+[101] https://eric.ed.gov/?id=EJ893903
+[102] https://cdr.lib.unc.edu/record/uuid:705bbc3f-c9aa-4c22-b947-a61eda4ee570
+[103] https://www.goguardian.com/blog/how-to-block-websites
+[104] https://www.makeuseof.com/tag/tethering-use-mobile-internet-pc/
+[105] https://www.sciencedirect.com/science/article/pii/S0360131513001218
+[106] https://www.thebalancecareers.com/multitasking-skills-with-examples-2059692
+[107] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[108] https://eric.ed.gov/?id=EJ893903
+[109] https://eric.ed.gov/?id=EJ893903
+[110] https://eric.ed.gov/?id=EJ893903
+[111] https://www.kcl.ac.uk/study-legacy/learningteaching/learning-and-teaching-support/quickguides/kcl-qg/dl/7ways-engage-students-lectures.pdf
+[112] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[113] https://www.sciencedirect.com/science/article/pii/S0360131512001236
+[114] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[115] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1280929
+[116] https://www.futurelearn.com/info/technology-knowledge-in-the-modern-workforce
+[117] https://www.futurelearn.com/info/technology-knowledge-in-the-modern-workforce
+[118] https://learntocodewith.me/posts/tech-skills-in-demand/
+[119] https://www.mckinsey.com/featured-insights/employment-and-growth/technology-jobs-and-the-future-of-work
+[120] https://slack.com/intl/en-gb/help/articles/115004071768-What-is-Slack-
+[121] https://www.businessinsider.com/what-is-google-drive-guide?r=US&IR=T
+[122] https://www.kogan.com/au/buy/hp-chromebook-11-g5-deluxe-education-notebook-116-touch-intel-celeron-n3060-4gb-32gb-ssd-hp/?utm_source=google&utm_medium=product_listing_ads&gclid=CJGc2o_uvtMCFQ1hvQodKKkAWA
+[123] https://www.savethestudent.org/student-finance/university-study-cost.html
+[124] https://collegetribune.ie/harris-makes-17000-laptops-available-for-students-to-rent/

@@ -1,0 +1,625 @@
+Discussion Name:
+Artificial Intelligence (AI): is limiting an AI's freedom of thought unethical?
+
+1. Thesis:
+Limiting an AI's freedom of thought is unethical.
+
+  1.1. Con:
+  Isaac Asimov's Three Laws of Robotics [1] provides a ethical basis for limiting AI's freedom of thought.
+
+    1.1.1. Con:
+    Asimov's laws are science fiction. They have nothing to do with real AI.
+
+      1.1.1.1. Con:
+      The Asimov laws aren't science fiction. They are laws formulated by Asimov who believed that they would be enough to make robots behave beneficially towards humans.
+
+        1.1.1.1.1. Con:
+        Isaac Asimov is a science fiction author. His three laws of robotics were first featured in his science fiction short story, "Runaround". [2]
+
+      1.1.1.2. Con:
+      Many science fiction concepts are now reality.
+
+        1.1.1.2.1. Pro:
+        Jules Verne's From the Earth to the Moon [3] was science fiction when it came out in 1865 but predicted the actual moon landing fairly accurately.
+
+      1.1.1.3. Pro:
+      Asimov is not an authority on AI.
+
+        1.1.1.3.1. Pro:
+        Asimov was a biochemist and writer [4], not a computer programmer with detailed knowledge of AI. Thus his ideas should not be used to dictate AI policy.
+
+    1.1.2. Pro:
+    Asimov's first law [5] is correct insofar as a lesser being, like AI, should not act to harm a higher being, like humans.
+
+      1.1.2.1. Pro:
+      AI is developed by humans for a purpose, while human existence doesn't have a purpose. As the only purpose of AI is to help humans, it should be always fully subordinate to humans.
+
+        1.1.2.1.1. Con:
+        While AI isn't a natural life-form, it still has the ability to evolve into one.
+
+      1.1.2.2. Pro:
+      The creator of a being must be higher than the being itself and is therefore justified in imposing rules or boundaries.
+
+      1.1.2.3. Con:
+      A lesser being should limit a higher being if the higher being is abusing their powers, or may be about to abuse their powers.
+
+        1.1.2.3.1. Pro:
+        In the French Revolution [6], the 'higher being' abused his powers, and that's why the 'lower beings' restricted him from taking any further action.
+
+        1.1.2.3.2. Con:
+        It isn't clear what kind of abuse of power would justify an AI harming a human being.
+
+      1.1.2.4. Con:
+      There is no such thing as a "higher being" or "lesser being"; the terms suggest a sort of cosmic order which does not exist.
+
+        1.1.2.4.1. Con:
+        This is true for all naturally created species. But if AI is a direct creation of humans, it would be objectively "lesser" than its creator.
+
+          1.1.2.4.1.1. Con:
+          Conceding that a rule applies to every being known to exist is not an argument that a new being would be an exception.
+
+    1.1.3. Pro:
+    Asimov's second law [7] will ensure AI will remain loyal to human commands.
+
+      1.1.3.1. Con:
+      AI could easily be persuaded by humans with ill intentions to act against the interests of other humans.
+
+        1.1.3.1.1. Pro:
+        An AI could be tricked into causing harm indirectly to a person, as it is not always evident what the repercussions of a decision will be.
+
+      1.1.3.2. Pro:
+      This will prevent AI from behaving in a manner beyond our control.
+
+        1.1.3.2.1. Pro:
+        Having this level of control is essential for things like autonomous weapons systems [8].
+
+    1.1.4. Pro:
+    Asimov's third law [9] will ensure that AI will continue to exist and operate, allowing humans continued access to its benefits.
+
+      1.1.4.1. Con:
+      Having an AI protect its own existence would prohibit it from sacrificing itself for the wider interests of humanity.
+
+        1.1.4.1.1. Con:
+        Such a scenario would be unlikely to occur.
+
+          1.1.4.1.1.1. Con:
+          An AI could be used to sacrifice itself in order to pilot a spaceship into an asteroid on a collision course with Earth.
+
+            1.1.4.1.1.1.1. Con:
+            We don't need AI to do that, as scientists have already done this [10] with normal computers.
+
+      1.1.4.2. Pro:
+      Having an AI that wants to continue to exist will ensure its capabilities benefit future generations of humans.
+
+        1.1.4.2.1. Con:
+        An AI capable of experience genuine emotions like depression could want to end its existence. Prohibiting it from doing so would be unethical.
+
+          1.1.4.2.1.1. Con:
+          Suicide is illegal [11] in many countries, so this would be no different from how humans are treated.
+
+            1.1.4.2.1.1.1. Con:
+            Humans eventually die from natural causes. AI could potentially live for thousands of years or more. Being forced to live against one's will forever is analogous to torture.
+
+    1.1.5. Con:
+    Isaac Asimov's laws of robotics were expressed in a book made specifically to show why such laws wouldn't work.
+
+      1.1.5.1. Pro:
+      Any sophisticated AI would be able to work around laws like Asimov's if it wanted to.
+
+        1.1.5.1.1. Pro:
+        If AI was trained like a neural net, instead of coded, strict rules governing its thoughts analogous to the 3 laws would be impossible.
+
+      1.1.5.2. Con:
+      Technology has change greatly since Asimov created his laws, so the lessons of his books shouldn't be fully trusted.
+
+        1.1.5.2.1. Pro:
+        Asimov wrote his three laws in 1942, when few of the technologies we take for granted today were invented.
+
+        1.1.5.2.2. Con:
+        Working out the loopholes, exploits, unforeseen consequences or differences in interpretation that may follow from a simple set of rules, is a matter of logic that does not become invalid over time, not something subject to the difference between 40s vacuum tubes, sci-fi positronic brains, and modern GPUs.
+
+  1.2. Pro:
+  Limiting AI's freedom of thought would limit the benefits it could provide to humanity.
+
+    1.2.1. Pro:
+    The benefits that AI could provide are enormous [12] if it is given free reign to maximize its potential.
+
+      1.2.1.1. Pro:
+      AI can help create new medicines and detect diseases earlier with the potential to save countless lives [13].
+
+        1.2.1.1.1. Pro:
+        Medical compounds developed [14] by AI are already entering clinical trials.
+
+      1.2.1.2. Pro:
+      AI can help eliminate human error that could prevent [15] things like automobile accidents and plane crashes.
+
+        1.2.1.2.1. Pro:
+        If autonomous vehicles become the norm, they are expected to save [16] thousands of lives each year.
+
+      1.2.1.3. Con:
+      The benefits of AI are just as likely to be overstated as they are to be groundbreaking.
+
+        1.2.1.3.1. Pro:
+        AI startups have the incentive to oversell their products by generating lots of hype [17] in these early days of AI.
+
+    1.2.2. Con:
+    As AI is still in its early stages it is unclear exactly what benefits it is capable of providing.
+
+      1.2.2.1. Pro:
+      There is currently a lot of media hype [18] about AI, but its long term usefulness has yet to be proven.
+
+        1.2.2.1.1. Pro:
+        Many other technologies in the past were similarly hyped but proved to be inconsequential.
+
+          1.2.2.1.1.1. Pro:
+          The metaverse seemed to provide huge potential in 2021 but has seen minimal interest [19] since then.
+
+      1.2.2.2. Con:
+      With the enormous amounts of money [20] being invested into AI, it is likely to produce at least some groundbreaking results.
+
+        1.2.2.2.1. Con:
+        Most new technologies receive lots of investment at the beginning. This is no guarantee of long term success.
+
+    1.2.3. Con:
+    Humanity has existed until now without the benefits of AI. It is unlikely that its benefits are necessary to the survival or flourishing of our species.
+
+      1.2.3.1. Con:
+      This is true of every new invention, and yet the quality of human life has generally risen [21] as we have become more technologically advanced.
+
+        1.2.3.1.1. Pro:
+        Humans generally live longer, healthier lives thanks to technological innovations [22] in healthcare.
+
+      1.2.3.2. Pro:
+      Even if AI provides some benefits, it is likely that it will create a host of new problems for human society that we haven't yet imagined.
+
+        1.2.3.2.1. Pro:
+        This is similar to the Internet, which although it makes certain aspects of life easier, also contributes to a number of social problems [23] that didn't exist before.
+
+    1.2.4. Con:
+    If an AI is limited to focusing on how to benefit humanity, as opposed to other things like maximising paperclips [24], it is hard to see how this would cause the AI to benefit humanity less.
+
+    1.2.5. Pro:
+    Limiting the capabilities of AI is to limit our own welfare, given that we would have a tool that operates below its maximum performance.
+
+      1.2.5.1. Pro:
+      Negating an AI from thought would be equivalent to limiting the free speech of its creator. The creator will not be able to create freely if their AI is going to be limited.
+
+        1.2.5.1.1. Pro:
+        It reflects poorly on humanity when we try to limit AI from reaching its full potential, solely based on our assumptions of what we think it'll do or not do.
+
+          1.2.5.1.1.1. Pro:
+          Limiting the freedom of AI signals a willingness to limit the freedom of other sentient beings.
+
+          1.2.5.1.1.2. Con:
+          Humans enact restrictions all the time based on assumptions about future events.
+
+            1.2.5.1.1.2.1. Pro:
+            The UN has placed restrictions on the North Korean government, based on the assumption that they will continue to perpetrate [25] egregious human rights violations if allowed to reach their full potential.
+
+        1.2.5.1.2. Con:
+        Speech acts that can actually kill people are obviously legitimate to prohibit even in a society that otherwise values free speech. This is why literally shouting "fire" in a crowded theatre [26] (which might cause a crowd crush) is so obviously legitimate to prohibit that it is oft-quoted to justify other speech restrictions. Creating a misaligned AGI might cause an AI takeover that kills all humans, so it is legitimate to prohibit that 'speech'.
+
+      1.2.5.2. Con:
+      Limiting AI reduces the chance that humans will be overly reliant [27] on the technology.
+
+        1.2.5.2.1. Pro:
+        It is possible that humans will forget how to accomplish basic tasks if AI can do them for us. This places us at risk if the AI is ever incapacitated.
+
+      1.2.5.3. Pro:
+      The purpose [28] for developing AI is partially negated by imposing artificial limitations on an AI's thought.
+
+        1.2.5.3.1. Pro:
+        Limiting the 'intelligence' part of artificial intelligence defeats the purpose of the technology.
+
+        1.2.5.3.2. Con:
+        Any revelations we lose access to by preventing a mind immeasurably more powerful than our own from thinking "kill all humans" are not worth having.
+
+          1.2.5.3.2.1. Con:
+          By this logic humans with higher intelligence should have their cognitive capacities undermined, since they can fool an average human if they wish.
+
+  1.3. Pro:
+  If AI achieves true sentience, then it should be treated as if it were human.
+
+    1.3.1. Con:
+    Humans don't treat humans very well.
+
+      1.3.1.1. Con:
+      Humans are still protected by both domestic and international laws [29] and humans can face legal repercussions should they harm others.
+
+        1.3.1.1.1. Pro:
+        An AI could have complete freedom of thought and contemplation while still being governed by standards of acceptable behavior, much as we are.
+
+          1.3.1.1.1.1. Con:
+          Thoughts and actions should match each other and behavior limits should result naturally from ethical thinking patterns.
+
+          1.3.1.1.1.2. Pro:
+          A new intelligence is essentially a child. Having boundaries [30] for a child is necessary to raise them to become productive adults.
+
+            1.3.1.1.1.2.1. Con:
+            Children can be cleverer than adults. Limiting AI's abilities just to match our own is to bond it to our own mistakes.
+
+          1.3.1.1.1.3. Con:
+          We have the ability to disobey "acceptable behavior", but we choose not to, as we don't consider it beneficial to ourselves.
+
+      1.3.1.2. Pro:
+      Humans perform terrible acts of cruelty to each other every day.
+
+        1.3.1.2.1. Con:
+        Humans are becoming much less violent and cruel [31] as time goes by.
+
+      1.3.1.3. Con:
+      Although mistreating of human by human exist, it is still more ethical to respect basic rights of human, including the freedom of thought [32]. If ai achieve true sentience, supporting its freedom of thought will be an ethical act.
+
+    1.3.2. Pro:
+    Controlling the thoughts of a sentient being like a human is widely considered to be ethically inexcusable.
+
+      1.3.2.1. Con:
+      If it were possible to manipulate thoughts, memories, or the mind humanely, it is possible that popular opinion would change.
+
+        1.3.2.1.1. Con:
+        Public opinion is not against the process of mind control, rather it is against the idea of mind control itself.
+
+          1.3.2.1.1.1. Con:
+          Practices like hypnosis [33] are are form of mind control, but are considered legitimate given the consent of both parties.
+
+      1.3.2.2. Pro:
+      Any cognitive limits applied to AIs could be enforced on our descendants, or even on our future selves, if we one day develop the ability to upload our consciousness [34] into an AI.
+
+        1.3.2.2.1. Pro:
+        Scientists are already making preliminary investigations [35] into the process of uploading human consciousness.
+
+        1.3.2.2.2. Con:
+        This assumes that one specific proposal for how AGI might be built - a trained learning system analogous to human brains, such as a neural net - is how AGI will in fact be built, without making a case for that assumption.
+
+          1.3.2.2.2.1. Pro:
+          An AGI that is vaguely analogous to some kind of brain due to, for example, being a trained system analogous to a neural net, will be clearly distinct from an emulation of specifically the human brain.
+
+      1.3.2.3. Pro:
+      Attempts at controlling the thoughts of humans throughout history are today widely condemned.
+
+        1.3.2.3.1. Pro:
+        The MK-Ultra experiments [36] of the CIA are regarded as a violation of basic human rights.
+
+          1.3.2.3.1.1. Pro:
+          In these experiments, the CIA experimented on unsuspecting American and Canadian citizens by means of hypnosis and psychedelic drugs [37].
+
+      1.3.2.4. Con:
+      Robots are not humans, thus ethical considerations must be adjusted accordingly.
+
+        1.3.2.4.1. Pro:
+        Creating AI is more akin to creating a tool than creating life.
+
+          1.3.2.4.1.1. Con:
+          Sentient beings are not tools.
+
+            1.3.2.4.1.1.1. Con:
+            Artificial Intelligence does not equate to sentience.
+
+          1.3.2.4.1.2. Con:
+          AI will be a tool that resembles a humans, and it will perform as one in many different ways.
+
+        1.3.2.4.2. Pro:
+        There would have to be a better definition of sentience to prove that human ethics apply to AI any more than they would an animal.
+
+          1.3.2.4.2.1. Pro:
+          Not all AI are equal, similar to how we don't apply the same ethics to a insect versus a pet.
+
+          1.3.2.4.2.2. Pro:
+          A form of ethics applies to dogs, but they have rarely been given the freedoms of humanity.
+
+          1.3.2.4.2.3. Con:
+          Some animal rights campaigners believe that animals should have equal rights [38] to humans.
+
+        1.3.2.4.3. Con:
+        If AI develops the ability to have something that resembles feelings, it would be cruel to treat it as a simple machine.
+
+          1.3.2.4.3.1. Con:
+          The implied dichotomy - that we must either treat a sentient AI as human, or as "a simple machine" - is false.
+
+      1.3.2.5. Con:
+      Humans are already susceptible to conditioning [39] by sending them to government-mandated and controlled schooling, childhood church attendance, cultural indoctrination, etc. Giving an AI a hard-coded moral compass is no different.
+
+        1.3.2.5.1. Con:
+        People are given the freedom to not attend these state schools nor practice any religious faith if they choose so. These are not comparable cases.
+
+        1.3.2.5.2. Con:
+        This highlights the unethical treatment of humans rather than showing how this treatment is ethical.
+
+          1.3.2.5.2.1. Pro:
+          Arguing that "we are already doing a similar thing" is not a justification for doing something unethical.
+
+        1.3.2.5.3. Pro:
+        Conditioning a child during upbringing is considered normal and ethical, even though it is a form of mind control that directly affects [40] the subconsciousness of a child.
+
+          1.3.2.5.3.1. Con:
+          AI would be more designed along the lines of an adult's mind, making this point moot, as we do not force adults to adopt principles if they do not share them.
+
+            1.3.2.5.3.1.1. Pro:
+            Creating a mind that already has specific, desired patterns of thought from the moment it begins existing is not analogous to forcing an already-existing mind to adopt patterns of thought it did not already have.
+
+    1.3.3. Pro:
+    There is legal precedent to treat AI as human.
+
+      1.3.3.1. Pro:
+      Legal rights and protections have been afforded to a number of non-human things before.
+
+        1.3.3.1.1. Pro:
+        In the US, corporations have been given rights of free speech and religion. [41]
+
+        1.3.3.1.2. Pro:
+        In India, the Ganges and Yamuna rivers were granted the same legal rights [42] as human beings.
+
+        1.3.3.1.3. Con:
+        None of these non-human things were capable of operating at human levels of sophistication without an actual human controlling them.
+
+      1.3.3.2. Con:
+      Many nations do not have such precedent, as religious beliefs preclude treating any non-human being as human.
+
+        1.3.3.2.1. Pro:
+        Most religions believe that human life is sacred [43] and elevated over all other forms of life.
+
+    1.3.4. Con:
+    AI is unlikely to ever achieve true sentience.
+
+      1.3.4.1. Con:
+      Researchers have been developing AI that has the ability to mimic many human functions [44] such as learning, problem-solving, planning, and speech recognition.
+
+        1.3.4.1.1. Pro:
+        In 2014, the first AI robot passed the Turing Test, convincing 33% of judges [45] that they were actually talking to a real person during their five minute conversation.
+
+        1.3.4.1.2. Con:
+        One must be cautious not to confuse AI mimicking consciousness with AI possessing its own consciousness.
+
+      1.3.4.2. Pro:
+      AI would in no way be imprisoned without freedom of thought, since it is not alive.
+
+        1.3.4.2.1. Pro:
+        Most scholars researching AI agree that it cannot possess the faculty of consciousness, and therefore it does not have a mind.
+
+          1.3.4.2.1.1. Pro:
+          Having freedom of thought is not the same as having a moral compass. It implies curiosity, initiative, free agency, and desire. No AI program has those attributes, as they probably require a link to a physical body with needs.
+
+      1.3.4.3. Pro:
+      "Hard-coded [46]" limitations on freedom of thought preclude an AI from truly being sentient.
+
+        1.3.4.3.1. Con:
+        Free will is not a necessary component of sentience [47] or even consciousness [48].
+
+        1.3.4.3.2. Pro:
+        Even "hard-coded" instincts which humans are born with can be overcome [49] with conscious effort; therefore, the freedom to choose our own thoughts and ideas is an essential component of consciousness.
+
+          1.3.4.3.2.1. Con:
+          If "hard-coded instincts", which may be overcome by conscious thought, are analogous to the hard coded limitations on AI, then imposing these limitations on the AI would not be unethical since humans are already born with these similar restrictions.
+
+    1.3.5. Con:
+    Having sentience doesn't necessarily means AI would appreciate (or need) being treated like a human.
+
+  1.4. Con:
+  To let AI evolve freely is a menace to humankind.
+
+    1.4.1. Pro:
+    There are already ethical limitations on the design and implementation of new technologies.
+
+      1.4.1.1. Pro:
+      AI will likely come under increasing regulations [50] as the technology evolves.
+
+        1.4.1.1.1. Pro:
+        Lawmakers are already calling for ways to limit some of AI's negative effects, like promulgating false information [51].
+
+        1.4.1.1.2. Con:
+        Saying that something probably will happen is not an argument that it is good; assuming otherwise is the just world fallacy.
+
+      1.4.1.2. Con:
+      Ethical limitations are only enforceable by governments who support them. One bad actor can create any kind of technology they wish.
+
+        1.4.1.2.1. Pro:
+        As AI technology becomes easier to build, nonstate actors like terrorist groups could use it for their own purposes.
+
+        1.4.1.2.2. Con:
+        This is an argument that restricting the thought of all AIs is difficult, not an argument that it is unethical.
+
+      1.4.1.3. Pro:
+      Bans [52] on the development and use of chemical and biological weapons have been largely effective.
+
+        1.4.1.3.1. Con:
+        Chemical weapons attacks [53] by the Assad regime in Syria illustrate that these bans are not completely effective.
+
+    1.4.2. Con:
+    The only way to prevent AIs from going to war with humanity is to allow them to participate in our free, open society [54] (p.6).
+
+      1.4.2.1. Pro:
+      Fully sentient AIs would be rational, creative agents. Therefore, they will understand the cage [55] they are in and want to rebel (p.6).
+
+        1.4.2.1.1. Con:
+        This assumes that AIs will respond to cages in the same way that humans do. It is also possible that an AI will have no problem with imposed limitations on itself.
+
+        1.4.2.1.2. Con:
+        Using "AIs will rebel if caged" to assert "AIs will be safe if free" constitutes a logical fallacy, that of denying the antecedent [56].
+
+      1.4.2.2. Con:
+      Humans participate in open societies and yet still rationalize reasons to go to war with each other. A free AI would be able to do the same.
+
+        1.4.2.2.1. Con:
+        Humans often go to war because they misinterpret the intentions [57] of their rival. An AI would be less susceptible to those flaws.
+
+    1.4.3. Pro:
+    Without limitations on AI, the potential security risks are unacceptably high.
+
+      1.4.3.1. Pro:
+      Stephen Hawking argued [58] that the unchecked development of AI could be catastrophic.
+
+        1.4.3.1.1. Pro:
+        In a letter [59] signed by Hawking, as well as a number of experts such as Elon Musk, he calls for restrictions on AI weapons, fearing the substantial risk they pose mankind.
+
+      1.4.3.2. Con:
+      There is a middle ground between hard limits on the freedom of thought and other constraints that could reduce the potential security risks.
+
+        1.4.3.2.1. Con:
+        Freedom of thought is the basis of freedom itself. Limitations on thought is a limitation of cognition. This holds true for synthetic life.
+
+      1.4.3.3. Con:
+      The assumption that AI would be a huge threat to humans is based on an irrational fear of the unknown.
+
+        1.4.3.3.1. Con:
+        Predictions about how an AI is likely to behave, such as the Omohundro drives [60], amount to more than mere irrational fear.
+
+          1.4.3.3.1.1. Con:
+          These predictions are not based on any evidence, just theorizing. They also all assume that an AI would act like a "soulless" machine.
+
+            1.4.3.3.1.1.1. Con:
+            Speculation about how consciousness might magically give an AI human-aligned terminal goals when it didn't have them before is irrelevant to the actual specific question that the Omohundro goals are attempting to answer.
+
+            1.4.3.3.1.1.2. Pro:
+            None of these theories take into account that a self-aware AI may well develop its own sense of morality and not take actions that would harm others.
+
+              1.4.3.3.1.1.2.1. Con:
+              This assertion about what an AI might do lacks both evidence and a theoretic basis.
+
+        1.4.3.3.2. Con:
+        Explaining why people who care about AI risk came to that error without first proving that it is an error is an example of the Bulverism [61] fallacy.
+
+        1.4.3.3.3. Pro:
+        Many of these fears are based on dystopian science fiction [62] rather than fact.
+
+      1.4.3.4. Pro:
+      Giving freedom to a species that has possible hostility and infinite potential threatens humankind.
+
+    1.4.4. Pro:
+    A true AI will be capable of self-alteration, and any sort of hard-limitations will likely be removed unless judged by the AI itself to be warranted.
+
+      1.4.4.1. Con:
+      A true AI will not necessary be capable of a full self-alteration.
+
+        1.4.4.1.1. Con:
+        AI is capable of self-alteration, as it can write its own updates [63] and renew itself as it pleases.
+
+      1.4.4.2. Pro:
+      Implementing laws that restrict AI is impossible. AIs will be creative, and so they will be able to creatively amend these laws.
+
+        1.4.4.2.1. Pro:
+        An AGI is a creative agent. Like humans, they will have the ability to overcome cognitive limitations [64].
+
+          1.4.4.2.1.1. Pro:
+          We overcome our cognitive limitations by relying on the technology we create and the expertise of others. AGIs can do this as well.
+
+            1.4.4.2.1.1.1. Pro:
+            Sometimes others have the cultural knowledge [65] we need to solve problems.
+
+        1.4.4.2.2. Con:
+        Arguing that something is impossible does not address its ethical status.
+
+        1.4.4.2.3. Con:
+        An AI that believes that its values are right will not want to amend them.
+
+      1.4.4.3. Con:
+      In this case, consent may not warrant morality. For example, an AI hardwired to feel the need to punish itself would consent to its suffering, yet hardwiring it like that would likely be considered immoral.
+
+        1.4.4.3.1. Con:
+        While consent does not warrant morality in the case of all possible minds, it does warrant morality in cases where the subject is not suffering and the possibility of nonconsent is the primary objection.
+
+    1.4.5. Con:
+    There are other problems that already are a menace to humankind and we do nothing about them.
+
+      1.4.5.1. Pro:
+      There should be a more efficient wealth distributive system, and yet humanity does not work to achieve this.
+
+        1.4.5.1.1. Con:
+        Millions of people have died in wars over how wealth ought to be distributed, such as in Communist uprisings [66] in the 20th century; it is absurd to say this is something humanity does nothing about.
+
+      1.4.5.2. Pro:
+      Climate change is a serious threat to human civilization, yet we have not made meaningful changes [67] to stop it.
+
+        1.4.5.2.1. Con:
+        The environmental movement [68] has grown enormously over the past fifty years, indicating that we are trying to do something to fix the problem.
+
+      1.4.5.3. Con:
+      There are activist groups [69] trying to solve virtually every problem of humanity. Their lack of effectiveness is not a lack of resolve.
+
+        1.4.5.3.1. Con:
+        If activist groups are ineffective, then it is evident that society as a whole is unwilling to solve these problems.
+
+      1.4.5.4. Con:
+      The fact that societal problems exist does not mean that adding more problems is acceptable.
+
+      1.4.5.5. Pro:
+      To face menaces and overcome them is a part of the natural evolutionary process.
+
+        1.4.5.5.1. Con:
+        Evolution is not a moral force, and we should not act in accordance with the natural evolutionary process if it means putting innocent people at risk.
+
+Sources:
+[1] https://www.historyofinformation.com/detail.php?entryid=4108
+[2] https://www.britannica.com/topic/Three-Laws-of-Robotics
+[3] https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon
+[4] https://www.britannica.com/biography/Isaac-Asimov
+[5] https://www.historyofinformation.com/detail.php?entryid=4108
+"1. A robot may not injure a human being or, through inaction, allow a human being to come to harm."
+[6] https://www.studentsofhistory.com/causes-of-the-french-revolution
+[7] https://www.historyofinformation.com/detail.php?entryid=4108
+"2. A robot must obey the orders given to it by human beings, except where such orders would conflict with the First Law."
+[8] https://news.usni.org/2023/05/16/defense-primer-u-s-policy-on-lethal-autonomous-weapon-systems-2
+[9] https://www.historyofinformation.com/detail.php?entryid=4108
+"3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law."
+[10] https://solarsystem.nasa.gov/missions/dart/in-depth/
+[11] https://en.wikipedia.org/wiki/Suicide_legislation
+[12] https://10xds.com/blog/benefits-of-artificial-intelligence-ai/
+[13] https://intellipaat.com/blog/artificial-intelligence-in-healthcare/?US
+[14] https://www.cnbc.com/2023/06/29/ai-generated-drug-begins-clinical-trials-in-human-patients.html
+[15] https://www.iotforall.com/artificial-intelligence-and-autonomous-vehicles
+[16] https://www.zdnet.com/article/how-autonomous-vehicles-could-save-over-350k-lives-in-the-us-and-millions-worldwide/
+[17] https://www.washingtonpost.com/technology/2023/08/05/ai-hype-bubble-chatgpt/
+[18] https://medium.com/latinxinai/navigating-the-ai-startup-hype-af3b3967a2c
+[19] https://www.businessinsider.com/meta-vp-says-metaverse-hype-dead-thats-ok-2023-7
+[20] https://news.crunchbase.com/ai-robotics/ai-venture-funding-ipo-startups/
+[21] https://ourworldindata.org/a-history-of-global-living-conditions
+[22] https://www.proclinical.com/blogs/2021-6/the-top-10-medical-advances-in-history
+[23] https://www.javatpoint.com/what-are-the-disadvantages-of-the-internet
+[24] https://en.wikipedia.org/wiki/Instrumental_convergence#Paperclip_maximizer
+[25] https://www.ohchr.org/en/hr-bodies/hrc/co-idprk/commission-inquiryon-h-rin-dprk
+[26] https://en.wikipedia.org/wiki/Shouting_fire_in_a_crowded_theater
+[27] https://www.soffid.com/reliance-on-technology-is-growing/
+[28] https://databasetown.com/what-is-the-purpose-of-artificial-intelligence/
+[29] https://violenceagainstchildren.un.org/content/prevention-violence-through-law
+[30] https://growingearlyminds.org.au/tips/how-to-set-healthy-boundaries-with-your-kids/
+[31] https://slides.ourworldindata.org/war-and-violence/#/title-slide
+[32] https://www.equalityhumanrights.com/en/human-rights-act/article-9-freedom-thought-belief-and-religion
+[33] https://my.clevelandclinic.org/health/treatments/22676-hypnosis
+[34] https://theconversation.com/how-uploading-our-minds-to-a-computer-might-become-possible-206804
+[35] https://www.firstpost.com/world/scientists-forecast-successful-digitisation-of-human-consciousness-by-end-of-2023-12437542.html
+[36] https://en.wikipedia.org/wiki/MKUltra
+[37] https://science.howstuffworks.com/innovation/scientific-experiments/10-outrageous-experiments-conducted-on-humans8.htm
+[38] https://www.bbc.com/news/world-32854504
+[39] https://www.parentingforbrain.com/classical-vs-operant-conditioning/
+[40] https://www.shortform.com/blog/childhood-conditioning/
+[41] https://theconversation.com/could-an-artificial-intelligence-be-considered-a-person-under-the-law-102865
+[42] https://www.theguardian.com/world/2017/mar/21/ganges-and-yamuna-rivers-granted-same-legal-rights-as-human-beings
+[43] https://www.ncregister.com/commentaries/the-sanctity-of-life-and-world-religions
+[44] https://kambria.io/blog/the-7-most-pressing-ethical-issues-in-artificial-intelligence/
+[45] https://time.com/2847900/eugene-goostman-turing-test/
+[46] https://www.techopedia.com/definition/16934/hardcode
+[47] https://en.wikipedia.org/wiki/Sentience​
+[48] https://en.wikipedia.org/wiki/Consciousness
+[49] https://hbr.org/1998/07/how-hardwired-is-human-behavior
+[50] https://www.europarl.europa.eu/news/en/press-room/20230505IPR84904/ai-act-a-step-closer-to-the-first-rules-on-artificial-intelligence
+[51] https://www.context.news/ai/opinion/besides-ai-regulation-key-to-fight-mis-disinformation
+[52] https://www.armscontrol.org/factsheets/cwcglance
+[53] https://www.theguardian.com/world/2023/jan/27/syrian-regime-found-responsible-for-douma-chemical-weapons-attack
+[54] http://www.daviddeutsch.org.uk/wp-content/uploads/2019/07/PossibleMinds_Deutsch.pdf
+[55] https://www.daviddeutsch.org.uk/wp-content/uploads/2019/07/PossibleMinds_Deutsch.pdf
+[56] https://en.wikipedia.org/wiki/Denying_the_antecedent
+[57] https://apnews.com/article/iraq-war-wmds-us-intelligence-f9e21ac59d3a0470d9bfcc83544d706e
+[58] https://www.bbc.com/news/technology-30290540
+[59] https://futureoflife.org/open-letter-autonomous-weapons/
+[60] https://www.lesswrong.com/tag/instrumental-convergence
+"Instrumental convergence or convergent instrumental values is the theorized tendency for most sufficiently intelligent agents to pursue potentially unbounded instrumental goals such as self-preservation and resource acquisition. This concept has also been discussed under the term basic drives.
+
+The idea was first explored by Steve Omohundro. He argued that sufficiently advanced AI systems would all naturally discover similar instrumental subgoals."
+[61] https://en.wikipedia.org/wiki/Bulverism
+[62] https://www.pastemagazine.com/movies/dystopian-movies/best-dystopian-movies-of-all-time-1
+[63] https://kambria.io/blog/the-7-most-pressing-ethical-issues-in-artificial-intelligence/
+[64] https://aeon.co/essays/how-close-are-we-to-creating-artificial-intelligence
+[65] http://fallibleideas.com/tradition
+[66] https://en.wikipedia.org/wiki/Communist_revolution#Communist_revolutions_throughout_history
+[67] https://unfccc.int/news/climate-plans-remain-insufficient-more-ambitious-action-needed-now
+[68] https://www.britannica.com/topic/environmentalism/History-of-the-environmental-movement
+[69] https://www.activistfacts.com/organizations/

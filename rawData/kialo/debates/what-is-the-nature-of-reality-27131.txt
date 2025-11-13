@@ -1,0 +1,438 @@
+Discussion Name:
+What is the Nature of Reality?
+
+1. Question:
+What is the Nature of Reality?
+
+  1.1. Thesis:
+  Dualism. [1]
+
+    1.1.1. Pro:
+    Religions teach the existence of an immaterial soul.
+
+      1.1.1.1. Pro:
+      The Christian Bible teaches that each human has an immaterial soul.
+
+        1.1.1.1.1. Pro:
+        The Christian Bible teaches that people enter the afterlife immediately after death, which requires the existence of an immaterial soul.
+
+          1.1.1.1.1.1. Con:
+          -> See discussion #48631: The Bible teaches soul sleep.
+
+        1.1.1.1.2. Pro:
+        Genesis 35:18 [2] says of Rachel, "And as her soul was departing (for she was dying)..." implying that human beings including Rachel have an immaterial soul.
+
+        1.1.1.1.3. Pro:
+        In 2 Corinthians 12:2-4 [3] Paul describes a man who was taken up to heaven, but he does not know whether he was "in the body or apart from the body." If there was no immaterial soul, Paul would not be asking this question because the only possibility would be that he was "in the body."
+
+        1.1.1.1.4. Con:
+        When God breathed life into Adam, it says that Adam became a soul (nephesh), not that he got a soul (Genesis 2:7 [4]). This contradicts the idea that humans have a separate immaterial soul.
+
+          1.1.1.1.4.1. Con:
+          "Nephesh chaya [5]" likely doesn't mean to imply a dualistic soul, but rather "a living being/a living animate being/a living person." The term is used in many ways that do not connote what we would call "a soul".
+
+      1.1.1.2. Con:
+      There is no scientific evidence to suggest an immaterial soul
+
+    1.1.2. Con:
+    Mind-Body Problem [6]. How could the physical material interact with the non-physical material?
+
+      1.1.2.1. Pro:
+      A physical neural net simulates experience. This representation is consciousness. The evolving map, guided by sensory input, including memory of past sensory input, is our real experience.
+
+    1.1.3. Pro:
+    Emergent Materialism. [7]
+
+      1.1.3.1. Con:
+      Emergent [8] effects are causally overdetermined by distinct individually sufficient synchronic causes. This is an unacceptable conclusion.
+
+    1.1.4. Pro:
+    Given that matter exists, thoughts are not material.
+
+      1.1.4.1. Con:
+      Thoughts are brain states [9] or patterns of brain activity.
+
+    1.1.5. Pro:
+    Given that matter exists, color is non-material.
+
+      1.1.5.1. Con:
+      Color is not made of matter or energy but rather arises from its properties and organization, the wavelength of a electromagnetic wave, or from the patterns of behavior of material systems, neural activity corresponding to the experienced perception of a color.
+
+        1.1.5.1.1. Pro:
+        If color exists and color is neither matter nor energy, then something other than matter and energy exists. Thus, given that matter/energy exist, Dualism [10] is true.
+
+      1.1.5.2. Con:
+      Color is a property of matter: Wavelength [11].
+
+        1.1.5.2.1. Con:
+        Wavelength certainly correlates with the perception of color, but color itself is an invention of the mind. Color itself is not a physical property, as wavelength is.
+
+        1.1.5.2.2. Con:
+        Different species have different visible color ranges.
+
+      1.1.5.3. Pro:
+      Color is an experience, not an existent thing.
+
+        1.1.5.3.1. Con:
+        Color [12] exists!
+
+        1.1.5.3.2. Con:
+        1. If color did not exist, stop lights would not work to organize traffic. 2. Stop lights do work to organize traffic. 3. The claim that perceptions, like color, do not exist is absurd [13].
+
+    1.1.6. Con:
+    Our experience of thoughts is directly correlated with the physical activity in the brain.
+
+      1.1.6.1. Con:
+      Correlation is by definition not identity. Color correlated brain activity has independent qualia to the color, namely mushy brain electricity.
+
+  1.2. Thesis:
+  Other
+
+    1.2.1. Pro:
+    Ontic Structural Realism [14].
+
+    1.2.2. Pro:
+    Simulation [15]
+
+      1.2.2.1. Pro:
+      If it is possible to simulate a universe then a species with the necessary technology would create as many simulations as it can.
+
+        1.2.2.1.1. Pro:
+        Computing power has been on the rise [16] since it's creation. Assuming this growth doesn't stop, simulations will be possible
+
+      1.2.2.2. Pro:
+      If there are many simulations and one real universe, chances are we are in a simulation.
+
+      1.2.2.3. Con:
+      The simulation argument does not address the fundamental nature of reality. In what substrate is the simulation run?
+
+        1.2.2.3.1. Pro:
+        Any simulation cannot be more complex than the substrate used to generate it. Thus, any simulation theory must posit a universe at least as complex as the known universe in order to generate our universe, at least doubling the complexity of the totality. Occam's razor is strongly opposed to this.
+
+        1.2.2.3.2. Con:
+        Not knowing the substrate does not invalidate the theory. We do not know why the speed of light is the particular speed it is, yet it is an accepted constant due to observation.
+
+      1.2.2.4. Pro:
+      It is entirely possible that humans are the result of another species reproducing consciousness for experimental purposes.
+
+    1.2.3. Pro:
+    Interdependent Origination [17].
+
+      1.2.3.1. Con:
+      Independent variables exist as shown experimentally. There are many things for which no dependence can be shown or measured. My thoughts are unable to levitate a coin.
+
+      1.2.3.2. Pro:
+      Nothing exists as an independent entity since everything is subject to mutual dependence.
+
+        1.2.3.2.1. Pro:
+        A key doctrine [18] of Buddhist philosophy is the idea that all phenomena arise in dependence upon other phenomena.
+
+        1.2.3.2.2. Con:
+        The totality of reality exists as an independent entity.
+
+  1.3. Thesis:
+  Diverse
+
+  1.4. Thesis:
+  Monism [19].
+
+    1.4.1. Con:
+    While everything may be derived from one thing and although everything in our universe may be connected, it is clearly no longer uniform. Stars are distinct from space. Divisions between things do exist.
+
+      1.4.1.1. Con:
+      Monism does not posit that there is no division between objects in the world. Rather, monism can be understood as the principle that objects or "form" could not exist without emptiness or "space." Thus, opposites are fundamentally linked. Self could not exist without other. In could not exist without out.
+
+    1.4.2. Con:
+    Monism does not explain heterogenity.
+
+      1.4.2.1. Pro:
+      Fundamental entities must be homogeneous whereas the whole world is not homogeneous [20].
+
+    1.4.3. Con:
+    The fundamental particles of physics are not monistic.
+
+    1.4.4. Pro:
+    The phenomenon of quantum action at a distance may be an indication [21] for this.
+
+    1.4.5. Pro:
+    Idealism. [22]
+
+      1.4.5.1. Pro:
+      According to Bundle Theory [23], an object is nothing more than its properties
+
+        1.4.5.1.1. Con:
+        Many objects have properties that cannot be directly perceived.
+
+          1.4.5.1.1.1. Pro:
+          Atoms, electrons, and other particles cannot be directly perceived, yet we are rationally justified in thinking they exist.
+
+      1.4.5.2. Pro:
+      All of existence can be explained by mere perception. [24]
+
+        1.4.5.2.1. Con:
+        Countless old things existed before they were discovered and perceived, so perception is not a cause of existence; it is only an experience.
+
+          1.4.5.2.1.1. Con:
+          One cannot offer satisfactory proof that the thing-in-itself [25], i.e. an unperceived thing exists.
+
+            1.4.5.2.1.1.1. Con:
+            Strict proof is unnecessary when there is a preponderance of reason to think so.
+
+          1.4.5.2.1.2. Pro:
+          Evidence that things unperceived by any given individual do exist is undeniable. If you think you create everything in the universe repeatedly by each time observing it, how do you ever: Misplace your car keys? Get a mosquito bite? Not win every time in Las Vegas? Not know what others knew until they taught you? Unless you are an omnipresent time traveler with unlimited powers of perception and creation, you‘ll spend a lifetime encountering things you once didn’t perceive. Is that you, God? ;-)
+
+            1.4.5.2.1.2.1. Con:
+            The existence of unperceived things is not undeniable. See the philosophy of Idealistic Solipsism [26].
+
+            1.4.5.2.1.2.2. Con:
+            Idealism does not posit that you are in control of everything you perceive, merely that the world can only be known through one's perception.
+
+              1.4.5.2.1.2.2.1. Con:
+              That one can only learn about the world through perception follows almost by definition. Idealism posits that perception is the same as existence, which is a different and much stronger claim.
+
+          1.4.5.2.1.3. Con:
+          "Old things" are known only through perception.
+
+            1.4.5.2.1.3.1. Con:
+            We can infer the ages of things that existed prior to anyone perceiving it (e.g. geological features, the sun, the universe).
+
+        1.4.5.2.2. Con:
+        Many perceived things cannot be explained or understood, except through unperceived things.
+
+          1.4.5.2.2.1. Pro:
+          For example, the operation of radios cannot be understood except through unperceived radio waves.
+
+          1.4.5.2.2.2. Pro:
+          The fact that clocks read the correct time even after periods of not being perceived cannot be explained on idealism.
+
+            1.4.5.2.2.2.1. Con:
+            One can posit a supreme being, such as God, who perpetually perceives the clock even when no human is perceiving it.
+
+              1.4.5.2.2.2.1.1. Con:
+              If a supreme being were constantly observing things, we could never observe the effects of quantum mechanical objects [27] being in superposition states, as such states collapse when observed.
+
+        1.4.5.2.3. Con:
+        The structure and operation of the brain and it's relationship to the mind cannot be explained on idealism.
+
+      1.4.5.3. Con:
+      Idealism leads to Solipsism. [28]
+
+        1.4.5.3.1. Pro:
+        Idealism [29] is the idea that the external world exists does not exist independently of the mind that perceives them. This means all material objects, includuing other people, only exist in our mind.
+
+        1.4.5.3.2. Con:
+        Idealism does not exclude the possibility of multiple minds experiencing mental phenomena and interacting.
+
+          1.4.5.3.2.1. Con:
+          Idealism cannot simply explain the coherence and consistency of the experiences of multiple minds.
+
+        1.4.5.3.3. Con:
+        The presumption of other minds based on the non-uniqueness of oneself, does not cause solipsism to loose validity.
+
+          1.4.5.3.3.1. Con:
+          Solipsism is defined [30] as the belief that "knowledge of anything outside one's own mind is unsure; the external world and other minds cannot be known and might not exist outside the mind." Thus, on solipsism, the existence of other minds cannot be held.
+
+      1.4.5.4. Con:
+      Idealism cannot explain why one's experience of reality is affected by what, on idealism, would merely be appearances.
+
+        1.4.5.4.1. Pro:
+        For example, idealism cannot explain why it becomes more difficult to think carefully when hungry or drunk or tired, or why certain molecules and not others, when ingested, produce radically different states of mind.
+
+      1.4.5.5. Con:
+      Idealism cannot explain many neurological phenomena.
+
+        1.4.5.5.1. Pro:
+        For example, that alcohol leads to drunkenness (reduced inhibitions, increased humor, drowsiness) cannot be explained on idealism.
+
+        1.4.5.5.2. Pro:
+        That neurological damage leads to personality change (as in the case of Phineas Gage) cannot be explained on idealism.
+
+      1.4.5.6. Pro:
+      The lack of "mind-independent [31]" reality explains the presence of many relativistic concepts.
+
+        1.4.5.6.1. Con:
+        Some reality seems to be mind independent.
+
+      1.4.5.7. Con:
+      To accept idealism would be to accept that the real and the imagined are one and the same.
+
+        1.4.5.7.1. Pro:
+        -> See 1.4.5.3.
+
+        1.4.5.7.2. Con:
+        Berkley has shown all we percieve is ideas [32].
+
+    1.4.6. Pro:
+    Materialism. [33]
+
+      1.4.6.1. Pro:
+      This is the best scientific understanding.
+
+        1.4.6.1.1. Con:
+        The best understanding is not the same as the truth. When the understanding changes the truth will have remained the same
+
+          1.4.6.1.1.1. Con:
+          As a rule, the best scientific understanding is asymptotic to the truth, tending toward it by successive approximation. There is no good reason to think the truth will be very far from the current best understanding. It is irrational to think the best current understanding will be ultimately very wrong, and even more irrational to think a claim that defies the best current understanding, all contradiction to (or absence of) evidence and best current theory notwithstanding, is actually correct.
+
+        1.4.6.1.2. Con:
+        Science have only ever observed mental phenomena arising in consciousness, asserting a fundamental material reality aside from these violates Occams razor. Without solving the mind/body problem, Science has no opinion on materialism/idealism.
+
+        1.4.6.1.3. Con:
+        Quantum theory demonstrates [34] that it is the excitation and vibration of waves and invisible field energy are fundamental to the universe, not matter.
+
+          1.4.6.1.3.1. Con:
+          Vibrations, waves, and energy fields are merely matter.
+
+            1.4.6.1.3.1.1. Con:
+            While energy and matter are interchangeable as demonstrated by the formula E=mc2, energy which exists now in a current form as energy does not exhibit the properties by which we define matter. Thus, we can’t say that energy is matter, only that it can be converted to matter, and vice versa.
+
+      1.4.6.2. Pro:
+      Physicalism. [35]
+
+        1.4.6.2.1. Pro:
+        It can be argued that in a world where, unlike the compounds on earth, different physical compounds consititued human bodies, humans would have different mental properties as well. This entails that everything in reality, including mental properties, is fundamentally physical in nature.
+
+        1.4.6.2.2. Con:
+        It appears to be true that the real world includes objects that are not physical but are abstract and intangible. Money is an object or number that exists in reality but does not necessarily have a physical basis.
+
+          1.4.6.2.2.1. Con:
+          Physical money is, well, physical, and less tangible forms of money are merely encodings of debits and credits and the like in physical systems (e.g. computers or brains). Thus, money doesn't imply any entities that are not physical.
+
+      1.4.6.3. Con:
+      Objectively true moral claims exist, but under materialism there is nothing that makes objective moral claims true.
+
+        1.4.6.3.1. Pro:
+        -> See discussion #2649: Morality is objective.
+
+        1.4.6.3.2. Pro:
+        Under materialism, there is nothing that makes objective moral claims true (i.e. "grounds" them).
+
+          1.4.6.3.2.1. Pro:
+          Out of all the things that a materialistic worldview allows to exist (atoms, energy, etc.) none of them are capable of grounding moral claims or making them true.
+
+          1.4.6.3.2.2. Con:
+          Moral claims are grounded in a specified value system which can be understood and shared among people, and by hypothetical imperatives which relate actions to those values by rationality.
+
+            1.4.6.3.2.2.1. Con:
+            There is too much disagreement over moral values between cultures for a universally understood value system to ground morality.
+
+              1.4.6.3.2.2.1.1. Pro:
+              Previous cultures did not value the lives of slaves and promoted slavery; modern culture does not.
+
+              1.4.6.3.2.2.1.2. Pro:
+              Cultures disagree about whether abortion and homosexuality violate moral values.
+
+              1.4.6.3.2.2.1.3. Con:
+              The grandparent claim doesn't say there is a unique, universal, "correct" value system. Rather, it gives a rubric for any particular moral system. Different groups of people have different value systems.
+
+            1.4.6.3.2.2.2. Con:
+            If moral claims are objective, then by definition they are not grounded in personal beliefs.
+
+        1.4.6.3.3. Con:
+        Moral claims do not exist in the way that tables and rocks and you exist. It is not clear whether it is appropriate to say they "exist" at all.
+
+          1.4.6.3.3.1. Con:
+          We intuitively know that objective moral claims are binding (i.e. produce real obligations in people subject to them), yet this implies they exist because only rules that actually exist can be binding.
+
+            1.4.6.3.3.1.1. Pro:
+            The objective moral claim "do not murder innocent people" is binding.
+
+              1.4.6.3.3.1.1.1. Con:
+              Given that innocent people are routinely murdered, it is not binding in any meaningful sense.
+
+            1.4.6.3.3.1.2. Con:
+            As everyone has the choice to act morally or not, and many people sometimes choose to act immorally, moral claims are not binding.
+
+      1.4.6.4. Con:
+      Materialism is subject to the Mind-Body Problem. [36]
+
+        1.4.6.4.1. Con:
+        All philosophies of mind have to answer the mind-body problem.
+
+        1.4.6.4.2. Con:
+        Materialism can answer the mind-body problem.
+
+      1.4.6.5. Con:
+      Materialism cannot contend with intentionality, [37] which holds that mental events and states point toward objects beyond themselves
+
+        1.4.6.5.1. Pro:
+        For example, magnetized spots on a hard disk can refer beyond themselves in the way that thoughts do i.e. the spots on the disk have no reference or content—for this belongs only to the thoughts in the mind of a person who reads the disk.
+
+          1.4.6.5.1.1. Con:
+          The magnetized spots do refer beyond themselves: put in the appropriate apparatus, the spots could be decoded to play a song or display an image that was not in the disk itself.
+
+      1.4.6.6. Con:
+      If matter and energy are incapable of explaining mind, Dualism [38] results
+
+        1.4.6.6.1. Con:
+        Dualism cannot explain how the mind interacts with the brain, especially since no non-physical interactions are ever observed in the brain.
+
+    1.4.7. Pro:
+    Priority monism [39] states that all existing things go back to and depend on a source (the universe) that is distinct and independent.
+
+      1.4.7.1. Pro:
+      Advances in quantum mechanics [40], specifically concerning entanglement, seem to demonstrate that the whole is prior to the parts. This leads to the conclusion that the world emerged from a single concrete whole.
+
+    1.4.8. Pro:
+    Existence monism [41] targets concrete objects and counts by tokens. This is the doctrine that exactly one concrete object (the whole universe) token exists.
+
+      1.4.8.1. Con:
+      Existence monism departs from our common-sense and from our everyday perceptual experience that there are multiple objects in reality.
+
+        1.4.8.1.1. Con:
+        We cannot trust our common-sense and everyday perceptual experience as an indication of what exists. Optical illusions sometimes give us the impression that something exists when in reality it does not.
+
+      1.4.8.2. Pro:
+      All other objects are considered to be arbitrary divisions of the universe.
+
+    1.4.9. Pro:
+    Substance monism [42] is the doctrine that all concrete objects fall under one highest reality or substance, which accounts for the existence of all existing things.
+
+  1.5. Thesis:
+  Brahman. [43]
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism
+[2] https://www.biblegateway.com/passage/?search=Genesis%2035&version=ESV
+[3] https://www.biblegateway.com/passage/?search=2%20Corinthians%2012&version=NIV
+[4] https://biblehub.com/interlinear/genesis/2-7.htm
+[5] https://biblehub.com/interlinear/genesis/2-7.htm
+[6] https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem
+[7] https://en.wikipedia.org/wiki/Emergent_materialism
+[8] https://plato.stanford.edu/entries/properties-emergent/#ChalViab
+[9] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3453527/
+[10] https://www.kialo.com/dualism-27131.1?path=27131.0~27131.1
+[11] https://en.wikipedia.org/wiki/Wavelength
+[12] https://en.wikipedia.org/wiki/Color
+[13] https://en.wikipedia.org/wiki/Reductio_ad_absurdum
+[14] https://plato.stanford.edu/entries/structural-realism/#OntiStruRealOSR
+"Ontic structural realism is the thesis that structure is ontologically fundamental."
+[15] https://en.wikipedia.org/wiki/Simulation_hypothesis
+[16] https://ourworldindata.org/search?q=computing+progress
+[17] https://en.wikipedia.org/wiki/Madhyamaka
+[18] https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da
+[19] https://en.m.wikipedia.org/wiki/Monism
+[20] https://plato.stanford.edu/entries/monism/#Hete
+[21] https://www.kialo.com/the-phenomena-of-spooky-action-at-a-distance-may-be-one-hint-because-it-seems-as-if-effects-cant-travel-faster-than-63205.661
+[22] https://en.wikipedia.org/wiki/Idealism
+[23] https://en.wikipedia.org/wiki/Bundle_theory
+[24] https://en.wikipedia.org/wiki/Perception
+[25] https://en.wikipedia.org/wiki/Thing-in-itself
+[26] https://en.wikipedia.org/wiki/Solipsism
+[27] https://en.wikipedia.org/wiki/Observer_effect_\(physics\)
+[28] https://www.kialo.com/can-solipsism-be-discussed-8802
+[29] https://en.wikipedia.org/wiki/Solipsism#Idealism
+[30] https://en.m.wikipedia.org/wiki/Solipsism
+[31] https://plato.stanford.edu/entries/idealism/
+[32] https://plato.stanford.edu/entries/berkeley/#2.1.4
+[33] https://en.wikipedia.org/wiki/Materialism
+[34] https://blogs.scientificamerican.com/observations/what-does-quantum-theory-actually-tell-us-about-reality/
+[35] https://en.m.wikipedia.org/wiki/Physicalism
+[36] https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem
+[37] https://www.britannica.com/topic/intentionality-philosophy
+[38] https://www.kialo.com/dualism-27131.1?path=27131.0~27131.1
+[39] https://link.springer.com/article/10.1007/s11098-018-1177-5
+[40] https://plato.stanford.edu/entries/monism/#QuanEmer
+[41] https://plato.stanford.edu/entries/monism/#ExisMoni
+[42] https://en.wikipedia.org/wiki/Monism
+[43] https://en.m.wikipedia.org/wiki/Brahman

@@ -1,0 +1,118 @@
+Discussion Name:
+Production and distribution coordination between local structures in Anarchist Economies
+
+1. Question:
+Anarchist Economies: What kind of production and distribution coordination do you prefer between local structures?
+
+  1.1. Thesis:
+  no additional structure, only local consumption
+
+    1.1.1. Con:
+    Additional structures will evolve over time. It's better to be transparent and explicit with structures to avoid hidden power structures.
+
+    1.1.2. Pro:
+    All additional coordination mechanisms tend to become institutional, bureaucratic, and domination structures.
+
+    1.1.3. Con:
+    This leads to either barter with other local structures or both social isolation and total rejection of technology.
+
+      1.1.3.1. Pro:
+      Social isolation is dangerous for the mental wellbeing of most humans.
+
+    1.1.4. Con:
+    With climate change [1] it might become increasingly harder to produce locally a variety of products.
+
+  1.2. Thesis:
+  socialist market or barter
+
+    1.2.1. Pro:
+    The market is a simple tool of allocation.
+
+      1.2.1.1. Con:
+      Due to increased computing power and better information technology other, better tools [2] are available.
+
+    1.2.2. Con:
+    Markets tend to reduce the information about products/services to a single value, the price. This leads to bad decisions.
+
+      1.2.2.1. Pro:
+      Distribution should be based on information about e.g. need, climate impact, scare resource usage.
+
+      1.2.2.2. Pro:
+      Reducing everything to a value is a especially bad in the care sector.
+
+    1.2.3. Con:
+    Market and barter require active participation to fulfill one's needs.
+
+      1.2.3.1. Pro:
+      The idea that everyone should be able to compete, communicate, advertise, negotiate in market/barter is ableist.
+
+    1.2.4. Con:
+    Markets lead to the production of goods with a high market value which are not necessarily the goods which are needed.
+
+    1.2.5. Con:
+    To participate in market exchange people need to have some form of money/token/exchange value. This is usually tied to the concept of work remuneration.
+
+      1.2.5.1. Pro:
+      The idea of work remuneration is contrary to the idea of distribution based on need.
+
+        1.2.5.1.1. Pro:
+        The idea of work remuneration requires additional social welfare regulations (i.e. pity) for those who can't work (a lot). That's ableist.
+
+        1.2.5.1.2. Pro:
+        Remuneration requires distinctions of work and non-work which can lead to unnecessary disputes.
+
+  1.3. Thesis:
+  federated councils decide how to distribute
+
+    1.3.1. Pro:
+    Producers and consumers are involved in decisions they are affected by.
+
+    1.3.2. Pro:
+    The decentralized planning done by federated councils can provide a sense of security of supply.
+
+      1.3.2.1. Con:
+      The term "planning" has negative connotations due to the failed historic examples of centralized planning.
+
+      1.3.2.2. Pro:
+      Security of supply is a form of freedom because it reduces the worries about the future.
+
+    1.3.3. Con:
+    Councils need to be carefully watched so that they don't develop into structures of domination.
+
+      1.3.3.1. Con:
+      Transparency, responsibility rotation, and imperative mandates can reduce the chances of developing into structures of domination.
+
+    1.3.4. Pro:
+    Councils based on the ideas of consensus and distribution based on need, don't require people to actively fight for their own rights.
+
+    1.3.5. Con:
+    Deciding everything in councils is inefficient.
+
+      1.3.5.1. Con:
+      Not everything has to be re-decided again all the time.
+
+      1.3.5.2. Con:
+      Modern tools [3] can facilitate council decisions.
+
+      1.3.5.3. Con:
+      Solidarity should be valued over efficiency.
+
+  1.4. Thesis:
+  producers decide who gets the product/service
+
+    1.4.1. Con:
+    Producers of critical infrastructure or scarce resources have a lot of power of others.
+
+      1.4.1.1. Pro:
+      Power accumulation is dangerous. It can lead to structures of domination.
+
+      1.4.1.2. Pro:
+      When distributing, producers might favor in-groups or discriminate against minorities.
+
+    1.4.2. Con:
+    Producers deciding about the distribution conflicts with the anarchist idea that everyone affected by a decision should be able to get involved in it.
+
+Sources:
+[1] https://www.epa.gov/climateimpacts/climate-change-impacts-agriculture-and-food-supply
+[2] https://transform-social.org/texte/tools/
+[3] https://transform-social.org/texte/tools/

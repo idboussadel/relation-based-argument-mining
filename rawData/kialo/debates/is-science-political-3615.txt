@@ -1,0 +1,1365 @@
+Discussion Name:
+Is science political?
+
+1. Thesis:
+Science is political.
+
+  1.1. Con:
+  If we understand "politics" in a broader sense than direct political control, then all human activities have politics. But the scientific method by which we test concepts against reality is not politically biased.
+
+    1.1.1. Con:
+    The scientific method emerged from a particular culture and worldview - the very concept is a product of and supportive of a political and social ideology.
+
+    1.1.2. Pro:
+    Politics is most commonly introduced into scientific discussions via negative reactions from those who have "a propensity to reject well-substantiated new knowledge because they dislike some of the consequences which seem to follow from it [1]"
+
+    1.1.3. Pro:
+    If "science" means the correct application of scientific method to areas of study, and if "political" means how society or government presents power dynamic, then there are two different things.  The scientific method is politically agnostic.  Decisions about when the method is applied, or how rigorous the application, can be political.
+
+      1.1.3.1. Con:
+      The scientific method was designed and made by humans. Thus, it is reasonable to describe it as an artifact. Langdon Winner has famously argued that some artifacts are inherently political. jstor.org [2]
+
+        1.1.3.1.1. Pro:
+        The scientific method could be seen as political in the sense that it has concrete social consequences that can be qualified in political terms.
+
+          1.1.3.1.1.1. Pro:
+          The scientific method can be learned and applied by anyone. Thus, it could be seen to promote a view of scientific knowledge production as an open and democratic process.
+
+          1.1.3.1.1.2. Pro:
+          Hierarchical social structures have been created and maintained in order to propagate scientific knowledge production.
+
+        1.1.3.1.2. Pro:
+        The scientific method could be seen as inherently political in the sense that it privileges one way of producing knowledge over others.
+
+          1.1.3.1.2.1. Con:
+          Politics implies there being two sides, but science is merely stating certain things are. Science is about the validity of the scientific method, not the invalidity of other methods (why philosophy and science can coexist). Science doesn't create sides, and thus is apolitical.
+
+          1.1.3.1.2.2. Con:
+          The scientific method is the most reliable method we currently have of obtaining knowledge
+
+            1.1.3.1.2.2.1. Con:
+            The scientific method is the most reliable method of obtaining knowledge about things that happen more than once and can therefore be replicated. It cannot categorise phenomena that happen only once.
+
+        1.1.3.1.3. Con:
+        Winner uses artifacts and technology interchangeably. He defines technology as "...technolo[gies], smaller or larger pieces or systems of hardware of a specific kind" (1980, p.123). Science and the scientific method may fall outside the scope of Winner's argument.
+
+          1.1.3.1.3.1. Pro:
+          Winner analyzes two examples of political artifacts: (1) roadways and (2) mechanical tomato harvesters. Science and the scientific method seem to be different kinds of things.
+
+          1.1.3.1.3.2. Con:
+          Winner describes two kinds of artifacts, one of which are "man-made systems that appear to require, or to be strongly compatible with, particular kinds of political relationships" (1980, p. 123 [3]). Science could be interpreted as just such a system, which would mean it is reasonable to understand science as an artifact that has politics.
+
+    1.1.4. Con:
+    The scientific method involves developing hypotheses, which is a creative act largely dependent on an individual's knowledge and experience. Although there are efforts to minimize bias in this process, individual knowledge and experience differs and biases hypothesis development in the scientific method.
+
+      1.1.4.1. Con:
+      The scientific method then requires testing of the hypothesis with the aim of refuting it, and this will eventually eliminate any bias that may be present.
+
+        1.1.4.1.1. Pro:
+        This method works because, being science a democratic process, people different from the one that proposed the hypothesis will verify it.
+
+    1.1.5. Con:
+    -> See 1.1.3.1.
+
+    1.1.6. Con:
+    Scientific methodologies were designed by social agreement, which is a political process. Here is a good and practical example: twitter.com [4]
+
+      1.1.6.1. Con:
+      If the point is whether science (and not the scientific method) is political, then the scientific decision is based solely on truth found by scientific method, therefore not open to political discussion and power plays.
+
+    1.1.7. Con:
+    Science uses several mechanisms to discover objective truth, not only the Scientific Method. For example, "objective truth about the natural world can be determined using scientific method, reason, logic, and practice." (Chris Joosse on Quora)
+
+      1.1.7.1. Con:
+      None of the methods described are inherently political, and it could be argued using reason, logic and practice is part of the scientific method.
+
+    1.1.8. Pro:
+    Opinion (political or otherwise) does not survive the scientific method.
+
+      1.1.8.1. Con:
+      Opinions are tested for their reproducibility, underlying data / information, and falsificability. They can survive the scientific method if proven correct. An opinion (as such) can be part of science if we're still in the speculating stage of a particular research.
+
+    1.1.9. Con:
+    Science, by it's nature, is political. When a new theory is presented many opinions are weighed in both for and against it. That is a political approach.
+
+      1.1.9.1. Con:
+      Politics and science are fundamentally different. Science is objective, politics, sadly, is often deeply subjective. Politicians persuade by the conviction with which they speak, scientists persuade by careful observation and reasoning.
+
+        1.1.9.1.1. Con:
+        The preference for objectivity over subjectivity is political.
+
+          1.1.9.1.1.1. Con:
+          By this line of argument, the very act of thinking at all is political.
+
+    1.1.10. Pro:
+    Science, as a technological means of cataloging knowledge, is distinct from knowledge itself. Pre-civilised cultures knew the world and shared that knowledge in the best technology of the time. It is civilisation that provides the technology and drives the ideological imperative to enable and enhance a methodology.
+
+      1.1.10.1. Pro:
+      Knowledge, and those in possession of it, have been destroyed in the name of science, only for science to later "discover" their knowledge.
+
+  1.2. Con:
+  Descriptions of the scientific method avoid political language, and any analysis of its usage in a political context exceeds the scope of the thesis.
+
+    1.2.1. Con:
+    Just because a method or tool appears to be described in apolitical language does not mean that it is apolitical. Intentionally avoiding political language could itself be seen as a political act in that it serves the interests of the scientific community.
+
+      1.2.1.1. Pro:
+      'Objectivity' is an aesthetic choice similar to declarations of 'Facts and Logic.' Ayn Rand's Objectivism demonstrates this by declaring itself the political philosophy of Objectivity.
+
+    1.2.2. Con:
+    Definitions of the scientific method obscure the fact that science finds much of its raison d'etre from politics.
+
+    1.2.3. Pro:
+    Science, like math, is a system under which we examine and then test ideas. The results are descriptions of reality. Anyone, regardless of politics, can try to oppose them - but only with facts and data. Science, like math, is political only to the extent that politics not based on objective reality may try to argue against data-based reality. Eg. Politics vs. Galileo Galilei [5].
+
+      1.2.3.1. Con:
+      Galileo contradicted the scientific consensus of his time. It may be easy and convenient to say, with hindsight, that their science was clouded by religion but until the veil was lifted, their beliefs were their best science and their "Truth". It is arrogant in the extreme and foolish to believe beyond doubt that our "Truth" isn't one discovery away from collapse.
+
+  1.3. Con:
+  Science has been defined as the pursuit of truth, even though it can be used to achieve political benefits.
+
+    1.3.1. Pro:
+    Policy makers often consult available research making the application of research political, but the science itself within such research aims to reveal information/ understanding based on the available data.
+
+      1.3.1.1. Con:
+      For every scientist who is revealing information and letting politics use this data however they wish, there are as many, if not more, scientists/ researchers who are actively researching topics/ phenomena hoping to influence policy-makers through their research.
+
+    1.3.2. Pro:
+    No matter how people feel about scientific facts or what they think ought to be done with them, facts cannot be changed to suit our feelings or our aims.
+
+      1.3.2.1. Con:
+      Facts can be derived to suit feelings or aims. Charles Murray and Richard Herrnstein's infamous book The Bell Curve [6] offers as fact a description of racial difference in terms of IQ.
+
+      1.3.2.2. Con:
+      Physicists are amused with the "softness" of chemistry, chemists are baffled by the high deviations observed in cellular biology and they are concerned about the number of assumptions that physiologist make. That is because the more number of variables, the less stringent the result. Most scientists agree that if they want to get biased results, they would, and only other scientists will be able to tell.  You can see this in the number of publication withdrawals [7].
+
+        1.3.2.2.1. Con:
+        This is why science doesn't depend on one scientist. Science depends on the community to verify data. Bias will be caught when other people point out the errors or fail to replicate the experiments.
+
+      1.3.2.3. Con:
+      If we take "facts" to be our way of phrasing our understanding of "the truth," then it is possible for "facts" to change.
+
+        1.3.2.3.1. Pro:
+        Galileo's endeavors might have been intended scientifically but necessarily conflicted with Church politics; eventually leading to a change in politics.
+
+          1.3.2.3.1.1. Con:
+          This isn't political, because the church was simply wrong about the galaxy. If I'm wearing a blue shirt and I say it's red, someone telling me it's blue isn't a political action. Politics implies two sides, but there is only one side -- the shirt is blue, period.
+
+            1.3.2.3.1.1.1. Pro:
+            If politics had a single side, then there would be no discussion because we'd all agree. That status quo is the opposite of politics.
+
+      1.3.2.4. Pro:
+      Often what are being treated as facts and used to guide our collective "feelings or aims" are not facts but scientific theories. Therein lies one avenue for politicization of science.
+
+      1.3.2.5. Con:
+      Perceptions and aims affect facts in the sense that facts are "distilled" through somebody's experience of the world.
+
+        1.3.2.5.1. Con:
+        Quantitiative findings are relatively easy to replicate by other scientists.
+
+          1.3.2.5.1.1. Pro:
+          Many databases, such as the Correlates of War Dataset [8] or the World Value Survey [9], are publicly accessible.
+
+          1.3.2.5.1.2. Con:
+          Scientific experiments are rarely replicated [10].
+
+            1.3.2.5.1.2.1. Pro:
+            Replication is rare in scientific publications.
+
+              1.3.2.5.1.2.1.1. Pro:
+              Only 1.6% [11] of psychological publications use the term 'replication'.
+
+              1.3.2.5.1.2.1.2. Con:
+              Replications can take place when students try to learn methods an author used.
+
+            1.3.2.5.1.2.2. Pro:
+            -> See 1.3.2.5.1.2.1.1.
+
+            1.3.2.5.1.2.3. Con:
+            Not all scientists view the failure to replicate findings as an indication that those findings are incorrect. nature.com [12]
+
+            1.3.2.5.1.2.4. Pro:
+            The need to publish new, innovative research in order to secure funding or obtain tenure may undermine the stated value placed on replicability in scientific communities.
+
+            1.3.2.5.1.2.5. Con:
+            Quite a lot of scientific research gets done that never gets written about or published. Thus, it could be the case that scientists do replicate experiments but do not write about or publish their results.
+
+              1.3.2.5.1.2.5.1. Pro:
+              There is a category distinction between the practice of replication experiments and the practice of writing about and publishing them.
+
+          1.3.2.5.1.3. Con:
+          Exact replication of results is difficult but studies which attempt to reproduce the general findings of a study are feasible. However, journals, funding agencies, promotion committees and professional societies do not reward replication studies. The framework of science would be improved if these activities were supported and rewarded.
+
+      1.3.2.6. Pro:
+      Scientific facts have nothing to do with politics. For example, the force of gravity near the Earth's surface is 9.8 Newtons per kilogram.
+
+      1.3.2.7. Con:
+      Facts could be construed as fluid. What may be a "fact" today is not necessarily going to be a fact tomorrow.
+
+        1.3.2.7.1. Pro:
+        As discovery adds to the body of scientific knowledge, our factual understanding improves, and old facts are superseded and discarded.
+
+      1.3.2.8. Con:
+      Framing scientific research questions in certain ways can influence the production of scientific facts.
+
+      1.3.2.9. Pro:
+      Politics operates in the scientific community as it does in any human community. However, scientific findings -- the observations and established state of understanding that emerges from facts -- stand independent of politics.
+
+        1.3.2.9.1. Pro:
+        Hold-ups caused by the above condition are temporary, because the new scientific findings and understandings will always work their way through.
+
+      1.3.2.10. Pro:
+      Some objects of scientific inquiry (e.g. gravity) are resistant to human influences and aspirations.
+
+      1.3.2.11. Pro:
+      Quantitative results cannot be influenced by political orientation.
+
+        1.3.2.11.1. Con:
+        The design of studies can be influenced by the scientist, such as a survey bias [13].
+
+          1.3.2.11.1.1. Con:
+          Surveys constitute one kind of scientific experiment. There are many other kinds of studies where bias is less influential.
+
+        1.3.2.11.2. Pro:
+        -> See 1.3.2.5.1.
+
+        1.3.2.11.3. Con:
+        Quantitative results can be interpreted to align with scientists personal or professional interests. en.wikipedia.org [14]
+
+        1.3.2.11.4. Con:
+        Quantitative results in the soft sciences are more vulnerable to political orientation than quantitative results in the hard sciences are.
+
+        1.3.2.11.5. Con:
+        Most of the time in quantitative work the issue is not the measure but rather the significance, which is where scientists compare condition data with a control group and assess whether there is a statistically significant difference between both. There is no convention on how to do this properly in most fields [15], and it is where scientists are more likely to bias results to their personal belief.
+
+          1.3.2.11.5.1. Con:
+          -> See 1.3.2.2.1.
+
+        1.3.2.11.6. Pro:
+        It is true that quantitative results cannot be influenced when/if scientists use gold standard research techniques.
+
+          1.3.2.11.6.1. Con:
+          Most scientists do not use gold standard quantitative research techniques.
+
+          1.3.2.11.6.2. Con:
+          Quantitative results are politically influenced by the questions they answer; the research techniques used to arrive at the results are less relevant.
+
+        1.3.2.11.7. Con:
+        Methods bias is a known issue in the social sciences. annualreviews.org [16]
+
+        1.3.2.11.8. Con:
+        The tools and methods we use to answer scientific questions filter through the person using them. forbes.com [17]
+
+          1.3.2.11.8.1. Pro:
+          Methodological decisions in science always involve human values that cannot themselves be evaluated, and are typically not articulated
+
+            1.3.2.11.8.1.1. Con:
+            Deep Learning Computational Neural Networks show that humanity is not a necessary element of practicing science.
+
+          1.3.2.11.8.2. Con:
+          This claim entails that anything people do or mediate is ipso facto "political"
+
+            1.3.2.11.8.2.1. Con:
+            Certain schools of discourse analysis, such as the Essex School [18], might claim that, in fact, acting in the world is ipso facto political.
+
+          1.3.2.11.8.3. Con:
+          Acting in the world is not necessarily ipso facto 'political'
+
+          1.3.2.11.8.4. Con:
+          Processes of peer-review and consensus building are deliberately designed to remove any form of bias — such as political values — that cause those answers to be skewed away from empericism.
+
+          1.3.2.11.8.5. Con:
+          Being political is different from the concept of human agency, as not all human agency is explicitly associated with a political agenda.
+
+            1.3.2.11.8.5.1. Con:
+            All communication is political/persuasive; even simple things like ordering food. The buyer persuades people they don't know to make you something (a meal) in exchange for a piece of paper (money) which, in turn, someone else persuaded the maker to have full faith and credit in.
+
+        1.3.2.11.9. Con:
+        Some results are subtle and understanding of those results can be influenced by the focus of education, which has a curriculum that is in turn set by politics.
+
+        1.3.2.11.10. Con:
+        What is looked for and, thus, gleaned will be reliant on observers, who tend to be people, who tend to be notoriously political.
+
+        1.3.2.11.11. Con:
+        Are Opioids an excellent remedy for chronic pain? The mercurial rise in Opioid prescriptions in the past few decades was based on "viable scientific research." Not only has this been recently disproved, it was discovered that the widely-accepted scientific facts supporting this phony idea were manipulated in an effort to generate more profits for drug companies.
+
+    1.3.3. Con:
+    Science attempts to understand objective reality and as a method presents itself as an authority on an approximate "truth". This is necessarily involved in power, whether utilising scientific fact for benefit, or dictating our consensus on what is "true".
+
+      1.3.3.1. Con:
+      Science [19] is an activity of people. Activities of people cannot "attempt to understand" or "present itself". People, called scientists, can do this, but science cannot.
+
+      1.3.3.2. Con:
+      Being involved in power is not the same as being political ("being" refers to essence).
+
+        1.3.3.2.1. Con:
+        Being involved in power, although not intentionally political, may be perceived as political by others, which ultimately makes it a political problem.
+
+          1.3.3.2.1.1. Con:
+          Being perceived as is not the same as being; being object of politics does not mean being political itself. The means by which science is seized by politics are political means which have nothing to do with science's principles of empiricism and verification.
+
+            1.3.3.2.1.1.1. Con:
+            There are cases where science becomes the policymaker (subject), like the Covid19 pandemic where many governments are executing the instructions of their epidemiogists.
+
+    1.3.4. Pro:
+    Science is not political, it is no more or less than a search for knowledge whereas politics is the search for the support of a particular political ideology. While that knowledge may favour or diminish one political position or another that does not make science political.
+
+    1.3.5. Pro:
+    In the natural sciences, the truth could be characterized as a description of the behavior of natural events.
+
+      1.3.5.1. Con:
+      Characterizing truth as one thing or another is done by subjective entities.
+
+    1.3.6. Con:
+    Truth is not necessarily an apolitical concept. The pursuit of truth could itself be seen as a political act as described inFocault's regimes of truth [20].
+
+      1.3.6.1. Con:
+      The pursuit of truth might be an excercise of power and social structure but its political orientation is neutral.
+
+      1.3.6.2. Con:
+      Digital political discourse mechanisms favor challenges to the status quo. As such Focault's regimes of truth may not hold the same power as they did before the internet.
+
+        1.3.6.2.1. Pro:
+        Polarizing posts and attitudes are disproportionally represented.
+
+          1.3.6.2.1.1. Pro:
+          Facebook rewards polarizing ad buying. In the Trump campaign [21], for example, the current president was able to reach a wider audience at lower cost because the ads were more polarizing.
+
+        1.3.6.2.2. Pro:
+        Because of echochambers there is not one but many regimes of truth.
+
+      1.3.6.3. Pro:
+      Donald Trump's 'fake news' and 'alternative facts' rhetoric illustrates that respect for 'truth' and its pursuit is not universal.
+
+      1.3.6.4. Con:
+      Subjective truth is not the same as objective truth. Focault uses both interchangeably.
+
+    1.3.7. Con:
+    Science has been defined in other ways. Steven Gilbert defined Science "as a process of constructing predictive conceptual models. This definition unites both the processes and product of science..." JRST, VOL. 28, NO. 1.
+
+    1.3.8. Con:
+    Decisions are made about what is to be studied by scientists based on current beliefs, trends, funding opportunities and the interest of particular powerful individuals. Thus scientific knowledge is inextricably bound up with politics
+
+      1.3.8.1. Con:
+      Yet despite these constraints, a single scientist, can, very rarely, change the prevailing paradigm by a fully worked-through new insight.
+
+        1.3.8.1.1. Pro:
+        However, mere opposition to the consensus and a strongly held belief in its correctness, does not constitute valid science.
+
+        1.3.8.1.2. Pro:
+        Alfred Wegener, who put together the idea of continental drift (plate tectonics) may be a case in point. [22]
+
+  1.4. Con:
+  The topics which science studies often have political overlap or ramifications, e.g. neuroscience, behavioral science, and the justice system. The overlap causes science to be perceived as political.
+
+    1.4.1. Con:
+    Behavioral sciences and law are subjects that are typically classified as humanities and social sciences [23]. Therefore, these limitations may be limited to these fields and not be generalizeable to the "hard sciences [24]."
+
+    1.4.2. Pro:
+    -> See 1.3.2.3.1.
+
+    1.4.3. Pro:
+    The scientific pursuit of genetic cloning is political.
+
+      1.4.3.1. Con:
+      Genetic cloning, of itself, is not political; but those staunchly opposed to the science of cloning make it political. By itself, cloning is just another way to make babies.
+
+    1.4.4. Pro:
+    Political sciences are more likely to be political because the studied context involved the analysis of politics.
+
+      1.4.4.1. Con:
+      "Political science" is "political" in a narrow and different sense that is claimed in "science is political"
+
+      1.4.4.2. Pro:
+      Political science is a part of science. Political science is political. Therefore at least a part of science is political.
+
+        1.4.4.2.1. Pro:
+        Political expert-groups have gained more control over politics at the cost of voters. This is called technocracy.
+         en.wikipedia.org [25]
+
+  1.5. Pro:
+  Science values facts and sound reasoning. If there are politics that revile those approaches, science is inherently opposed to them. Since such politics do exist, science is opposed to those politics.
+
+    1.5.1. Con:
+    That doesn't mean that political ideology has a place in science.
+
+    1.5.2. Con:
+    Being opposed to misinformation does not make science political.
+
+      1.5.2.1. Pro:
+      A view (scientific or not) being reviled by politics, is not a sufficient argument to classify that view as politics. Science may still oppose those views, but from a scientific standpoint, not a political one.
+
+        1.5.2.1.1. Con:
+        Science isn't a sentient being and is not able to "oppose" something or take a standpoint.
+
+    1.5.3. Con:
+    Any argument against the the scientific method is an argument about epistemology; it is not a political argument. Thus, any rebuttal of such an argument may in turn be entirely philosophical and thus apolitical.
+
+      1.5.3.1. Pro:
+      Scientists may object to what they perceive as a lack of facts and sound reasoning, pointing to science as why these are useful, but that itself is a moral argument and not a scientific one. As such, the scientist is approaching politics philosophically and not scientifically, and science itself is not involved.
+
+    1.5.4. Con:
+    Something does not necessarily become political just because it is loosely the subject of a political opinion. By this logic, the political view that the Queen is in fact a lizard means that lizards are political.
+
+    1.5.5. Con:
+    The argument that some politics oppose scientific principles and therefore science opposes those politics is an example of equivocation [26].
+
+      1.5.5.1. Pro:
+      Politics that "opposes" scientific principles does so on intentional, ideological grounds. By contrast, science only "opposes" those politics in the unintentional sense that it is the object that political opposition.
+
+    1.5.6. Pro:
+    In the United States, the biggest divide between political ideologies is arguably over whether religious beliefs should drive policy. The difference between science and religion is the difference between knowledge and beliefs, and those differences are some of the strongest predictors [27] of left or right affiliated politics.
+
+    1.5.7. Pro:
+    Staking a claim to any intellectual framework is a political act [28].
+
+      1.5.7.1. Con:
+      If any critical intellectual act is "political" then the discussion is not about science, but about thinking.
+
+      1.5.7.2. Con:
+      The development of our rational capabilities as we age can be sufficiently sophisticated to substantially counteract our initial tribal and emotional cognitive biases.  Essentially, allowing us to think in a way that is approximately universal that transcends tribal and political lines.
+
+        1.5.7.2.1. Con:
+        It is likely that all humans have emotional and conditioned cognitive biases developed simply through their language.  For instance, English speakers have a word for time. Many indigenous languages have no word for time, and don't see time as a separate entity, but rather a piece of the fabric of space.  All indications are that language itself radically shapes our ability to think.
+
+          1.5.7.2.1.1. Con:
+          The purpose of science is to find these biases, and address and correct them. For instance in our current best scientific understanding of time, it is a simple a piece of the fabric of space.
+
+      1.5.7.3. Con:
+      Science is not a framework, it is a process.
+
+      1.5.7.4. Pro:
+      The Scientific Method is not, in itself, political. It is simply a mechanism for discovery. Humans are political creatures. Humans perform scientific experiments, therefore science is motivated by politics and the political establishment.
+
+    1.5.8. Con:
+    When science seems opposed or in favor of certain policies, it is only due to the interpretation of data on human-imposed values.
+
+    1.5.9. Pro:
+    The anti-vaccine movement or the ongoing political debate on climate change in the United States could be illustrative of the opposition between science and certain politics that oppose its values.
+
+      1.5.9.1. Con:
+      Both sides of the climate change debate claim to have scientific reasons for their stance.
+
+      1.5.9.2. Con:
+      There is an overwhelming consensus in the scientific community supporting anthropogenic climate change, and rejecting anti-vaccine movement arguments. The belief that there is an ongoing debate among scientists speaks of politics twisting scientific knowledge, and not of science being inherently biased by politics.
+
+        1.5.9.2.1. Con:
+        Regardless of researchers trying to avoid political bias, when political movements reject scientific consensus it makes Science political. Science is politically opposed to movements which reject its findings.
+
+        1.5.9.2.2. Con:
+        There is an on-going debate amongst scientists, it's just heavily weighted in one direction.
+
+    1.5.10. Pro:
+    Opposition to certain politics and not others is tacit agreement (or at least tolerance of) the other politics.
+
+    1.5.11. Pro:
+    Politics is the contestation of power, and, if a political position contends the conclusion of science, or if scientific evidence undermines a position of power, then science engages in a political act.
+
+  1.6. Pro:
+  Some scientific paradigms are political.
+
+    1.6.1. Pro:
+    "The Flat-Earth Community" is an example of political-scientific faction.
+
+    1.6.2. Pro:
+    The Ptolemaic worldview is anthropocentric on the universal scale.
+
+      1.6.2.1. Con:
+      This understanding of the universe was not based on science: it was disproven [29] when scientists discovered that the Earth was not stationery, or at the 'centre' of the universe. Instead, our solar system has the sun at the centre and the planets move around it.
+
+    1.6.3. Pro:
+    The Copernican worldview argues the cosmological unimportance of humans.
+
+      1.6.3.1. Con:
+      Copernicus proved that the earth revolves around the sun. Science ends here. Any musings about humans importance on a cosmic scale leave the realm of the natural and thus the realm of science, so science ins't political in this example.
+
+    1.6.4. Pro:
+    Political pressures within physics prevented/impeded questioning of the Copenhagen Interpretation of quantum mechanics for many decades" (Becker, 2018 [30])
+
+    1.6.5. Con:
+    To claim that a scientific paradigm is political is to apply a political label, after the fact, to a scientific position that has been formed following objective consideration of facts and evidence.
+
+      1.6.5.1. Pro:
+      It was only through the research of scholars, like proponents of critical theory [31], that we learned that scientific paradigms do have political meaning.
+
+  1.7. Con:
+  Unlike politics, the aim of science is neither influence nor control.
+
+    1.7.1. Con:
+    Michel Foucault argued that the aim of science is, in fact, explicitly one of influence and control.
+
+    1.7.2. Con:
+    The aim is irrelevant to the extent that people use science in the aim of influencing people. Nowadays saying that something is "according to scientists (or experts)" the right answer, the argument that is being made becomes that much more impactful and its rebuttal that much harder.
+
+      1.7.2.1. Con:
+      What people use science for, e.g., as a means of justifying their agenda and ideas, is a moral and political question rather than a scientific one.
+
+    1.7.3. Pro:
+    Science aims to describe the world. It does not prescribe how to act based on those descriptions. That is, it does not dictate policy. theguardian.com [32]
+
+      1.7.3.1. Pro:
+      Science is not political because it has no agenda for political change.
+
+        1.7.3.1.1. Con:
+        Climate science arguably has an agenda for political change.
+
+          1.7.3.1.1.1. Pro:
+          15 000 scientists just co-signed an article [33] calling for extreme and aggressive effort to slow down or reverse the trend of climate change before it's too late. It is the second warning of this scale, the other was 25 years ago.
+
+          1.7.3.1.1.2. Pro:
+          The Union of Concerned Scientists [34] warns of climate change.
+
+          1.7.3.1.1.3. Pro:
+          Scientists advocate to fight climate change.
+
+            1.7.3.1.1.3.1. Con:
+            Social pressure and research funding incentives has made it difficult for climate scientists to speak out against strong claims about human-caused climate change
+
+              1.7.3.1.1.3.1.1. Con:
+              Scientists generally try to study what goes against social consensus as this helps their reputation as groundbreaking scholar.
+
+              1.7.3.1.1.3.1.2. Con:
+              Scientists have established norms for accurate, objective reporting of results. This allows for the publication of results that challenge dominant points of view.
+
+              1.7.3.1.1.3.1.3. Pro:
+              Judith Curry, a widely acclaimed climate scientist has been vilified and threatened personally  simply because of her skeptical views.  As a result she decided to end her career in climate science Curry resigns: Integrity Vs. Career Suicide [35]
+
+                1.7.3.1.1.3.1.3.1. Con:
+                Judith Curry was arguing that climate scientist should be more open to skeptical view. She wasn't skeptical herself other than she claimed the prediction on climate was more uncertain that the IPCC would let know. There is no evidence of her being vilified and threatened.
+
+        1.7.3.1.2. Pro:
+        Political acts involve deciding how how to excise power others. While science can provide facts about the world that can inform these decisions, it cannot provide the value judgements that determine how those decisions are made.
+
+        1.7.3.1.3. Pro:
+        Arguably many in Academia are fairly liberal. Always self-aware, a few social psychologists have voiced some possible issues in Political DIversity [36].
+
+      1.7.3.2. Con:
+      There are cases where a scientific result serves or enables particular policy or course of action - for example, studies of the bandwagon effect and other principles of conformity pretty clearly show how NOT to brainstorm
+
+        1.7.3.2.1. Pro:
+        The move from scientific results to implications for action is an act of judgment and could be seen as a departure from science and an arrival at politics.
+
+        1.7.3.2.2. Pro:
+        The science of climate change could be seen to advocate for particular courses of action. For example, Spence et al. (2011) propose "highlighting links between local weather events and climate change" as an effective strategy for increasing citizen "concern and action" with regard to sustainable energy use. eprints.nottingham.ac.uk [37]
+
+      1.7.3.3. Con:
+      -> See 1.7.3.2.2.
+
+      1.7.3.4. Con:
+      How the world is determines whether a policy is good or bad. For example a policy of extending all prison sentences is a good policy if we live in a world where longer prison sentences make people less likely to re-offend, however this policy is bad if the length of the prison sentence has no impact on likelihood of re-offence, hence given a policy maker's objectives empirical facts do dictate policy.
+
+      1.7.3.5. Con:
+      During the first half of the 20th century, polio ravaged the world population. The political fabric  provided the genesis for the scientific thrust to create a vaccine. Subsequently, in 1952, when Jonas Salk discovered a vaccine for polio, that discovery was the result of an overarching political motivation to make the world a better place by ridding humankind of the polio scourge.
+
+      1.7.3.6. Con:
+      Scientific evidence has been essential to court decisions for a long time. Those decisions necessarily affect, if not set, policySource [38]
+
+      1.7.3.7. Pro:
+      Scientists may be political and politicians may use science for political purposes, but these facts do not necessarily invalidate what science can and cannot speak to.
+
+      1.7.3.8. Con:
+      Impact on policies is a generally recognized measure of scientific knowledge value.
+
+    1.7.4. Pro:
+    Emotions about scientific findings (i.e current controversies from both L & R about evolution, global warming, genetics) are not the same as the scientific findings.
+
+    1.7.5. Pro:
+    The primary fuel for political influence is emotion, and facts are secondary (or even arbitrary) to the political aims of politically minded humans who create narratives to incite emotion.
+
+    1.7.6. Con:
+    Once science generates knowledge of what 'is', then it has to figure out what 'ought' to be done with it (e.g., generate implications for future research or practice). The 'ought' is where science becomes political. (Hume [39])
+
+      1.7.6.1. Con:
+      Some parts of science have more politics than others, specifically those fields which include schools of thought as opposed to binary, this-or-that answers.
+
+        1.7.6.1.1. Pro:
+        Economics uses statistics, which by themselves may be accurate, but when grouped together in certain ways, support different ideological approaches.  As a result, we get respected economists with completely different answers to the same question which makes it ripe for politicization.
+
+        1.7.6.1.2. Pro:
+        To suggest that hard sciences, such as physics, which includes schools of thought, are political, is untenable. Newton’s laws, gravity, or the Higgs boson are what they are and cannot be politically influenced. In contrast, for sciences such as sociology, which also includes schools of thought, politically motivated research cannot be brushed away as easily.
+
+          1.7.6.1.2.1. Con:
+          The Higgs Boson is a model in our heads we are using to describe something we think might 'exist'. A model created by human organizations, who have to eat, and be paid, and care about their futures. Everything about the Higgs Boson was created by messy human reality. The thing that the Higgs Boson, the Model, is attempting to describe. How can we really know what it is?
+
+        1.7.6.1.3. Con:
+        Parts of science may evoke political positions, but this does not necessarily mean that science is itself political
+
+      1.7.6.2. Con:
+      Science can be used as a stepping stone to find what is right and wrong, but the truths figured out by science shouldn't be contended with on a political level.
+
+        1.7.6.2.1. Con:
+        The choice of scientific research has political implications. Examples include: immunology (vaccines), nuclear physics (fission, bombs), and genetics (embryo editing for Huntington's Disease and cystic fibrosis, selective crop breeding, and so on).
+
+        1.7.6.2.2. Con:
+        In some cases, it is because of what people think and believe that science is driven forward.
+
+          1.7.6.2.2.1. Pro:
+          The science of the United States' 'space race' in the 1960's was driven by popular opinion and political incentives.
+
+            1.7.6.2.2.1.1. Con:
+            All hypotheses are prioritised by grant money. When effectively unlimited grants are given the community will rally around that science. Politics may help which gets chosen but not how science is performed
+
+      1.7.6.3. Con:
+      Figuring out what ought to be done with scientific knowledge is not necessarily within the purview of science.
+
+      1.7.6.4. Con:
+      If science does not address what ought to be done with knowledge of what is, then it avoids becoming political.
+
+        1.7.6.4.1. Con:
+        Most scientific research is conducted with an aim or purpose in mind (e.g. medical research) - in most cases it is not possible to separate the 'what is' from the 'what ought to be done'.
+
+      1.7.6.5. Con:
+      Science is not concerned with the selection of goals - only the analysis of existing facts, and the prediction of outcomes.
+
+        1.7.6.5.1. Pro:
+        Science can help establish the various options for achieving a particular goal, and predict their various strengths a weaknesses. However, the political aspects of this process are the choosing of a goal and a route to that goal. These choices are beyond the purview of science.
+
+        1.7.6.5.2. Con:
+        The 'existing facts' science analyses are generally chosen because of a goal selected by scientists - e.g. finding the cure for a disease, sending people to the moon, figuring out how to fly etc.
+
+        1.7.6.5.3. Con:
+        Even though a certain part of "basic research" exists, in which finding an application for the discovery is not among the project aims, most scientific projects are aimed at finding something with a clear purpose.
+
+          1.7.6.5.3.1. Pro:
+          According to OECD [40], more than 60% of research and development in scientific and technical fields is carried out by industries, and 20% and 10% respectively by universities and government.
+
+      1.7.6.6. Con:
+      Science is limited to the discovery of truth and the creation of knowledge about the natural world. Hence, Science cannot deal with the "ought" question and therefore is not political in nature.
+
+      1.7.6.7. Con:
+      Generating suggestions about 'what ought to be' on the basis of 'what is' has been critiqued by Moore as the naturalistic fallacy [41].
+
+      1.7.6.8. Pro:
+      Only when (subjective/moral) axiomatic values and their relative importance/integration are given, science dictates what should be done. Only to the extent that those values are obvious is science itself political.
+
+      1.7.6.9. Pro:
+      A core objective of science is to make sense of the world around us, seeking consistent facts and patterns, often expressed mathematically. Sometimes what is established has societal implications. Views differ as to whose responsibility it is to ensure that society benefits. Since most science is publicly funded, it is arguably an obligation for the science community to ensure the effective use of the knowledge and understanding it creates, despite this being a political process outside science.
+
+      1.7.6.10. Pro:
+      Most scientific grants are paid out of interest on the conclusions the scientist(s) make from the study. While science is not political itself, its sustaining mechanism cannot bypass economical interest, which can be tightly bound to political interest.
+
+    1.7.7. Con:
+    Science allows more control of physical phenomena, which can influence economics, social order, life style, and life expectancy.
+
+      1.7.7.1. Pro:
+      Epidemics can have wide-ranging social and political effects; the discovery of a cure can turn these processes around.
+
+      1.7.7.2. Pro:
+      The development of scientific farming techniques and GMO has enabled us to produce more food and feed more people, which has had immensely significant effects on society and social order.
+
+    1.7.8. Con:
+    Aims are not the only indicators of politics.
+
+      1.7.8.1. Pro:
+      University of California researchers developing mechanical tomato harvesters and more robust plants may not have aimed for their work to be political. However, their research put thousands of manual laborers out of work and concentrated the power and profit of tomato farming in the hands of a few farmers (see pg. 126 [42])
+
+        1.7.8.1.1. Pro:
+        In some cases, science advances a particular kind of social order, which is a political act.
+
+        1.7.8.1.2. Con:
+        If you choose to bundle "everything that changes the economic circumstances and/or power relations between people" in the definition of politics, then any phenomena (social or natural) can be included in the definition of political. If everything is political, then the term becomes meaningless in that it does not help us reach greater understanding in any meaningful way.
+
+      1.7.8.2. Con:
+      But in essence, politics always revolves around an analysis of the current state of the world, a comparison of what could be the world and a call to action to realize what is seen as a better world. To this end, science can be used as a means to convince others in any of these three categories but it is not political because of that.
+
+        1.7.8.2.1. Con:
+        If you are using science to convince people of your worldview, that is politics.
+
+    1.7.9. Con:
+    The products of scientific discovery may increase the capacity for an individual or group to exercise influence and/or control. Indeed, scientific study may be performed with those express objectives in mind.
+
+      1.7.9.1. Pro:
+      Claiming that science is concerned only with following the empirical evidence, detached from pure or applied outcomes, is a guns-don't-kill-people, people-kill-people political argument.
+
+      1.7.9.2. Con:
+      Merely using something in politics doesn't make that thing political.
+
+        1.7.9.2.1. Con:
+        The second half of the definition of Politics (Winner, 1980, p. 123 [43]) seems to disagree, "arrangements of power and authority in human associations as well as the activities that take place within those arrangements."
+
+    1.7.10. Con:
+    Scientific discovery is driven by an overarching political agenda based on increasing the body of knowledge and making the world a better place
+
+    1.7.11. Con:
+    Peer pressure in science can be very strong to keep asserting the same "truth" whatever new data may show. There are several examples of this, including a recent controversy about fat in the diet or astronomical observations that were ignored for 50 years because they didn't fit the current model)
+
+    1.7.12. Con:
+    Posing scientific questions and selecting topics of inquiry inherently require values. Investigation of physical phenomena is a sensory experience, and thus is impossible without cognitive frames.
+
+    1.7.13. Con:
+    A lot of scientific research is funded for the precise purpose of influencing consumer behaviour.
+
+  1.8. Pro:
+  Science is based on a model of reality - a belief system or theology - that is based on rationalism or reason. Therefore, science is political because, in the first instance, it is a theology.
+
+    1.8.1. Con:
+    Science is not based on a model, science is a set of principles and rules by which models can be made.
+
+    1.8.2. Pro:
+    In a secular society, religious ideas and concepts are often secularized, transitioning into law, social constructs, and prevailing political thought. Science, in society, is controlled by the politics of that society.
+
+      1.8.2.1. Pro:
+      Politics (e.g. the laws that are passed/ rejected) actively constrain/ facilitate science. For example, legislation on drugs affects what medical substances can be tested for new treatments and what research is (practically) possible for scientists. This politicizes (areas of) science.
+
+      1.8.2.2. Con:
+      Religious ideas and concepts are arguably equally the product of law, social constructs, and prevailing political thought.
+
+    1.8.3. Pro:
+    As Carl Schmitt says, "all significant concepts of the modern theory of the state are secularized theological concepts..." (Schmitt, 2005 [44])
+
+      1.8.3.1. Con:
+      Science is not a 'theory of the state' [45]. Theories of state come in the domain of sociology, and even though one may have debates about sociology as a science, sociology is not all of science. Science involves the rigorous practice of the scientific method [46].
+
+    1.8.4. Con:
+    Science is the study of physical reality. Theology is the study of God. The only fundamental assumption of science – that knowledge can be gained by measuring the objective world around us – does not imply any claims regarding God and therefore is not a theology.
+
+    1.8.5. Con:
+    Science is first and foremost a method. The method involves an element of self-doubt, requiring external corroboration. It is not a theology.
+
+  1.9. Pro:
+  Some scientific discoveries and research programs have not only been influenced by political thought and political events but also found their raison d'être in politics.
+
+    1.9.1. Pro:
+    Politics has lead to many advances in science through wars.
+
+    1.9.2. Pro:
+    The space race was a scientific achievement generated by the politics of the era (Kennedy's 1961 speech [47]). Moreover, the extraordinary cost of the science behind the space race was supplied by the political fabric.
+
+    1.9.3. Con:
+    Although scientific research programs can have political motivations (e.g. rocket science), these motivations do not bias particular scientific outcomes/results
+
+      1.9.3.1. Con:
+      How scientists construct their experiments and interpret their results is biased by the paradigm within which they work, and the structures of the institutions where they practice.
+
+        1.9.3.1.1. Con:
+        This is a personal failure, or a failure of management and has nothing to due with an examination of science as a field or set of techniques to discover truths.
+
+    1.9.4. Pro:
+    In social science studies, partisan preferences usually determine choice of studied subjects, descriptive language and data interpretation (Shermer 2016 [48]).
+
+  1.10. Pro:
+  Academic and industrial contexts expose scientific research to political influences.
+
+    1.10.1. Con:
+    Social scientists often actively police themselves to project a neutral stance to human participants. They do this for the comfort of their participants, but also to create a context where participants will feel free to honestly share their own perspectives.
+
+      1.10.1.1. Con:
+      It may not be possible to project a completely neutral stance. It may not even be clear what that would be.
+
+      1.10.1.2. Con:
+      Some critical social scientists make their subjective stance as researchers apparent to their participants and a key aspect of their scholarly contributions. See, for example, the work of Dolores Delgado Bernal [49].
+
+      1.10.1.3. Pro:
+      Scientific writing, at the technical level, seeks at all costs to eliminate the author from the work, specifically in its usage of the second person. The politics of science come from the interpretation of these results.
+
+      1.10.1.4. Pro:
+      The blind peer-review process makes sure that the focus of evaluation rests on the content rather than the author.
+
+        1.10.1.4.1. Con:
+        Studies have shown that single-blind peer review processes can favor prestigious authors over less prestigious ones. jamanetwork.com [50]
+
+        1.10.1.4.2. Con:
+        While double-blind review is generally acknowledged as the most effective approach to mitigate biases in the review process, scientists acknowledge that unconscious biases are both difficult to detect and influential in science. nature.com [51]
+
+    1.10.2. Pro:
+    Many areas of science depend on financial or other resources to make progress, and these resources are often controlled by political processes.
+
+      1.10.2.1. Pro:
+      Scientific research is largely funded by federal grant money. While a scientist applying for funding may or may not be political, the person who makes funding decisions is political.
+
+      1.10.2.2. Pro:
+      Most scientific research is funded by governments and large corporations. There will always be conflicts of interest and the moral hazard of producing outcomes to ensure future funding.
+
+        1.10.2.2.1. Pro:
+        Studies have shown that some scientists are prone to Funding Bias [52], which ranges from minor oversight of results to intentional misrepresentation of findings
+
+          1.10.2.2.1.1. Pro:
+          It has been shown that studies funded by the soda industry tend to produce findings that are favorable to the soda industry. nytimes.com [53] + annals.org [54]
+
+      1.10.2.3. Con:
+      Resources that have been framed as wielding political influence over science might also be influenced by scientific values.
+
+      1.10.2.4. Pro:
+      Even though many scientists aim to be unbiased and apolitical, a variety of political processes take place at various steps in the overall scientific process, e.g. creation of funding programs, proposal evaluations, hiring and promotions, publication reviews, science metrics, choice of citations, etc. These effect science in countless and complex ways. No scientist can completely avoid these processes.
+
+      1.10.2.5. Pro:
+      Most scientific research is publicly funded, which results in local politics defining the focus of research. It is not random, for instance, that health sciences are so predominant.
+
+      1.10.2.6. Pro:
+      Some government-funded research in Canada, for example, stipulates whether scientists are free to discuss their work with media outlets. cbc.ca [55]
+
+      1.10.2.7. Con:
+      Other interests groups may 'make' science political, but this does not mean that science in and of itelf is political.
+
+        1.10.2.7.1. Pro:
+        Politicians have made science political.
+
+          1.10.2.7.1.1. Con:
+          How people use science does not change what science itself is.
+
+          1.10.2.7.1.2. Con:
+          Science is a tool. Politicians may use that tool to further their political ends. That does not make science political any more than battering someone to death with a hammer makes hammers evil.
+
+          1.10.2.7.1.3. Pro:
+          Science aims above political influence, but is intrinsically bound up in politics. Since science has political consequences, politicians have an interest in influencing science or the public perception of science. Therefore Science is political.
+
+          1.10.2.7.1.4. Pro:
+          Many political positions need to be supported by scientific facts in order to be to be viable.
+
+          1.10.2.7.1.5. Pro:
+          The topics investigated, the results that are allowed to be published, and the stories told about science in the press can be used (often unethically) by those with political aims.
+
+          1.10.2.7.1.6. Pro:
+          Selected scientific studies can be used by politicians to push their own agenda. This is possible because studies in isolation and without context can easily provide a biased view.
+          Scientists may not be political, but science itself certainly is.
+
+          1.10.2.7.1.7. Pro:
+          It has recently been reported that the Justice Department of the United States appears to have manipulated a dataset [56]  in order to produce findings in alignment with the Trump Administration's immigration policy.
+
+          1.10.2.7.1.8. Con:
+          The fact that politics interfere with the pursuit of science isn't a problem of the scientific method, but one of political tactics. Political entities limiting the expansion of knowledge is detrimental.
+
+          1.10.2.7.1.9. Pro:
+          Tyranny is the deliberate removal of nuance. Politicians are often driven by special interests and have the means to influence scientific inquiry and discovery, thereby suppressing nuance in favor of monetary gain. Therefor, science at the moment is politicized though real discovery is also present.
+
+          1.10.2.7.1.10. Pro:
+          Politicians reject or embrace scientific findings to support their stance, e.g., whether or not they accept the idea of climate change/global warming.
+
+          1.10.2.7.1.11. Pro:
+          Science makes political choices legitimate. Whether true or not, scientific claims will be used to convince society of the need for certain policies.
+
+            1.10.2.7.1.11.1. Pro:
+            Science produces the required knowledge on which all policies are based. Science is thus intrinsically Political in that it is the most objective way to acquire knowledge about reality.
+
+          1.10.2.7.1.12. Pro:
+          Scientists can certainly be influenced by politics and politicians.
+
+            1.10.2.7.1.12.1. Con:
+            -> See 1.3.2.6.
+
+          1.10.2.7.1.13. Con:
+          Science is not bound by or committed to any political party. psychologytoday.com [57]
+
+            1.10.2.7.1.13.1. Con:
+            Science seeks to describe the way the world works without challenging it, it has a bias towards status quo and thus conservatism.
+
+            1.10.2.7.1.13.2. Con:
+            Many political parties brand themselves as creating 'evidence-based policies' whereby they co-opt scientific notions of empiricism and fact to try and distance themselves from ideology and value judgements. Those parties are typically of the left, or the center.
+
+            1.10.2.7.1.13.3. Con:
+            Scientific discovery and achievement are driven by political thought, political events, and political funding. When president Kennedy announced the moon mission, that was politics generating discovery.
+
+            1.10.2.7.1.13.4. Con:
+            Whether science identifies with a specific party is irrelevant to the question at hand. Science deals with topics, ideas, and actions that have political consequences as does all of life. Because it deals with issues that are political, directly and/or indirectly, science falls under the purview of politics.
+
+              1.10.2.7.1.13.4.1. Con:
+              Not all science deals with topics, ideas, or actions that have political consequences.
+
+            1.10.2.7.1.13.5. Con:
+            Political does not only mean committed to a political party. If you skew data, which you often have to do to process it, in a way that supports a political view of yours, regardless of whether it's consciously or not, you have made it political.
+
+          1.10.2.7.1.14. Pro:
+          Scientists take political stances in relation to their work in response to politicians' rejection/acceptance of scientific findings.en.wikipedia.org [58]
+
+            1.10.2.7.1.14.1. Con:
+            Standing by conclusions accurately drawn from data is not a political act.
+
+          1.10.2.7.1.15. Con:
+          Scientists who seek funding from politicians made science political. If scientists didn't pander to political interests, science wouldn't be influenced by politics.
+
+          1.10.2.7.1.16. Con:
+          Even when scientific advance is sponsored by a political entity, ultimately it becomes a tool or understanding that is useful to everyone.
+
+        1.10.2.7.2. Con:
+        While science itself is an act of enquiry, the way in which that act is performed filters through the beliefs and biases of the people who perform it. Any act — if performed with a certain motivation — can be political in the same way an act in any field can be courageous, deceitful, or self-serving.
+
+    1.10.3. Pro:
+    Research funding models can introduce political bias.
+
+      1.10.3.1. Pro:
+      Scientists may be biased in favor of results that enable the continuation of their own research (e.g. additional funding/resources, public interest, more publications, etc.).
+
+        1.10.3.1.1. Pro:
+        -> See 1.10.2.7.1.15.
+
+      1.10.3.2. Pro:
+      Doing scientific work requires resources and money.  The bias doesn't not have to appear in the research itself, but rather it appears in what is selected to research.
+
+        1.10.3.2.1. Pro:
+        Science is most often funded by government or institutional grants and the decision on what to fund, or more importantly what not to fund, is politically or commercially motivated. Therefore science is politically influenced.
+
+          1.10.3.2.1.1. Pro:
+          Research that supports certain political agendas has the potential to secure more funding than research that does not. For example, the National Science Foundation (NSF) designates millions of dollars for certain scientific domains and not others.
+
+      1.10.3.3. Pro:
+      The creation and distribution of capital is political and that directs the focus of most scientific research.
+
+        1.10.3.3.1. Pro:
+        Science will always be an integral part of the public affairs (social and/or political issues) of a country, so science is inseparable from politics. This is largely due to the structure of Capitalism. Science and research require monetary support. This is nearly always done through the government or private sponsors. When through the government, politics dictate what is researched. When through sponsors, they will decide what direction science takes. Sponsors gain their wealth by social appeal.
+
+          1.10.3.3.1.1. Pro:
+          The single largest funder of scientific research in the US is the federal government (undsci.berkeley.edu [59]), hence the public. In order to receive funding to conduct research, scientists must frame their research in political terms or the public good. Why should the public fund research on climate change? Why should the public fund basic biology research? To answer these questions, political values ranging from views on taxation and the common good to welfare and healthcare come into play.
+
+        1.10.3.3.2. Pro:
+        -> See 1.10.2.7.1.15.
+
+      1.10.3.4. Pro:
+      Due to finite time, resources, and scientists, the scientific hypotheses which are tested tend to be the ones with the greatest political value at the expense of others.
+
+      1.10.3.5. Pro:
+      The funding of scientific research is very often to prove or solve a desired outcome. Therefore, more scientific research happens where funding exists... funding is inherently political. discovermagazine.com [60]
+
+      1.10.3.6. Pro:
+      -> See 1.10.2.7.1.15.
+
+      1.10.3.7. Pro:
+      Any time you try to divide up scarce resources, especially public resources, people will compete for these resources. This competition is politics.
+
+    1.10.4. Pro:
+    Systemic issues with publishing research in academic and industrial contexts cause publication bias and a lack of open dialogue.
+
+      1.10.4.1. Pro:
+      It has been shown that some scientists manipulate their studies and results [61] in order to publish often and in prestigious venues.
+
+        1.10.4.1.1. Con:
+        How people use science in a political context does not change what science is: conclusions drawn from available data.
+
+        1.10.4.1.2. Con:
+        An individual scientist may have biases, but science itself is unbiased, and cherrypicking or falsifying evidence is anti-science.
+
+      1.10.4.2. Pro:
+      Dissemination in science (e.g., peer-review publication) is a socially mediated process that is influenced by the current political climate.
+
+        1.10.4.2.1. Pro:
+        A recent Facebook discussion in a closed group of researchers [62] about peer review includes the assertion that reviewers often apply subjective criteria when deciding to accept or reject a manuscript for publication.
+
+          1.10.4.2.1.1. Pro:
+          Another source of problems with scientific inquiry is retractionwatch.com [63].  Misdeeds are often motivated by personal gain or reputation and not politics.
+
+        1.10.4.2.2. Con:
+        Scientists however make their names from paradigm-disrupting results. To the extent a political, or any other bias, shapes research towards preconceived results there is any equally powerful incentive to prove those results incorrect.
+
+      1.10.4.3. Pro:
+      -> See 1.10.3.1.
+
+      1.10.4.4. Pro:
+      The choice of which studies to publish influences lines of inquery. Publication bias lecture [64]
+
+      1.10.4.5. Pro:
+      New ideas and research are often hidden and encrypted to make sure that they are not stolen. Human nature drives people's pride to go after fame- even in the scientific community. The race to discover the structure of DNA is one example. [65]
+
+      1.10.4.6. Pro:
+      Scientists want to develop influence and power within the scientific community, for example, by amassing citations of their work.
+
+      1.10.4.7. Pro:
+      The development of science can be held back for a time by politically powerful multinational corporations if they feel their business may be affected by the findings of scientists.
+
+    1.10.5. Con:
+    Political influence is not only limited to academic settings. For example, museum donors with direct ties to the fossil fuel industry have shaped the way museums explain and describe global warming in ways that have been called "scientifically questionable."alternet.org [66]
+
+      1.10.5.1. Pro:
+      It has been suggested that museums have intentionally portrayed the science of global warming inaccurately to avoid controversy with donors. alternet.org [67]
+
+    1.10.6. Pro:
+    It has been argued that industry interests have biased medical-scientific knowledge production about certain pharmaceuticals. jstor.org [68]
+
+    1.10.7. Pro:
+    Science tends to benefit certain groups more than others.bmartin.cc [69]
+
+    1.10.8. Con:
+    Mining, for example, creates political influences and incentives. If that does not lead you to call mining  political, then it should not do the same for science.
+
+      1.10.8.1. Con:
+      Mining and science are not necessarily the same kind of thing. Hence, mining may not be political whereas science is political. category mistake [70]
+
+    1.10.9. Pro:
+    Scientists must to some extent subordinate their individual wills and interests to that of their respective intellectual communities.
+
+      1.10.9.1. Pro:
+      It has been argued that scientists and academics select for conservatism [71] so as to avoid drawing "undue" attention to themselves. Hence, personal and professional interests and scientific practices are inextricably linked.
+
+    1.10.10. Pro:
+    Science must be regulated for ethical practices by a regulatory body, which is inherently political.
+
+    1.10.11. Pro:
+    It has been argued that in some fields, scientific findings may be accurate measures of prevailing biases. journals.plos.org [72]
+
+  1.11. Pro:
+  Human involvement makes science political.
+
+    1.11.1. Con:
+    By this logic, everything is political, which makes it a meaningless term.
+
+      1.11.1.1. Con:
+      By this logic, things that do not involve humans remain apolitical.
+
+    1.11.2. Con:
+    -> See 1.3.2.
+
+    1.11.3. Pro:
+    The history of science shows that scientists have their own biases.
+
+      1.11.3.1. Pro:
+      -> See 1.3.2.11.8.1.
+
+      1.11.3.2. Pro:
+      Feminist studies of science [73] have revealed numerous biases in the sciences (e.g. in the topics they choose to study or not, the diversity of the scientists who study those topics, and so forth).
+
+        1.11.3.2.1. Con:
+        This doesn’t mean science in itself is political, it just means that the people who fund scientific research are being biased or political.
+
+        1.11.3.2.2. Pro:
+        The institutions of science have a history of excluding women and other underrepresented groups as practitioners, which is one reason why there are many contemporary efforts to recruit more people from these groups into scientific research fields.
+
+        1.11.3.2.3. Pro:
+        In science, women and gender (as topics) have been treated in ways that reproduce gender normative stereotypes.plato.stanford.edu [74]
+
+      1.11.3.3. Con:
+      The politics of being a scientist is not the same as some inherently political property of the scientific method.
+
+      1.11.3.4. Pro:
+      Science can be said to be inescapably "political" insofar as carrying some assumptions means not carrying other assumptions, and adopting any assumption will validate a particular viewpoint over other possible viewpoints.
+
+        1.11.3.4.1. Pro:
+        All scientific investigations of the world must inevitably begin with assumptions, if only assumptions about what is worth investigating and how it is to be investigated. This requires a decision or judgement prior to the possibility of any research occuring.
+
+          1.11.3.4.1.1. Pro:
+          One such assumption is our model of science as we understand it, which is a cultural concept. The focus on repeatability makes it powerful in terms of predictions about the material world but it remains a model of thought, to which other models may not subscribe.
+
+            1.11.3.4.1.1.1. Pro:
+            Kialo, for example, subscribes to Enlightenment philosophies of rational thought and explicit discussion which are not as valued in other cultures.
+
+      1.11.3.5. Pro:
+      As objective as a scientific research may seem, its methodology is inherently subjective as it was thought by an individual who has moral biases. Those moral biases, shaping individual thought, thus a work's methodology, also prove to be asserting a certain political ideology.
+
+      1.11.3.6. Con:
+      The concept of scientific consensus has been designed to mitigate the influence/use of personal bias in scientific practice
+
+        1.11.3.6.1. Con:
+        Scientific consensus has been known to have been influenced by collectively agreed bias [75] against what has later been determined to be True.
+
+          1.11.3.6.1.1. Pro:
+          The commonly agreed model of the universe is now considered [76] to be wrong.
+
+          1.11.3.6.1.2. Pro:
+          "All our science is just a cookery book, with an orthodox theory of cooking that nobody's allowed to question, and a list of recipes that mustn't be added to except by special permission from the head cook." Aldous Huxley, Brave New World [77]
+
+      1.11.3.7. Pro:
+      The aspects of mind which engender us towards political acts precede our ability to reason scientifically in a developmental sense.  Meaning all later acts are inherently political.
+
+        1.11.3.7.1. Con:
+        -> See 1.5.7.2.
+
+        1.11.3.7.2. Con:
+        Science as a system is built specifically to address and limit these concerns. That can not be said about any other activity. If science is to be considered a political act because it is done by humans, it should be considered the least political act possible.
+
+          1.11.3.7.2.1. Pro:
+          Science has been designed to control known and unknown human biases in order to achieve objective outcomes.
+
+      1.11.3.8. Pro:
+      -> See 1.3.2.11.8.
+
+      1.11.3.9. Pro:
+      What is considered to be plausible and worth of research often confirms to societal expectations and biases, such as how racist inclinations spurred much research into eugenics [78] and which took a long time to refute.
+
+      1.11.3.10. Pro:
+      Scientists have found that humans are inherently biased and are mostly unable to notice or accurately estimate the the extend to which they are biased.
+      
+      creativity, problem solving and creative solutions rely in part on external information [79], since scientists are humans, scientists are prone to political and other biases. This can influence the work of scientists and with that the resulting work and publications.
+      
+      amazon.com [80]
+
+      1.11.3.11. Pro:
+      While scientists strive to avoid having an agenda and politics, parts of science are controversial and ethically/morally questionable which leads to the need for politics, such as questions of prohibition.
+
+        1.11.3.11.1. Pro:
+        Some medical doctors oppose abortion on moral or religious grounds. prolifephysicians.org [81]
+
+        1.11.3.11.2. Pro:
+        Ignoring or superficially considering the moral aspects of science can result in great harm to others [82].
+
+        1.11.3.11.3. Con:
+        Science and politics may interact, but this does not mean that science is political.
+
+        1.11.3.11.4. Con:
+        While society does determine which scientific studies it will tolerate this is different from individual scientific studies being politically biased in result. As a comparison law is almost always politically motivated, but the individual actions of a lawyer or police officer need not be.
+
+      1.11.3.12. Pro:
+      Science cannot be separated from the political because like all things that are observed and documented by humans, they are subjective.
+
+        1.11.3.12.1. Con:
+        Scientists minimize this subjectivity by amassing quantitative data.
+
+          1.11.3.12.1.1. Con:
+          Subjects have biases, and those biases can inform/influence scientific practice. For example, the history of breast cancer research is fraught with politics informing the scientific method: (wikipedia [83]).
+
+      1.11.3.13. Con:
+      Scientists are indeed not completely above bias. However, this does not mean that scientists can't try to evade these pit-falls.
+
+        1.11.3.13.1. Pro:
+        One way scientists try to avoid the pitfalls of bias is through the continued evaluation and assessment of research even after it has been published. Academics at the University of Groningen recently succeeded in securing a retraction of publications based on questionable research [84] conducted at Cornell University.
+
+        1.11.3.13.2. Pro:
+        -> See 1.3.2.11.8.4.
+
+      1.11.3.14. Pro:
+      Postmodern theorists argue that science is entangled with issues of gender, class, race, and so forth (Science Wars [85]).
+
+        1.11.3.14.1. Con:
+        Postmodernism is a politically motivated ideology that in academic circles has a political influence on/of the work and studies of its proponents (see: Sokal hoax [86])
+
+          1.11.3.14.1.1. Con:
+          The politics of a particular school of thought do not disqualify its arguments. Hence, while it is reasonable to characterize postmodernism as political, it does not make sense to imply that, because of its politics, its arguments about science are wholly invalid.
+
+        1.11.3.14.2. Con:
+        In their book, Higher Superstitions [87], Gross and Levitt critique postmodernist perspectives on science for being based on a lack of understanding of science and scientific practice.
+
+          1.11.3.14.2.1. Pro:
+          It’s not just the lack of understanding of science which Gross and Levitt critique. They oppose the ideology which claims facts are political constructs and that science supports oppression and reinforces power structures. But science is not there to oppose injustice. The power is science is the scientific method as way to pursue truths about the world. It’s practitioners are diverse. It doesn’t matter. They come from all cultures and beliefs but they leave to one side when they do science.
+
+      1.11.3.15. Pro:
+      As Kuhn suggests in his classic text, "The Structure of Scientific Revolutions [88]" (1962), Scientific inquiries should involve external factors, such as social, political and cultural influences in the development of scientific paradigm.
+
+        1.11.3.15.1. Con:
+        Political considerations do determine what science can be done within a society, but this does not mean that the conclusions that an objective study comes to are politically motivated. An objective truth properly tested will be found to be true no matter how much the host society wants it to be false.
+
+        1.11.3.15.2. Pro:
+        This statement also entails "science is social" and "science is cultural"
+
+      1.11.3.16. Pro:
+      Any description of reality, including science, makes use of language and implicit assumptions, and is directed towards particular areas that are of interest to people. All of these are guided and subtly influenced by the social and political conditions that we are raised within.
+
+      1.11.3.17. Pro:
+      Some influential scientists hold back developments in their field for personal reasons e.g. their own biases.
+
+        1.11.3.17.1. Pro:
+        -> See 1.10.2.2.1.1.
+
+        1.11.3.17.2. Con:
+        -> See 1.3.2.9.1.
+
+        1.11.3.17.3. Pro:
+        Creationists were able to hold up the teaching of evolution in US schools through political influence.
+
+        1.11.3.17.4. Pro:
+        Some scientists are tempted to make the data fit their own preconceived notions of what the finding 'ought to be'. A recent example of this would be the p-hacking scandal at Cornell University. en.wikipedia.org [89]
+
+          1.11.3.17.4.1. Con:
+          Scientific method [90] is specifically designed to eliminate, as far as possible, confirmation bias of individual scientists.
+
+      1.11.3.18. Con:
+      "Pure" science would not be political. It is scientists -- currently a necessary part of the process -- that have biases, not the process of science itself.
+
+        1.11.3.18.1. Pro:
+        -> See 1.3.
+
+        1.11.3.18.2. Con:
+        "Pure science" is a counterfactual concept, so therefore has no bearing on whether science is political in fact.
+
+        1.11.3.18.3. Pro:
+        -> See 1.7.3.
+
+        1.11.3.18.4. Con:
+        The process of science has been designed and developed by scientists. Hence, it seems somewhat unavoidable that the process -- regardless of its aspirations toward purity -- would have built in biases.
+
+          1.11.3.18.4.1. Con:
+          The process of science and peer review could, in theory, be carried out by AI without the same human biases.
+
+            1.11.3.18.4.1.1. Con:
+            All tech companies have political biases [91] that are perpetuated in their algorithms.
+
+              1.11.3.18.4.1.1.1. Con:
+              Computational Neural Networks find the most efficient way to accomplish a task beyond the scope of human understanding, and would not fall prey to human error.
+
+              1.11.3.18.4.1.1.2. Pro:
+              It is a common misperception that algorithms are somehow rational. In reality, they can best be understood as sets of rules determined by humans [92] - and since humans are irrational and biased, they often reproduce these biases when writing code.
+
+                1.11.3.18.4.1.1.2.1. Pro:
+                For instance, if programmers are liberals in US politics, they might be inclined to classify liberal media as credible sources, while not doing so for sources like Breitbart or Fox News. If they write an algorithm that is meant to show users more credible news sources, such an algorithm would perpetuate a pro-liberal and anti-conservative bias in their timelines.
+
+              1.11.3.18.4.1.1.3. Con:
+              Algorithms are mere mathematical functions and therewith not biased in themselves.
+
+              1.11.3.18.4.1.1.4. Pro:
+              If the information used to calibrate an algorithm [93] is biased [94], this bias is reproduced in the algorithm.
+
+        1.11.3.18.5. Pro:
+        A scientist might strive to find that 1+1=3, but continues to find evidence that it is in fact 2. The scientist was biased, but the results—untampered—are apolitical.
+
+          1.11.3.18.5.1. Con:
+          Whereas a politician may insist that whilst sometimes two plus two is four, sometimes it's also five or even three. Sometimes it’s all of those at the same time.
+
+        1.11.3.18.6. Con:
+        The concept of a "pure science" is itself political.
+
+          1.11.3.18.6.1. Pro:
+          Science is a systematic process of establishing and organising testable explanations of phenomena - to consider there to be types of science, one of which is "pure" and others that are somehow hybrid, is to take a political standpoint.
+
+      1.11.3.19. Con:
+      -> See 1.11.3.18.4.1.
+
+    1.11.4. Con:
+    -> See 1.10.2.7.1.2.
+
+    1.11.5. Pro:
+    Under Winner's [95] definition science is political as it relates to the arrangements of power and authority (knowledge) and human associations and activities which relate to it.
+
+    1.11.6. Pro:
+    -> See 1.10.2.7.1.
+
+    1.11.7. Pro:
+    Activist groups indirectly associate science with politics, regardless of its original purpose (e.g. march for science)en.wikipedia.org [96]
+
+      1.11.7.1. Con:
+      Being indirectly associated with something is not the same as being something.
+
+      1.11.7.2. Con:
+      -> See 1.10.2.7.
+
+      1.11.7.3. Pro:
+      The very frame of 'science' as an emblem of rationality and truth is often deployed as a political tactic or frame to  attack political figures who are seen acting irrationality or ignoring reality.
+
+    1.11.8. Pro:
+    The absence of a clear definition of the term "science" points to its anthropocentric nature and origins as a discipline, and, therefore, can only be examined within a political context.
+
+      1.11.8.1. Con:
+      Of the variety of competing definitions of science, many are simply not anthropocentric.
+
+        1.11.8.1.1. Pro:
+        Numerous approaches to environmental research are analysed under non-anthropocentric frameworks. [97]
+
+      1.11.8.2. Pro:
+      Science has been defined as (1) knowledge as distinguished from ignorance or misunderstanding, (2) a department of systematized knowledge as an object of study, (3) knowledge or a system of knowledge covering general truths or the operation of general laws especially as obtained and tested through scientific method, and (4) a system or method reconciling practical ends with scientific laws (merriam-webster.com [98]).
+
+      1.11.8.3. Con:
+      Examining science's origin through its political context is only one out of many approaches.
+
+        1.11.8.3.1. Pro:
+        Science can be examined in other contexts besides a political one (e.g. philosophical or historical)
+
+      1.11.8.4. Con:
+      The connection between the claimed anthropocentric nature of science and its various definitions is not made; it points to the fact that people have used the term 'science' in different contexts through time.
+
+    1.11.9. Pro:
+    -> See 1.11.3.17.
+
+    1.11.10. Pro:
+    Science is embedded and co-evolves with society, both shaped by and shaping its goals, aspirations and fears. What is considered an (un)worthy subject of study is continually being reasessed through social processes that are political.
+
+    1.11.11. Pro:
+    According to Feyerabend,there is no correct way to do science, [99] since no unambigious heuristic exists to pick between competing theories. Politics might very well be a deciding factor in selecting these theories.
+
+    1.11.12. Pro:
+    -> See 1.11.3.17.4.
+
+    1.11.13. Con:
+    The scientific method includes communication or publication of results, which opens findings to peer review [100], which allows others to repeat the process to discover whether the results are replicable. Thus, whilst an individual study may be politically motivated or otherwise bias, the knowledge can be repeatedly tested because of the scientific method.
+
+      1.11.13.1. Con:
+      Since there are limited resources to allocate to scientific research, choosing what to be studied relies on people's decisions, which are always social, cultural and politically biased. Thus, adopting peer-review throughout the process doesn't change the fact that it was a political decision in the first place. This is a political process in its essence.
+
+      1.11.13.2. Con:
+      Peer review is an adversarial-political space with stakes of social credit, wealth, and livelihood. Peer review is not proof that science is fundamentally apolitical, because the change to peer review as included in a monolithic scientific method was, itself, political.
+
+Sources:
+[1] https://www.cato.org/sites/cato.org/files/articles/hayek-why-i-am-not-conservative.pdf
+[2] https://www.jstor.org/stable/20024652?seq=1#page_scan_tab_contents
+[3] https://transitiontech.ca/pdf/Winner-Do-Artifacts-Have-Politics-1980.pdf
+[4] https://twitter.com/voxdotcom/status/1018234932479569920?s=21
+[5] https://en.wikipedia.org/wiki/And_yet_it_moves
+[6] https://blogs.scientificamerican.com/voices/the-real-problem-with-charles-murray-and-the-bell-curve/
+[7] http://retractionwatch.com/
+[8] http://www.correlatesofwar.org/data-sets
+[9] http://www.worldvaluessurvey.org/wvs.jsp
+[10] https://www.nature.com/news/1-500-scientists-lift-the-lid-on-reproducibility-1.19970
+[11] http://journals.sagepub.com/doi/abs/10.1177/1745691612460688
+[12] https://www.nature.com/news/1-500-scientists-lift-the-lid-on-reproducibility-1.19970
+[13] http://fluidsurveys.com/university/how-to-avoid-nonresponse-error/
+[14] https://en.wikipedia.org/wiki/How_to_Lie_with_Statistics
+[15] http://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108
+[16] http://www.annualreviews.org/doi/abs/10.1146/annurev-psych-120710-100452
+[17] https://www.forbes.com/sites/emilywillingham/2017/02/05/the-march-for-science-in-washington-is-political-whether-you-like-it-or-not/#2df165fe5b7f
+[18] https://en.wikipedia.org/wiki/Essex_School_of_discourse_analysis
+[19] https://www.lexico.com/en/definition/science
+[20] http://www.powercube.net/other-forms-of-power/foucault-power-is-everywhere/
+[21] https://www.theverge.com/2017/10/11/16449976/facebook-political-ads-trump-russia-election-news-feed
+[22] https://en.m.wikipedia.org/wiki/Alfred_Wegener
+[23] https://www.easyuni.in/humanities-social-sciences/
+[24] https://simple.wikipedia.org/wiki/Hard_science
+[25] https://en.wikipedia.org/wiki/Technocracy
+[26] https://www.txstate.edu/philosophy/resources/fallacy-definitions/Equivocation.html
+"The fallacy of equivocation occurs when a key term or phrase in an argument is used in an ambiguous way, with one meaning in one portion of the argument and then another meaning in another portion of the argument."
+[27] https://www.pewresearch.org/politics/2015/04/07/a-deep-dive-into-party-affiliation/
+[28] https://www.forbes.com/sites/emilywillingham/2017/02/05/the-march-for-science-in-washington-is-political-whether-you-like-it-or-not/#2df165fe5b7f
+[29] https://en.wikipedia.org/wiki/Copernican_Revolution
+[30] http://a.co/0sa4YyF
+[31] https://en.wikipedia.org/wiki/Critical_theory
+[32] https://www.theguardian.com/science/life-and-physics/2012/dec/26/science-politics
+[33] https://academic.oup.com/bioscience/article/doi/10.1093/biosci/bix125/4605229
+[34] https://www.ucsusa.org/global-warming#.WlpfxEtrzok
+[35] http://joannenova.com.au/2017/01/judith-curry-resigns-battle-of-scientific-integrity-versus-career-suicide/
+[36] http://rhodesdiversity.org/wp-content/uploads/2017/04/Haidt-Diversity-2015.pdf
+[37] http://eprints.nottingham.ac.uk/2249/1/Spence_et_al_-_nclimate1059.pdf
+[38] https://www.nature.com/collections/jkmnyltncy
+[39] https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem
+[40] https://en.wikipedia.org/wiki/Funding_of_science
+[41] https://en.m.wikipedia.org/wiki/Naturalistic_fallacy
+[42] https://www.cc.gatech.edu/~beki/cs4001/Winner.pdf
+[43] https://www.cc.gatech.edu/~beki/cs4001/Winner.pdf
+[44] https://pdflibrary.files.wordpress.com/2008/02/schmitt_polittheology.pdf
+[45] https://mises.org/library/theories-state
+[46] https://en.wikipedia.org/wiki/Scientific_method
+[47] https://history.nasa.gov/moondec.html
+[48] https://www.scientificamerican.com/article/is-social-science-politically-biased/
+[49] http://www.sjsu.edu/people/marcos.pizarro/courses/215/s0/Using-a-Chicana-Feminist-Epistemology-in-Educational-Research.pdf
+[50] https://jamanetwork.com/journals/jama/article-abstract/2556112
+[51] https://www.nature.com/articles/nchembio.1785.pdf?origin=ppub
+[52] https://en.m.wikipedia.org/wiki/Funding_bias
+[53] https://www.nytimes.com/2016/11/01/well/eat/studies-linked-to-soda-industry-mask-health-risks.html?_r=0
+[54] http://annals.org/aim/article-abstract/2578450/do-sugar-sweetened-beverages-cause-obesity-diabetes-industry-manufacture-scientific
+[55] http://www.cbc.ca/news/canada/nova-scotia/scientist-silencing-continues-for-federally-funded-research-1.2538273
+[56] https://theintercept.com/2018/01/16/trump-administration-skews-terror-data-to-justify-anti-muslim-travel-ban/
+[57] https://www.psychologytoday.com/blog/mental-mishaps/201703/science-is-not-political
+[58] https://en.wikipedia.org/wiki/March_for_Science
+[59] https://undsci.berkeley.edu/article/who_pays
+[60] http://discovermagazine.com/2007/oct/sciences-worst-enemy-private-funding
+[61] http://retractionwatch.com/
+[62] https://www.facebook.com/groups/834637469921428/permalink/1557512077633960/
+[63] https://retractionwatch.com/
+[64] https://www.youtube.com/watch?v=BenytbfaMMI
+[65] http://www.pbs.org/wgbh/aso/databank/entries/do53dn.html
+[66] https://www.alternet.org/environment/appalling-war-science-now-includes-war-science-museums
+[67] https://www.alternet.org/environment/appalling-war-science-now-includes-war-science-museums
+[68] http://www.jstor.org/stable/42855454?casa_token=GEfD_WKT0PEAAAAA:-NfaCipjAtNmlvrAW0i8etee6eqnIHYD2l3HKiUNN4567G42yorrY4ee2W0pJ7w633EsuexcvWsbDZNf1OTVj0BeT8HtmaCJwi2GcPLcWZZvBh0o6e7e&seq=1#page_scan_tab_contents
+[69] http://www.bmartin.cc/pubs/79bias/pp1-8.pdf
+[70] https://en.wikipedia.org/wiki/Category_mistake
+[71] https://guymcpherson.com/climate-chaos/climate-change-summary-and-update/
+[72] http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124
+[73] https://plato.stanford.edu/entries/feminist-science/
+[74] https://plato.stanford.edu/entries/feminist-science/
+[75] https://en.m.wikipedia.org/wiki/Galileo_affair
+[76] https://www.iflscience.com/space/more-evidence-that-our-model-of-the-universe-is-broken/
+[77] https://www.shmoop.com/brave-new-world/chapter-16-quotes.html
+[78] https://www.nature.com/scitable/forums/genetics-generation/america-s-hidden-history-the-eugenics-movement-123919444
+[79] https://www.amazon.com/Runaway-Species-human-creativity-remakes/dp/1936787520
+[80] https://www.amazon.com/Incognito-Secret-Lives-David-Eagleman/dp/0307389928
+[81] http://prolifephysicians.org/app/?page_id=2
+[82] https://www.cdc.gov/tuskegee/timeline.htm
+[83] https://en.wikipedia.org/wiki/Breast_cancer#History
+[84] http://retractionwatch.com/2017/11/28/hundreds-hours-work-vindicated-critic-food-researcher-reacts-new-retraction/
+[85] https://en.wikipedia.org/wiki/Science_wars#Postmodernism
+[86] https://en.wikipedia.org/wiki/Sokal_affair
+[87] https://en.wikipedia.org/wiki/Higher_Superstition
+[88] https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions
+[89] https://en.wikipedia.org/wiki/Brian_Wansink
+[90] https://en.m.wikipedia.org/wiki/Scientific_method
+[91] https://www.wired.com/2016/05/course-facebook-biased-thats-tech-works-today/
+[92] https://www.nytimes.com/2015/07/10/upshot/when-algorithms-discriminate.html
+[93] https://www.technologyreview.com/s/601775/why-we-should-expect-algorithms-to-be-biased/
+[94] https://webcache.googleusercontent.com/search?q=cache:kH-P9xGy6LoJ:https://www.bloomberg.com/professional/blog/artificial-intelligence-sea-dudes-problem/+&cd=1&hl=en&ct=clnk&gl=us
+[95] https://www.cc.gatech.edu/~beki/cs4001/Winner.pdf
+[96] https://en.wikipedia.org/wiki/March_for_Science
+[97] https://www.tandfonline.com/doi/abs/10.1080/14767430.2016.1265878
+[98] https://www.merriam-webster.com/dictionary/science
+[99] https://plato.stanford.edu/entries/feyerabend/#AgaiMeth1970
+[100] https://undsci.berkeley.edu/article/howscienceworks_16

@@ -1,0 +1,350 @@
+Discussion Name:
+Is civil disobedience in a democracy morally justified?
+
+1. Thesis:
+Civil disobedience is morally justified, even in a democracy.
+
+  1.1. Con:
+  Nonviolent protests [1], such as civil disobedience, can lead to violence.
+
+    1.1.1. Con:
+    Legal conventional protests can be protected by law enforcement to ensure there is no violent backslash.
+
+      1.1.1.1. Con:
+      The presence of law enforcement can provoke violent backlash.
+
+    1.1.2. Con:
+    The protest is not the problem, but the following violence.
+
+      1.1.2.1. Pro:
+      Civil Disobedience is by nature non-violent. Coincident violence is beyond the scope of Civil Disobedience. (Stanford Encyclopedia of Philosophy "Civil Disobedience" [2])
+
+      1.1.2.2. Pro:
+      The intent of peaceful demonstrations isn't to incite violence but rather to bring attention to issues or injustices in a non-aggressive manner.
+
+        1.1.2.2.1. Con:
+        Whatever the original intent was, the consequences remain unchanged.
+
+    1.1.3. Pro:
+    Certain violent acts of property damage [3], when purposeful and symbolic, align with the communicative objectives of civil disobedience.
+
+    1.1.4. Con:
+    Most famous acts of civil disobedience in history [4] haven't lead to violence.
+
+    1.1.5. Con:
+    Not all instances of civil disobedience are protest, some are types of direct action [5].
+
+      1.1.5.1. Con:
+      These direct actions can lead to similar violence
+
+  1.2. Pro:
+  Most people would agree that a government is not the ultimate authority, and that higher laws such as morality should be upheld before governmental laws.
+
+    1.2.1. Con:
+    It is uncertain weather those higher laws even truly exist.
+
+      1.2.1.1. Con:
+      -> See discussion #2649: Morality is objective.
+
+      1.2.1.2. Pro:
+      In a democracy there can't be a higher law than a government that has been chosen by its citizens, otherwise it would become a dictatorship [6].
+
+        1.2.1.2.1. Con:
+        Countries can be part of inter-national unions, such as the European Union, and the United Nations [7] that may also have laws. They can also sign treaties.
+
+        1.2.1.2.2. Con:
+        "Higher Law" is usually metaphorical instead of literal.
+
+    1.2.2. Pro:
+    There are human rights such as the right to a healthy environment [8] and the right to life [9] also for young and future generations or people in poorer countries. Violations of such rights certainly shouldn't be overly imbalanced with little reasonable rationale.
+
+      1.2.2.1. Con:
+      Such rights do not justify any action as is, just like some high-level laws like a country's constitution doesn't justify any action such as imprisonment by themselves.
+
+      1.2.2.2. Con:
+      Courts would still need to work on such cases as was the case in a ruling referencing [10] the Right to a Healthy Environment when calling for financial compensation for the physical and mental harm that a metallurgical Peruvian facility's pollution caused.
+
+      1.2.2.3. Pro:
+      A substantial number of scientists have [11] argued that [12] civil disobedience is constructive and possibly needed to press for urgent climate action, mainly through public awareness-related changes.
+
+        1.2.2.3.1. Pro:
+        Climate scientist Peter Kalmus, part of Scientist Rebellion [13], finds that [14] policymakers in general are not responding appropriately to the science that scientists been giving them
+
+          1.2.2.3.1.1. Con:
+          A researcher has argued [15] why climate scientists - who due to issues with education and media system are often some of the few people truly sufficiently concerned about such subjects – should not become climate activists. He argues that they "should not have a priori interests in the outcome of their studies" and that that climate science and climate activism should be separated conceptually and practically, and the latter should not be confused with science communication and public engagement.
+
+          1.2.2.3.1.2. Con:
+          Any measures taken against that and/or for progress on solving these problems need to be effective rather than counterproductive.
+
+          1.2.2.3.1.3. Pro:
+          There is fairly high trust [16] in scientists across countries and there may be no more effective or alternative way scientists can get themselves in today's large-scale media such as national newscasts than through such actions.
+
+            1.2.2.3.1.3.1. Con:
+            Scientists could have conferences and awards similar to the Nobel Prize ceremonies where they collectively create communiques to the public, similar to the IPCC.
+
+              1.2.2.3.1.3.1.1. Con:
+              Statements and reports by the IPCC don't really have a public impact either.
+
+                1.2.2.3.1.3.1.1.1. Con:
+                They usually don't call for specific measures and are just reports released online instead of real-life events with local press conference and similar things that evoke news reporting in general as well as reporting about concrete needed measures and so on rather than just online news articles that nearly nobody reads.
+
+        1.2.2.3.2. Con:
+        Public awareness is not substantially altered by that. It doesn't convince skeptics of climate change or sustainability measures or their necessary magnitude for example. Rather, it would need novel policy-making mechanisms, large-scale education, large media events such as an EU competition with social media and television components, interactive well-sourced open letters communicating the need for and adequacy of specific measures, and so on.
+
+        1.2.2.3.3. Pro:
+        Making it appear as if our current generations put up a real effort to do effective things about the problems facing humanity will have a positive impact. People getting arrested for protest and things of that sort will make it appear as if such has occurred.
+
+        1.2.2.3.4. Pro:
+        Kalmus who has argued for this is one of very few people who tried multiple methods for communicating to the public and policy-makers that include open letters [17]. Even when these letters have not been optimal – such as missing supporting citations, scrutiny feedback measures, concrete measures, and facilitation of the media report on them – the low success warrants that other methods are tried. Further methods include opinion pieces on online news [18] outlet websites.
+
+        1.2.2.3.5. Pro:
+        It can enable putting subjects into the media that it continues to essentially ignore such as the continued financing of new fossil fuel projects with impunity by e.g. JP Morgan Chase [19].
+
+        1.2.2.3.6. Pro:
+        A study suggests non-violent civil disobedience tactics may raise concerns about climate change [20].
+
+        1.2.2.3.7. Con:
+        Civil disobedience in general or when obstructing average citizens in their daily lives, as is the case with Last Generation protestors gluing themselves to roads [21], can rile people up against climate change mitigation measures and environmentalists or alienate [22] them from the activists' cause. This is a particular concern when it comes to previously neutral or undecided people who are pushed over to become opponents [23] to needed climate protection changes.
+
+        1.2.2.3.8. Pro:
+        Most countries and the world are not [24] on [25] track [26], by far [27], with the agreed to and reasonable climate goals and this seems unlikely to change any time soon despite the established substantial negative impacts and risks [28] involved.
+
+        1.2.2.3.9. Con:
+        Polities that are not major sources of current greenhouse gas emissions, like China and the U.S. are, that only have high per capita or historic emissions may have more than little reasonable rationale to not act in better compliance with agreed to climate goals and the broader scientific consensus on these goals.
+
+          1.2.2.3.9.1. Con:
+          E.U. imports policy and similar measures can be expected to make global impacts and establish standards beyond the borders of their own country. No country's actions are isolated and what e.g. E.U. countries do can also affect other countries or multinational companies.
+
+            1.2.2.3.9.1.1. Pro:
+            Such countries should also meet their climate goals and for example trial measures that larger ones may not want to adopt as the world's first.
+
+          1.2.2.3.9.2. Pro:
+          So-called "carbon bombs [29]" of planned new fossil fuel projects are largely not [30] located in countries where there is civil disobedience that invoke these laws.
+
+    1.2.3. Con:
+    The higher law is often or usually broken collectively, not on an individual level, and justifying it morally would require the breaking of the law to be effective in improving or restoring collective compliance with the higher law such as fundamental human rights.
+
+      1.2.3.1. Pro:
+      Most cases of civil disobedience in recent history weren't both warranted and effective.
+
+  1.3. Pro:
+  Civil disobedience can lead to societal improvement.
+
+    1.3.1. Con:
+    In many cases it is hard to tell whether past civil disobedience has led to such and often it may make rifts in the public more severe, such as by pushing people who have not formed an opinion of the motivating problem to the denial- or downplaying-camp.
+
+    1.3.2. Con:
+    No evidence that it had been effective has been found and cited so far, especially not at a large scale for important well-established problems.
+
+      1.3.2.1. Con:
+      Historical Evidence: - During the Civil Rights Movement in the United States, civil disobedience played a crucial role. Protests, sit-ins, and marches led by activists like Martin Luther King Jr. and Rosa Parks helped dismantle segregation laws and advance civil rights. - Mahatma Gandhi's use of civil disobedience, including the Salt March, pressured the British colonial government to recognize India's demand for independence.
+
+      1.3.2.2. Con:
+      "Recent research suggests that nonviolent civil resistance is far more successful in creating broad-based change than violent campaigns" —Harvard Gazette [31]
+
+    1.3.3. Con:
+    Civil disobedience usually oversimplifies a given problem and/or chooses the wrong subject to be elevated into the spotlight.
+
+      1.3.3.1. Pro:
+      For example, rather than putting a particular company's misconduct into the spotlight, it may be more appropriate to put a lack of policy that prevents companies to not break human rights into the spotlight of public attention.
+
+      1.3.3.2. Pro:
+      Putting the people actually most responsible and most able to enact needed changes to solve problems appropriately through civil disobedience can be difficult. When activists unfurled "oil-black fabric" over the house of a UK high-level politician authorizing dangerous new fossil fuel projects [32] in violation of climate goals as of 2023, there have been reactions that a "home […] should never be targeted in this way" [33].
+
+    1.3.4. Pro:
+    It can help keep an important subject in the media agenda and public attention and to communicate a notable stance on such.
+
+    1.3.5. Con:
+    Civil disobedience often attempts to cause change faster than a society can handle, leading to increased social friction.
+
+      1.3.5.1. Pro:
+      Civil disobedience can prompt retaliation and vengeance cycles.
+
+    1.3.6. Con:
+    It can cause parties opposed to the societal improvements to create a public perception of a threat or a bogeyman – or simply misportray supporters of such – enabling them to hold back societal improvement more effectively and durably.
+
+    1.3.7. Pro:
+    Civil disobedience helps the minority have their voice heard.
+
+      1.3.7.1. Con:
+      This often leads to misprioritization and misrepresentation due to loud minorities that advocate for niche issues and/or don't consider the wider context and downsides, counterpoints, or complications of what they're advocating for, which often is simplistic, excessive and one-sided.
+
+      1.3.7.2. Con:
+      This could put more people at odds with them and their demands rather than being constructive for their cause.
+
+      1.3.7.3. Pro:
+      Civil disobedience is resistance to the tyranny of the masses.
+
+        1.3.7.3.1. Con:
+        There are more effective ways to communicate to the public such as by writing open letters [34], protests, and/or publicity stunts for example.
+
+          1.3.7.3.1.1. Con:
+          If one takes the example of open letters, most such open letters did not get any proper media coverage at all and if they did, it was only low coverage with little publicity.
+
+            1.3.7.3.1.1.1. Con:
+            Most of these letters do not seem very thoughtful, detailed, nuanced, or useful in the sense of constructively contributing to the solution of a problem more than signalling that a few relevant people, such as experts in a field, are calling for a certain change. For example, most of these are unscientific and not backed up with transparent citations and scientific data.
+
+            1.3.7.3.1.1.2. Pro:
+            Approximately two [35] open letters that were signed by billionaires and/or were about a subject that at the time was hyped did [36] achieve [37] fairly [38] high media coverage.
+
+              1.3.7.3.1.1.2.1. Con:
+              Most subjects of utmost current concern in need of changes are not about subjects currently hyped or usable as clickbait.
+
+              1.3.7.3.1.1.2.2. Con:
+              Depending on signatures from billionaires is likely not a good requirement.
+
+          1.3.7.3.1.2. Con:
+          Publicity stunts did not have a large or even notable impact on public opinion, behavior, or a polity's policies.
+
+          1.3.7.3.1.3. Con:
+          Civil disobedience is a court of last resort. For instance, when official channels are impacted by corruption and reasonable public discourse is suppressed, protest by disobedience becomes a civic duty.
+
+          1.3.7.3.1.4. Con:
+          Protests and publicity stunts can only communicate very broad sentiments but not e.g. detailed rationales, supporting scientific data, or proposed nuanced solutions.
+
+            1.3.7.3.1.4.1. Con:
+            Civil disobedience also lacks in this regard.
+
+      1.3.7.4. Con:
+      -> See 1.3.7.3.1.
+
+    1.3.8. Con:
+    There are better ways to bring societal improvement.
+
+      1.3.8.1. Con:
+      Those methods can fail, leaving civil disobedience as the only option.
+
+        1.3.8.1.1. Pro:
+        In a representative democracy, corruption such as cronyism and corporatism subverts the democratic process.
+
+        1.3.8.1.2. Con:
+        Many of them have not been or only very suboptimally. In cases when they have been tried, they may have been sufficiently successful to warrant further attempts.
+
+          1.3.8.1.2.1. Con:
+          Time is running out for several problems of significance such as climate change mitigation in practice.
+
+      1.3.8.2. Pro:
+      Voting is a key feature of any democracy.
+
+      1.3.8.3. Con:
+      -> See 1.2.2.3.
+
+      1.3.8.4. Pro:
+      -> See 1.3.7.3.1.
+
+  1.4. Con:
+  Civil disobedience undermines the social contract [39].
+
+    1.4.1. Con:
+    In some cases, undermining the social contract is necessary to achieve a greater purpose.
+
+      1.4.1.1. Pro:
+      When the political order fails to uphold their side of the Social Contract [40], the citizens (from whom the authority of the political order derives) are not obligated to submit to laws shown to be unjust.
+
+        1.4.1.1.1. Con:
+        The methods of determining whether the political order has sufficiently failed on sufficiently reasonable and important matters are insufficient.
+
+      1.4.1.2. Con:
+      Many civil disobedience movements in democratic societies are trying to achieve a fundamentally undemocratic purpose.
+
+        1.4.1.2.1. Con:
+        Undemocratic does not necessarily mean immoral
+
+        1.4.1.2.2. Pro:
+        Civil disobedience in a democracy by definition must be against the vote of the majority.
+
+          1.4.1.2.2.1. Con:
+          A majority can be for a certain thing or direction on a subject while the elected representatives still do not act upon it, e.g. because people did not have any option that fits their views very well.
+
+    1.4.2. Pro:
+    It can encourage wider adoption of civil disobedience even for cases where such is not or far less appropriate than in the original use of it. It normalizes civil disobedience.
+
+    1.4.3. Con:
+    Civil Disobedience is a legitimate response to the failure of the political order in upholding the Social Contract [41].
+
+    1.4.4. Pro:
+    Civil disobedience implies that anyone can disobey laws they believe to be unjust, which undermines the purpose of having laws in the first place.
+
+      1.4.4.1. Con:
+      If many people feel that laws are unjust [42] it is a sign that the laws have failed in their purpose.
+
+        1.4.4.1.1. Con:
+        If the majority of people believe the laws are unjust, it is no longer a democracy.
+
+          1.4.4.1.1.1. Pro:
+          In a true democracy, the people are represented and the majority are satisfied.
+
+            1.4.4.1.1.1.1. Pro:
+            -> See 1.3.8.2.
+
+          1.4.4.1.1.2. Con:
+          Most contemporary democracies only incorporate electoral voting. If the electorate sustains genuine legitimacy despite some laws being widely considered unjust, it is still a democracy of the contemporary kind.
+
+        1.4.4.1.2. Con:
+        It is only an indication for that but not a certainty. It is also possible that they are only perceived as unjust, for example due to misunderstandings, misinformation, missing education, misrepresentation, or similar issues.
+
+      1.4.4.2. Con:
+      If laws do not protect the base upon which the legal system stands, human civilization and the stability of nations, then civil disobedience can be justified as they undermine the purpose of having laws in the first place.
+
+      1.4.4.3. Con:
+      This assumes laws are disobeyed merely because people believe they are unjust. There could be cases where there is more than a mere belief.
+
+      1.4.4.4. Con:
+      It is usually not laws people feel are just that are disobeyed in civil disobedience but laws people think are generally just with some exceptions where they obey it for the given exception.
+
+        1.4.4.4.1. Con:
+        This still goes against the social contract.
+
+    1.4.5. Con:
+    Civil disobedience is a valid expression of concern within the bounds of the social contract.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Nonviolent_resistance
+[2] https://plato.stanford.edu/entries/civil-disobedience/
+[3] https://www.tandfonline.com/doi/full/10.1080/20403313.2021.1921494
+[4] https://www.liberties.eu/en/stories/civil-disobedience/44569
+[5] https://www.tandfonline.com/doi/full/10.1080/20403313.2021.1921494
+"I focus solely on whether substantially and unlawfully damaging property with the primary aim of harm prevention qualifies as civil disobedience. Scholars have traditionally labelled disobedience primarily aiming at harm prevention direct action, to be distinguished from civil disobedience by the former’s lack of a communicative component. But instances of direct action can qualify as civil disobedience even if not primarily targeting communication when the action entails a communicative component."
+[6] https://en.wikipedia.org/wiki/Democracy-Dictatorship_Index
+[7] https://www.un.org/en/global-issues/international-law-and-justice
+[8] https://en.wikipedia.org/wiki/Right_to_a_healthy_environment
+[9] https://www.understandinghumanrights.com/right-to-life
+[10] https://insideclimatenews.org/news/29032024/international-court-right-to-healthy-environment/
+[11] https://phys.org/news/2022-04-extinction-rebellion-scientists-glued-department.html
+[12] https://www.nature.com/articles/s41558-022-01461-y
+[13] https://en.wikipedia.org/wiki/Scientist_Rebellion
+[14] https://www.nature.com/articles/d41586-024-00480-3
+"Over time, Kalmus was plagued by the increasing certainty that, “if we continue burning fossil fuels at this pace, that will render large parts of the planet uninhabitable” […] Kalmus became worried that the accumulation of evidence was not leading the world to necessary action. “Policymakers in general are not responding appropriately to the science that we’ve been giving them.” Hence the freak out. (Kalmus stresses that his views are his own, not NASA’s.) […] The document’s style, she says, betrayed no sense of existential urgency of the dangers at hand. “My job can’t just be to calmly document the end of the world.”"
+[15] https://www.nature.com/articles/s44168-024-00126-0
+[16] https://osf.io/preprints/osf/6ay7s
+[17] https://en.wikipedia.org/wiki/List_of_open_letters_by_academics
+[18] https://www.theguardian.com/commentisfree/2023/jul/27/joe-biden-climate-emergency-peter-kalmus?
+[19] https://www.theguardian.com/commentisfree/2022/apr/06/climate-scientists-are-desperate-were-crying-begging-and-getting-arrested
+[20] https://www.nature.com/articles/s41467-024-46477-4
+[21] https://apnews.com/article/germany-climate-protests-last-generation-8c0781adb359f9f66cad194139eafbba
+[22] https://www.theguardian.com/politics/article/2024/may/25/just-stop-oil-alienates-people-from-its-cause-says-ed-miliband
+[23] https://www.nature.com/articles/d41586-024-00480-3
+"Last year she was arrested, for the first time in her life, for deliberately blocking traffic in London at an event organized by the British environmental activist group Just Stop Oil. Then, in the same week, she was arrested again, for the same offence.
+Some researchers worry that the more extreme forms of activism can have negative consequences. Jörg Geldmacher, a geochemist at the GEOMAR Helmholtz Centre for Ocean Research Kiel in Germany, says he doesn’t take part in more aggressive actions, such as vandalizing buildings, because they could be counterproductive. “If the masses are against it, because of these extreme activities, then I don’t know if that is very helpful for the movement,” he says."
+[24] https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196\(23\)00174-2/fulltext#gr1
+[25] https://essd.copernicus.org/articles/15/5301/2023/
+[26] https://www.reuters.com/business/environment/un-sounds-clarion-call-over-irreversible-climate-impacts-by-humans-2021-08-09/
+[27] https://en.wikipedia.org/wiki/Paris_Agreement#Fulfillment_of_requirements
+[28] https://en.wikipedia.org/wiki/Effects_of_climate_change
+[29] https://www.theguardian.com/environment/ng-interactive/2022/may/11/fossil-fuel-carbon-bombs-climate-breakdown-oil-gas
+[30] https://www.sciencedirect.com/science/article/pii/S0301421522001756
+[31] https://news.harvard.edu/gazette/story/2019/02/why-nonviolent-resistance-beats-violent-force-in-effecting-social-political-change/
+[32] https://www.theguardian.com/politics/2023/aug/03/greenpeace-protesters-drape-giant-oil-black-fabric-over-sunaks-mansion
+"Greenpeace said the protest aimed to stop Sunak from approving Rosebank, the biggest undeveloped oil and gas field in the North Sea, the operations of which would be enough to exceed the UK’s carbon budgets."
+[33] https://www.bbc.com/news/uk-england-york-north-yorkshire-66391947
+[34] https://en.wikipedia.org/wiki/List_of_open_letters_by_academics
+[35] https://en.wikipedia.org/wiki/Open_letter_on_artificial_intelligence_\(2015\)
+[36] https://www.nytimes.com/2023/03/29/technology/ai-artificial-intelligence-musk-risks.html
+[37] https://time.com/6266679/musk-ai-open-letter/
+[38] https://www.reuters.com/technology/musk-experts-urge-pause-training-ai-systems-that-can-outperform-gpt-4-2023-03-29/
+[39] https://en.wikipedia.org/wiki/Social_contract
+[40] https://en.m.wikipedia.org/wiki/Social_contract
+"The central assertion that social contract theory approaches is that law and political order are not natural, but human creations. The social contract and the political order it creates are simply the means towards an end—the benefit of the individuals involved—and legitimate only to the extent that they fulfill their part of the agreement."
+[41] https://en.m.wikipedia.org/wiki/Social_contract
+"The central assertion that social contract theory approaches is that law and political order are not natural, but human creations. The social contract and the political order it creates are simply the means towards an end—the benefit of the individuals involved—and legitimate only to the extent that they fulfill their part of the agreement."
+[42] https://isi.org/intercollegiate-review/an-unjust-law-is-no-law-at-all-excerpts-from-letter-from-birmingham-jail/

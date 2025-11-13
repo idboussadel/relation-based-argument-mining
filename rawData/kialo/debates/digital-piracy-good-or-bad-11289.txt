@@ -1,0 +1,1625 @@
+Discussion Name:
+Digital Piracy: Good or Bad?
+
+1. Thesis:
+Digital piracy is good.
+
+  1.1. Con:
+  Digital piracy results in economic loss.
+
+    1.1.1. Pro:
+    Digital piracy incurs economic loss for the original creators of content by misappropriating their intellectual property [1].
+
+      1.1.1.1. Pro:
+      The free consumption of an artist or creator's intellectual labor erodes their freedom and motivation to produce further work.
+
+        1.1.1.1.1. Con:
+        If a creator decides to discontinue support or creation of certain content, they shouldn't have the liberty to deprive their fans of access to their work.
+
+        1.1.1.1.2. Pro:
+        The incentive to work hard and produce products diminishes [2] as potential earnings decrease due to piracy.
+
+        1.1.1.1.3. Con:
+        It may only erode the freedom and motivation of those artists who do it for the money. Ultimately, society should have other incentives such as, in this case, creative expression, positive influence/impact and communication of problems or other meaningful subjects.
+
+        1.1.1.1.4. Con:
+        It would only erode their motivation to produce only or further digital works. They can still generate profits through means such as creative T-shirt design or other merchandise, live performances, and so on.
+
+        1.1.1.1.5. Con:
+        This assumes that this would be necessarily a bad thing in a world where most successful digital-media-based artists are located in affluent countries and global existential problems neither get meaningfully addressed in the media, nor addressed in societal practices / society.
+
+      1.1.1.2. Pro:
+      Creators of content have the right to profit from their hard work and labor [3]; digital piracy undermines this entitlement.
+
+        1.1.1.2.1. Con:
+        Copyright ought to be reformed or abolished entirely; digital piracy constitutes direct action [4] towards this goal.
+
+          1.1.1.2.1.1. Pro:
+          -> See discussion #27376: Copyright should be abolished.
+
+        1.1.1.2.2. Pro:
+        The global presence of copyright laws [5] acknowledges that creators have rights over their own creations.
+
+          1.1.1.2.2.1. Con:
+          Often, the structure of these copyright laws are designed less for creators [6] and more for who holds the rights to an IP, such an example was the Copyright Term Extension Act [7], which often was referred to as the Mickey Mouse Protection Act, as it more protected the ownership of major existing properties than helped independent creators.
+
+          1.1.1.2.2.2. Con:
+          If that was the case, copyright would for example expire shortly after an artist's death, not in most cases only 70 years afterwards [8].
+
+            1.1.1.2.2.2.1. Pro:
+            A commonly-cited excuse for this prolonged period is so that the creator's family may be capable of profiting off of their work [9], however this is quite unfair, especially if an IP was impactful to the greater populace.
+
+              1.1.1.2.2.2.1.1. Pro:
+              Sherlock Holmes was kept in the private domain for beyond a human lifetime [10], even after nearly 100 years since his final story, he held a great impact [11], yet the Doyle estate hoarded the character.
+
+        1.1.1.2.3. Con:
+        Hard work does not in and of itself entitle one to rewards, so this is an insufficient case for any right of a creator.
+
+          1.1.1.2.3.1. Pro:
+          Instead of merely rewarding views and/or popularity, it may be better to reward innovative novelty or positive contributions in terms of societal issues such as in regards to awareness about problems and their potential solutions. For example, there are nearly no or no movies depicting problems and/or realistic solutions [12] in regards to climate change. Moreover, very few films are significantly educational or e.g. historically accurate portrayals of the pre-1940s past.
+
+            1.1.1.2.3.1.1. Pro:
+            Additionally, many older films may hold outdated or disproven information.
+
+          1.1.1.2.3.2. Pro:
+          Society should be structured in ways that make sure hard work is mainly done for intents that are worth it and not reward hard work itself. For example, hand-picked fruits or manual assembly line work are not any better than the use of robots for such tasks – economics should prefer the latter for efficiency and well-being.
+
+      1.1.1.3. Con:
+      Given that game publishers [13], not the game developers, often pocket the majority of a game's earnings, piracy is justified as it doesn't significantly harm the actual creators.
+
+        1.1.1.3.1. Con:
+        Game publishers, who are responsible for marketing, advertising, and funding games [14], have a legitimate claim to a significant portion of the generated revenue due to their contributions.
+
+        1.1.1.3.2. Pro:
+        Consumers should have the right to choose not to support certain game companies for ethical reasons [15] and to withhold their contribution towards generating additional revenue for them.
+
+      1.1.1.4. Con:
+      Digital piracy duplicates, rather than steals, existing objects, and thus does not constitute theft or property misappropriation.
+
+        1.1.1.4.1. Con:
+        Digital pirates profit from someone else's labor without permission by selling content that doesn't belong to them. This makes digital piracy both theft and immoral.
+
+          1.1.1.4.1.1. Con:
+          Most of the commonly-known locations where pirated media is distributed are free [16], which is also why [17] most people use such channels.
+
+        1.1.1.4.2. Pro:
+        Piracy differs from traditional theft as it involves infinite, non-physical digital media. Copying this content doesn't cause direct financial loss to the creator, given the unending stock of the digital product.
+
+        1.1.1.4.3. Pro:
+        "Piracy is theft [18]" is a propaganda slogan coined by anti-piracy groups.
+
+      1.1.1.5. Con:
+      Since only information gets copied with essentially no material product or resources being moved, this rather indicates that contemporary economics go against common sense and are in some sense flawed. In more optimal structures and practices, creators would be glad whenever their work gets a wider reach and would not expect compensation for digital copying. The phenomena of digital piracy rather optimize economics and practices.
+
+        1.1.1.5.1. Pro:
+        Jobs and industries are not ends in themselves. If workers and investment move into fields whose product cannot be copied endlessly for free, that could prove a net benefit to society.
+
+          1.1.1.5.1.1. Con:
+          "Copied endlessly for free" is presumptuous that allowing piracy would not impact future production of digital content.
+
+            1.1.1.5.1.1.1. Con:
+            It does not claim or imply that at all so this claim is false.
+
+        1.1.1.5.2. Pro:
+        For example, sufficient universal basic income would mean that artists can go about their work without depending on people to pay for digital copying. They could further increase such an income through associated sources of income such as live performances.
+
+          1.1.1.5.2.1. Pro:
+          -> See discussion #1634: Wealthy countries should provide citizens with a universal basic income (UBI).
+
+        1.1.1.5.3. Pro:
+        Famous artists and/or people in the art industry are often very rich where reducing their income would make far more sense than further increasing this excessive wealth inequality.
+
+        1.1.1.5.4. Pro:
+        Overall or in various subcategories of the cultural sector/industry, there is an overabundance of workers while there is a shortage of workers in far more critical sectors as well as in regards to work for solving critical societal problems [19].
+
+    1.1.2. Con:
+    Digital piracy can potentially stimulate actual purchases of products.
+
+      1.1.2.1. Pro:
+      Some people pirate first to verify the quality before purchasing.
+
+        1.1.2.1.1. Pro:
+        As digital products and services typically don't come with a warranty or a money-back guarantee, it's safer for people to pirate and try before they buy.
+
+        1.1.2.1.2. Con:
+        Given that most digital content offers trial or demo versions, there's no need to resort to piracy for quality assessment before purchase.
+
+          1.1.2.1.2.1. Con:
+          Demo versions of media are declining in population as of late, especially for large media releases. For example, the ever-popular game franchise Subnautica has no demo available, thus not enabling a safe way to try before you buy.
+
+          1.1.2.1.2.2. Con:
+          Many free trials for media now often require a valid form of payment to be linked. This can be very punitive for those who are forgetful or don't have enough time to cancel the trial before it is over.
+
+          1.1.2.1.2.3. Pro:
+          Most digital streaming services provide a free monthly trial [20], allowing users to evaluate the service before committing to a purchase.
+
+      1.1.2.2. Con:
+      The availability of free content cannibalizes potential sales of the legal, paid version of that content.
+
+        1.1.2.2.1. Con:
+        The audience that pirates content differs from those who consume it legally [21]; therefore, there's no downward impact on sales due to digital content piracy.
+
+        1.1.2.2.2. Pro:
+        Studies [22] have shown that popular films could have generated an additional 15% at the box office if not for illegal piracy.
+
+          1.1.2.2.2.1. Con:
+          This revenue can be questionable at best, as there are more reasons for people to pirate media from theaters, such as availability, price, reliability, and more.
+
+            1.1.2.2.2.1.1. Pro:
+            The average movie ticket is progressively raising in price [23], slowly cutting out more people who would otherwise watch a film in theaters.
+
+            1.1.2.2.2.1.2. Pro:
+            For some people, they only have expensive options for watching a movie in theaters [24], which is especially true in Urban environments.
+
+            1.1.2.2.2.1.3. Pro:
+            Blockbuster or "big event" films are releasing at such a heavy pace now [25] that people have not as much incentive to cut out part of their schedules to consider seeing a film [26].
+
+              1.1.2.2.2.1.3.1. Con:
+              While big-budget films may more often get released, those are more often relatively monotonous non-innovative movies not truly worth seeing and usually part of an already fairly profitable series such as Marvel movies or vacuous superhero films in general. Being profitable does not mean the films are of high quality with lots of interesting, engaging, novel contents that make it a candidate for watching in cinema that may be worth seeing.
+
+            1.1.2.2.2.1.4. Pro:
+            Movies themselves are getting incredibly long [27], so just opting to watch a film in theaters on a whim is becoming too inconvenient.
+
+      1.1.2.3. Pro:
+      Piracy can provide a film with free word-of-mouth promotion and exposure [28], thereby enhancing its popularity and potentially expanding its box office earnings.
+
+      1.1.2.4. Pro:
+      Some game devs actually use piracy as a tool [29] to improve the sale of their own products [30].
+
+        1.1.2.4.1. Pro:
+        Some developers also have a preference for piracy over game key resale sites [31].
+
+      1.1.2.5. Pro:
+      Piracy was a leading cause for India to grow its own proper game industry [32].
+
+    1.1.3. Con:
+    Piracy can increase the popularity and reach of digital content, thereby potentially adding value.
+
+      1.1.3.1. Pro:
+      Bill Gates saw [33] piracy as a way of winning new customers and tying them to Microsoft products, for examples in China.
+
+        1.1.3.1.1. Con:
+        Few creators and companies have a product that is able to lock customers in. Most of the media industry, for example, is not able to profit from this effect.
+
+        1.1.3.1.2. Pro:
+        Piracy has contributed to establishing Microsoft products, like Windows and Office, as household standards [34]. This, in turn, paves the way for individuals to acquire legal copies as their local economies and households evolve.
+
+      1.1.3.2. Con:
+      This is only applicable for larger corporations. Smaller developers and independent content creators depend on legitimate sales for sustenance.
+
+        1.1.3.2.1. Pro:
+        Digital piracy disproportionately impacts small artists and independent creators who depend significantly on sales and royalties to support their work.
+
+          1.1.3.2.1.1. Con:
+          There is such thing as ethical piracy, which essentially has the belief in the prohibition of pirating the content of indie developers. Some ethical pirates do however bend this rule, essentially treating the pirated game as a demo, as to decide if they want to play the game and also pay for it.
+
+          1.1.3.2.1.2. Pro:
+          Smaller content creators, with limited marketing budgets, are likely to be significantly impacted by free consumption of their content, reducing their already modest revenue.
+
+          1.1.3.2.1.3. Con:
+          Piracy exposes lesser-known artists to users who might not otherwise discover their content [35], potentially cultivating a fan base that may purchase future work.
+
+          1.1.3.2.1.4. Con:
+          This just means that creators have to offer a better experience than the pirates can, which is how the major publisher Valve skyrocketed major distribution methods, such as Steam and its storefront sales [36]. [1] [37]
+
+          1.1.3.2.1.5. Pro:
+          Smaller creators, lacking the resources [38] to track and mitigate losses from piracy, are likely to be impacted more by such acts.
+
+        1.1.3.2.2. Con:
+        Smaller companies are likely to experience less intense piracy, making this 'loss' for marketing proportionate.
+
+      1.1.3.3. Pro:
+      The creators behind Game of Thrones have voiced their support [39] for piracy as it generates buzz for the show.
+
+        1.1.3.3.1. Con:
+        Game of Thrones has been watched illegally by more people [40] than those who have subscribed to HBO.
+
+        1.1.3.3.2. Pro:
+        The buzz and popularity of HBO's content spurred a fan-led movement dubbed 'TakeMyMoneyHBO [41].'
+
+    1.1.4. Pro:
+    Digital piracy leads to financial losses in industries such as music, film, and software, potentially resulting in job cuts and diminished investment in new ventures.
+
+      1.1.4.1. Pro:
+      Digital piracy is reported to have cost the U.S. economy a minimum of $29 billion in lost revenue [42].
+
+      1.1.4.2. Con:
+      Enhancements in the reliability of legal means to consume digital content have helped people willingly transition to legal methods rather than resorting to pirating the content (p. 50 [43]).
+
+      1.1.4.3. Con:
+      Claims of financial losses due to digital piracy are exaggerated [44].
+
+        1.1.4.3.1. Pro:
+        Often, when a user obtains an illicit copy of media, it is accomplished because they cannot afford to buy or refuse to purchase the product. As such, these people have the choice of either piracy or just not obtaining the product at all.
+
+          1.1.4.3.1.1. Pro:
+          In many cases, media is merely not even being distributed, meaning most incentives to legitimately purchase a product (ex: supporting the devs) are nonexistent.
+
+      1.1.4.4. Pro:
+      Loss in revenue can lead to studios shutting down [45], resulting in job losses and subsequently impacting the economy.
+
+      1.1.4.5. Con:
+      -> See 1.1.1.5.1.
+
+    1.1.5. Con:
+    The economy includes consumer surplus, not just a corporation's numbers going up, and enjoying entertainment media for free obviously produces consumer surplus.
+
+    1.1.6. Con:
+    Digital piracy incentivizes people to create cultural products not merely for the sake of profit as a type of ordinary passionless labor but for the sake of producing something novel, interesting, influential, popular, liked by people online, or constructive. Production costs beyond time are often low or can be matched through mainly physical events (e.g. cinema or concerts).
+
+  1.2. Pro:
+  Piracy often stimulates innovation, contributing to enhancements in digital products.
+
+    1.2.1. Pro:
+    The prevalence of piracy has spurred advancements in digital rights management (DRM) [46] tools, thus improving the digital landscape.
+
+      1.2.1.1. Pro:
+      iTunes [47] and Steam [48] exemplify marketplaces that have emerged in response to piracy in digital music and games respectively, providing DRM services for user purchases.
+
+        1.2.1.1.1. Con:
+        Digital marketplaces supported by DRM have curtailed consumer freedom [49] by imposing restrictions on how their products can be utilized.
+
+          1.2.1.1.1.1. Con:
+          DRM tools, which often restrict consumer freedom, have not been particularly difficult to bypass. As a result, in situations where these restrictions are significant, the market has responded by creating workarounds [50].
+
+            1.2.1.1.1.1.1. Con:
+            Bypassing it is a requirement of effort, the average consumer likely won't go out of their way to use a cracked piece of software if it is easier to use software that has DRM.
+
+          1.2.1.1.1.2. Pro:
+          Innovations such as always-on DRM [51] solutions have had negative impacts on consumers
+
+            1.2.1.1.1.2.1. Pro:
+            Due to bloated anti-piracy safeguards, games might not function properly or could negatively impact the system's performance.
+
+              1.2.1.1.1.2.1.1. Con:
+              Modern CPUs are extremely powerful [52], so any additional load introduced by anti-piracy measures is inconsequential.
+
+                1.2.1.1.1.2.1.1.1. Con:
+                Not all consumers use the latest hardware. Often times, the average consumer is seen using hardware that is 3-4+ years [53] in age.
+
+                  1.2.1.1.1.2.1.1.1.1. Pro:
+                  The most popular CPU on the market [54], the Intel Core i3-1115G4 [55], is just barely able to play most modern games, and is close to being outclassed, especially with DRM restrictions.
+
+                  1.2.1.1.1.2.1.1.1.2. Pro:
+                  The most popular [56] graphics card on the market is the Radeon-RX-580 [57], and it can't even handle games similar to Metro Exodus or Far Cry 5 at a visually pleasing output.
+
+              1.2.1.1.1.2.1.2. Con:
+              Numerous tests and iterations have demonstrated that anti-piracy systems like Denuvo do not exhibit [58] a significant difference in performance compared to pirated versions of games.
+
+              1.2.1.1.1.2.1.3. Pro:
+              EA's SimCity (2013) [59] and Activision Blizzard's Diablo III [60] unnecessarily forced an online connection on their customers, ironically leaving pirates to play unhindered while legitimate users faced days of delay.
+
+              1.2.1.1.1.2.1.4. Pro:
+              Ubisoft's Far Cry 5 uses 'Denuvo [61]' anti-piracy protection, which has ironically resulted in smoother performance for pirated versions due to CPU hindrance [62].
+
+              1.2.1.1.1.2.1.5. Pro:
+              Ubisoft's Assassins Creed: Origin employs DRM that demands extensive CPU resources [63], oftentimes more than the game itself.
+
+            1.2.1.1.1.2.2. Con:
+            If piracy were less pervasive, there would be no need to implement complex, DRM-backed anti-piracy measures that ultimately degrade a game's quality.
+
+              1.2.1.1.1.2.2.1. Pro:
+              There would be no need for constant updates or online checks for a game if there were a prevailing culture of purchasing games through legal channels.
+
+                1.2.1.1.1.2.2.1.1. Con:
+                Even if all media were purchased 100% legitimately now, this would only incentivize creators to be able to enforce users into these channels anyways as to harm competition or even become lazy when trying to maintain a product.
+
+                  1.2.1.1.1.2.2.1.1.1. Pro:
+                  The addition of DRM to ink cartridges on HP printers [64] was made without the existence of piracy influencing it, only profit motivation.
+
+              1.2.1.1.1.2.2.2. Con:
+              DRM exists purely as a solution to an effect; many people go out of their way to make difficult to access media be more accessible to other users, this can be for a multitude of reasons, such as price or limited availability.
+
+                1.2.1.1.1.2.2.2.1. Pro:
+                A common reason why many people continue to advocate for piracy comes from media preservation. For example, the PSP library is mostly inaccessible without illicit measures due to elements like limited availability of the console, hard to find UMD media, and the fact that the console cannot support modern internet protocols (meaning it cannot download games).
+
+                  1.2.1.1.1.2.2.2.1.1. Pro:
+                  Libraries for the 3DS and NDS are even worse, as thanks to a rise in scalping, many have to opt to pirate games just to be capable of playing them, this is additionally worsened since digital copies cannot be purchased since the closure of the eShop in March of 2023.
+
+                1.2.1.1.1.2.2.2.2. Pro:
+                Many companies will choose to selectively vault media as to generate artificial scarcity and ramp up the price. This commonly has a trend where users will go out of their way to distribute media through alternative channels just because nobody can access a certain piece of media
+
+                  1.2.1.1.1.2.2.2.2.1. Pro:
+                  Mario Galaxy and Mario Sunshine were temporarily unvaulted for Mario 3D All Stars and subsequently resealed, unable to be legitimately bought 1st-hand again.
+
+                1.2.1.1.1.2.2.2.3. Pro:
+                In places like Brazil and Africa, many people cannot afford media that goes for relatively cheap in 1st world countries, so in order for them to be capable of even experiencing a lot of this media, they have to opt for piracy.
+
+                1.2.1.1.1.2.2.2.4. Pro:
+                DRM itself can also break games. As time goes on, elements that DRM may be dependent upon could become unavailable and thus require the usage of a cracked version to retain playability.
+
+                  1.2.1.1.1.2.2.2.4.1. Pro:
+                  Long ago, software depended upon the infamous CD key to verify ownership, but as it gets older and distribution ceases, it becomes harder to preserve these keys so newer hands may use this software.
+
+                  1.2.1.1.1.2.2.2.4.2. Pro:
+                  The DRM used for multiple old Rockstar titles on PC cannot function on modern hardware due to the sunset of support for a piece of common CD DRM [65].
+
+                    1.2.1.1.1.2.2.2.4.2.1. Pro:
+                    Rockstar also generated some heat because of how much the DRM broke these games, as they had to resort to distributing a crack accomplished by a release group [66].
+
+                  1.2.1.1.1.2.2.2.4.3. Pro:
+                  Some games relied upon GameSpy servers for DRM, and when it shut down, so did access to these games [67].
+
+                  1.2.1.1.1.2.2.2.4.4. Pro:
+                  The classic LensLok technology caused some old games to become unplayable just from peripheral being missing [68], either due to it being accidentally lost, or it not making its way to the next owner.
+
+              1.2.1.1.1.2.2.3. Con:
+              Games with an 'always-on' DRM can be marketed as an 'ongoing service', which bolsters revenue [69] for game developers. Therefore, this feature may be included even in the absence of piracy.
+
+            1.2.1.1.1.2.3. Pro:
+            There are many problems with DRM [70], including restricting users' access to their media, limiting shareability, less-sustainably often requiring the unnecessary use of physical media such as DVDs rather than just digital files, and being a threat to innovation in media, the privacy of readers, and freedom for computer users [71].
+
+          1.2.1.1.1.3. Pro:
+          DRM tools have enabled corporations and governments to infringe on consumer privacy [72] and monitor their activities.
+
+            1.2.1.1.1.3.1. Pro:
+            This may even go as far as revoking access to a product permanently [73] for no explicitly-mentioned reason.
+
+          1.2.1.1.1.4. Pro:
+          DRM also can block modifications to games. This can be incredibly difficult for communities that wish to maintain and fix an older game with DRM.
+
+            1.2.1.1.1.4.1. Pro:
+            -> See 1.2.1.1.1.2.2.2.4.
+
+          1.2.1.1.1.5. Pro:
+          Many modern forms of DRM demand access to the internet to verify ownership [74] [1] [75], all that has to happen is an internet outage for someone playing a game [76] on the go to lose access to their title.
+
+            1.2.1.1.1.5.1. Pro:
+            This can be especially prohibitive for users in rural environments, who cannot access secure forms of internet [77], meaning always-on DRM permanently prohibits access to products [78].
+
+            1.2.1.1.1.5.2. Pro:
+            -> See 1.2.1.1.1.2.2.2.4.3.
+
+          1.2.1.1.1.6. Pro:
+          -> See 1.2.1.1.1.2.2.2.4.2.
+
+        1.2.1.1.2. Con:
+        -> See 1.2.1.1.1.3.
+
+        1.2.1.1.3. Pro:
+        Marketplaces like Steam have simplified access to gaming titles [79], thus offering consumers greater choice in their purchases.
+
+        1.2.1.1.4. Pro:
+        Digital marketplaces, such as Steam and Spotify, have cultivated mainstream communities [80] of enthusiasts that previously only existed within obscure forums.
+
+      1.2.1.2. Con:
+      -> See 1.2.1.1.1.2.
+
+      1.2.1.3. Pro:
+      Governments and corporations began to focus on enhancing DRM capabilities [81] only after piracy became increasingly pervasive.
+
+        1.2.1.3.1. Con:
+        Based on consumer feedback, most game developers have refrained from implementing strict anti-piracy measures [82] or innovating further in this field.
+
+        1.2.1.3.2. Pro:
+        The digital rights management market is projected to reach a size of $7.9 billion [83] by the end of 2023.
+
+      1.2.1.4. Con:
+      DRM provides the power to the publisher to unfairly revoke ownership over a product from a user [84].
+
+        1.2.1.4.1. Pro:
+        Due to licensing issues between Sony and Warner Bros./Discovery [85], users ended up almost having licenses to whole series [86] owned by Discovery revoked from their consoles [87]. [1] [88]
+
+    1.2.2. Con:
+    Pirated products, including games, often result in a sub-optimal experience for consumers and are, therefore, inferior in quality.
+
+      1.2.2.1. Pro:
+      Pirated games are often laden with bugs and inaccuracies [89].
+
+        1.2.2.1.1. Con:
+        Not all pirated media comes with this fault, especially when taking into effect communities that work to preserve games. Almost any title from before 2010 can be smoothly run on nearly any device with limited bugs.
+
+      1.2.2.2. Pro:
+      Using pirated versions of a game can result in the user being banned from a gaming platform [90], which negatively impacts the user's overall experience, even for legally acquired games.
+
+        1.2.2.2.1. Con:
+        It isn't difficult for users to create multiple digital identities to access gaming platforms and circumvent bans if necessary.
+
+        1.2.2.2.2. Pro:
+        Game developers wield significant power [91] in determining the repercussions of a ban, which could, in some instances, entail permanent loss of data and game progress.
+
+        1.2.2.2.3. Con:
+        Pirated copies of games can also run private servers, which can circumvent any official bans.
+
+          1.2.2.2.3.1. Pro:
+          A significant chunk of Minecraft servers are built for pirated clients [92].
+
+          1.2.2.2.3.2. Pro:
+          While not quite prevalent, there are cracked servers for Garry's Mod [93].
+
+      1.2.2.3. Con:
+      The realm of 'cracking [94]' digital content, particularly games, is a fiercely competitive [95] field where the drive to create the best crack fosters improvements for the average consumer.
+
+        1.2.2.3.1. Pro:
+        Cracking a software, game, or movie can enhance a developer's reputation and popularity [96], thus encouraging the creation of unique or superior cracked versions of original titles.
+
+        1.2.2.3.2. Con:
+        Since cracking content is often a non-profit side hobby [97], it's unlikely that these part-time enthusiasts can outperform full-time paid professionals in creating a product superior to the original.
+
+          1.2.2.3.2.1. Con:
+          This is questionable at best, as communities that form around various games tend to provide enhancements [98] to products that IP holders and original developers would often neglect to opt for.
+
+            1.2.2.3.2.1.1. Pro:
+            The community around Halo: MCC is mostly carried by modders, like the Digsite team.
+
+          1.2.2.3.2.2. Pro:
+          Large studios, with their substantial budgets, have the ability to hire top tech talent as full-time resources.
+
+        1.2.2.3.3. Pro:
+        Cracking also tends to be the only way to re-release content with DRM, such was the case with Rockstar Games [99].
+
+      1.2.2.4. Con:
+      Legal digital content, particularly games, often falls prey to server shutdowns due to the developers' poor design choices. Piracy, in these instances, allows consumers to bridge this gap.
+
+        1.2.2.4.1. Pro:
+        Developers might cease funding servers for older games [100], rendering those games entirely unplayable despite customers having previously purchased them.
+
+          1.2.2.4.1.1. Con:
+          Games that have been previously downloaded and cached typically remain accessible [101], even if the server shuts down.
+
+            1.2.2.4.1.1.1. Con:
+            Unfortunately, while the game can still be launched, some games still require entering a server to access most features. An example of this is ToonTown [102], which got shut down long ago and required a team to rebuild the game just to make it playable again.
+
+          1.2.2.4.1.2. Pro:
+          When THQ went bankrupt and was acquired by SEGA, their game 'Company of Heroes' became inaccessible [103], including offline modes, due to the absence of servers to log into.
+
+        1.2.2.4.2. Con:
+        Server outages are inevitable for online games and are not inherently tied to the use of anti-piracy safeguards.
+
+          1.2.2.4.2.1. Pro:
+          Live service games necessitate ongoing funding and support [104]; hence, it's not unreasonable to anticipate that a developer might cease funding a less popular game at some point in the future.
+
+          1.2.2.4.2.2. Con:
+          Anti-piracy safeguards increase the cost [105] of maintaining a game, which accelerates the process by which a developer may cease supporting the game or its servers.
+
+        1.2.2.4.3. Pro:
+        While Nintendo has ceased work on Smash Brawl over a decade ago, communities such as Project M [106] have formed to facilitate the enjoyment of this abandoned title.
+
+          1.2.2.4.3.1. Pro:
+          A more recent community is for 4XM [107], which is similar to Project M despite it being for Smash 4.
+
+  1.3. Con:
+  Digital piracy can cause harm to both the users and the ones doing the piracy.
+
+    1.3.1. Pro:
+    Piracy is risky to those who practice it as pirated content might contain malicious software.
+
+      1.3.1.1. Con:
+      This problem can be avoided by pirating from trustworthy sources, for example release groups.
+
+        1.3.1.1.1. Con:
+        Trust is not a good security measure. Instead, technical measures need to be used.
+
+        1.3.1.1.2. Con:
+        Release groups are not trustworthy since they could get compromised, change, or engage in forms of exit-scams.
+
+          1.3.1.1.2.1. Con:
+          The same is entirely possible with large software companies [108], especially with the increased stress that comes with game development [109] and crunch culture [110].
+
+            1.3.1.1.2.1.1. Con:
+            It is possible but probably not nearly as likely. Even if developers take the risk to not sufficiently scan their video game code for malicious code, using pirated games would or could add further risk on top of that.
+
+      1.3.1.2. Con:
+      Any piece of software, not just pirated content, can potentially contain malicious code. Even computers and phones sometimes come pre-installed with it.
+
+        1.3.1.2.1. Pro:
+        Even official versions of software can end up containing (intentionally or not) malicious software in some form, such as DRM or faulty code that overstresses a device.
+
+      1.3.1.3. Pro:
+      Some pirated content may contain malicious elements that could compromise the user's data [111].
+
+        1.3.1.3.1. Pro:
+        Content downloaded through Peer-to-Peer (P2P) networks [112], which is often pirated, carries a greater vulnerability to data theft and attacks.
+
+        1.3.1.3.2. Pro:
+        Malicious software like ransomware [113], often found in pirated products, can lock users out of their own data.
+
+        1.3.1.3.3. Con:
+        Most operating systems have built-in antivirus tools [114] that safeguard against malicious software.
+
+        1.3.1.3.4. Con:
+        Many forms of legitimate software are also designed to compromise user data, for example, social media services harvesting user data from their devices [115]. [1] [116]
+
+      1.3.1.4. Pro:
+      Malware can compromise product functionality [117], rendering them unusable at potentially critical times.
+
+      1.3.1.5. Con:
+      There are technical measures to detect and prevent malware or potential harms such as only running the software in a virtual machine [118], using some form of sandboxing, on an isolated hard drive or machine, downloading from trusted sources, and/or scanning it with malware scanners.
+
+      1.3.1.6. Con:
+      This seems to only concern pirated software such as video games but not other media such as TV series episodes.
+
+    1.3.2. Con:
+    Laws against digital piracy frequently lack stringent enforcement, implying a tacit acceptance [119] of the practice in many jurisdictions.
+
+      1.3.2.1. Con:
+      There's a considerable likelihood that someone could be caught [120] for violating copyright laws.
+
+      1.3.2.2. Con:
+      Stringent enforcement would require user activity to be constantly tracked and shared.
+
+    1.3.3. Pro:
+    Engaging in piracy can expose individuals to legal repercussions.
+
+      1.3.3.1. Pro:
+      In many jurisdictions, individuals found guilty of digital piracy may be subjected to substantial fines [121]. These can range from hundreds to hundreds of thousands of dollars.
+
+      1.3.3.2. Pro:
+      Copyright owners may sue pirates [122], potentially leading to hefty fines, particularly if piracy has caused substantial lost revenue.
+
+        1.3.3.2.1. Con:
+        A lot of the lost revenue claimed by copyright owners is more of an estimate rather than direct knowledge of the losses.
+
+          1.3.3.2.1.1. Pro:
+          -> See 1.2.1.1.1.2.2.2.3.
+
+          1.3.3.2.1.2. Pro:
+          -> See 1.1.4.3.1.
+
+        1.3.3.2.2. Con:
+        They can use anonymization technologies such as I2P or VPNs.
+
+      1.3.3.3. Con:
+      The nature of the internet often allows individuals to maintain a degree of anonymity, making it difficult to identify and prosecute digital pirates.
+
+      1.3.3.4. Con:
+      Many piracy websites or forums recommend the use of anonymization software such as VPNs.
+
+    1.3.4. Con:
+    Those engaging in piracy are typically aware of the associated risks, and thus should be allowed to participate.
+
+      1.3.4.1. Con:
+      Internet users may not necessarily realize that what they are downloading is illegal or potentially compromising to their data.
+
+        1.3.4.1.1. Pro:
+        Older individuals, especially, are more likely to lack internet literacy, [123] as evidenced by their higher susceptibility to online scams.
+
+        1.3.4.1.2. Con:
+        People committing offenses for the first time are often not heavily penalized, so a warning after the initial offense [124] could effectively build awareness.
+
+      1.3.4.2. Pro:
+      Rising internet use and the ongoing discourse surrounding piracy have empowered individuals with substantial awareness about the nature of piracy and its consequences.
+
+    1.3.5. Pro:
+    Piracy websites often contain malicious ads [125], infringe privacy even when using an adblocker, and have various other issues.
+
+  1.4. Pro:
+  Piracy facilitates and enhances access to content that would otherwise be unreachable.
+
+    1.4.1. Pro:
+    Unequal access to digital payment systems inadvertently excludes certain individuals from consuming paid content.
+
+      1.4.1.1. Pro:
+      Cash remains the most popular [126] form of payment in many parts of the world, and it cannot be utilized to access digital content.
+
+        1.4.1.1.1. Pro:
+        Only 5 to 7 percent [127] of transactions in Africa are conducted through digital means, indicating that not everyone has access to digital payment methods.
+
+        1.4.1.1.2. Con:
+        A growing number of working adults now receive their salary or payment directly into a bank account [128], indicating a shift away from cash.
+
+      1.4.1.2. Con:
+      There has been significant growth in digital payment networks worldwide over the past year.
+
+        1.4.1.2.1. Pro:
+        As of 2021, approximately 76% [129] of adults worldwide possess an account with a bank, financial institution, or mobile money provider.
+
+        1.4.1.2.2. Con:
+        Digital payment network growth has been unevenly distributed [130] globally, and this disparity is expected to continue.
+
+        1.4.1.2.3. Con:
+        Steam updating its minimum price thresholds [131], and declining the currencies of Turkey and Argentina [132], has made it more difficult for poorer countries to obtain games via Steam.
+
+      1.4.1.3. Pro:
+      Making cross-border or global payments from Asia and Africa is often challenging [133] due to banking restrictions.
+
+        1.4.1.3.1. Pro:
+        One-third [134] of all Visa credit cards, which are widely used [135] for digital payments, were issued in the U.S., indicating that global consumers may not have the same level of access as those in the U.S.
+
+        1.4.1.3.2. Pro:
+        Cross-border payment charges within Africa are among the highest in the world [136].
+
+        1.4.1.3.3. Con:
+        The Pan African Payment and Settlement System (PAPSS) [137] aims to connect African banks and wallets into a single system, enabling cheaper and faster transactions in foreign currencies.
+
+    1.4.2. Con:
+    People can access offline versions of digital content or obtain digital content through offline channels.
+
+      1.4.2.1. Con:
+      The prevalence of physical copies of games and media has diminished due to the rise of digital content, making these physical copies less accessible.
+
+        1.4.2.1.1. Con:
+        The sustained demand [138] for physical game disks indicates that there's still a future for physical copies.
+
+          1.4.2.1.1.1. Con:
+          The purchase and resale of physical games have largely transitioned to online platforms like eBay [139], encountering similar challenges as digital marketplaces.
+
+            1.4.2.1.1.1.1. Pro:
+            There are many risks [140] in buying physical copies of games online, i.e.: broken parts, false labeling, illegal cartridges, malware, etc.
+
+            1.4.2.1.1.1.2. Con:
+            Numerous informal networks and localized trading platforms enable individuals to trade used physical games without relying solely on digital platforms like eBay.
+
+              1.4.2.1.1.1.2.1. Con:
+              These networks can be difficult for newcomers to locate.
+
+          1.4.2.1.1.2. Pro:
+          Physical games, due to their ease of sharing [141], are often highly sought after and typically affordable for people to acquire.
+
+            1.4.2.1.1.2.1. Con:
+            For many physical releases, it is prohibitively expensive to obtain media for platforms that are no-longer being developed for.
+
+              1.4.2.1.1.2.1.1. Pro:
+              -> See 1.2.1.1.1.2.2.2.1.1.
+
+              1.4.2.1.1.2.1.2. Pro:
+              Older games are often not getting new prints [142], so many will inflate the price because of it.
+
+                1.4.2.1.1.2.1.2.1. Pro:
+                This has also brought in heavy speculation that makes people see these older games as more of an investment rather than something they will play [143].
+
+          1.4.2.1.1.3. Pro:
+          Physical games can be resold [144], enabling a recovery of part of the initial purchase cost.
+
+            1.4.2.1.1.3.1. Pro:
+            This can especially be true when you cannot refund a purchase of a game you own, be it due to a pre-order or owning the game for a while.
+
+            1.4.2.1.1.3.2. Con:
+            Older games depreciate over time, resulting in a reduced resale value.
+
+              1.4.2.1.1.3.2.1. Con:
+              Miitopia on the 3DS goes for ~$40 retail [145], but resalers sell them for $60 or more [146].
+
+            1.4.2.1.1.3.3. Con:
+            Physical games slowly degrade over time, meaning after enough time, the game can no-longer be played.
+
+              1.4.2.1.1.3.3.1. Pro:
+              Many entries in the Pokemon franchise are reliant on a button-cell battery to function [147], which has a limited lifespan, thus making it so owning legitimate copies is risky.
+
+              1.4.2.1.1.3.3.2. Pro:
+              The average lifespan of many modern physical titles is between 30-100 years [148], with the low estimate showing that after a few console generations, certain discs may be expected to fail soon.
+
+              1.4.2.1.1.3.3.3. Pro:
+              Discs are a sensitive form of media, with mishandling being common, leading to scratches and burrs that may irreversibly damage the game.
+
+                1.4.2.1.1.3.3.3.1. Pro:
+                Even after proper handling, optic media readers (also known as disc drives) can still damage the integrity of the disc [149].
+
+              1.4.2.1.1.3.3.4. Pro:
+              DS and 3DS game cartridges have a 20-50 year life cycle (depending on usage) [150], thus they likely will eventually die, especially if the game transfers between multiple hands.
+
+              1.4.2.1.1.3.3.5. Pro:
+              Games tend to not be maintained responsibly by those seeking a profit (such as scalpers), and this bolsters the difficulty to preserve access to games, as titles, especially cartridge titles, require proper maintenance and inspection to remain functional [151].
+
+              1.4.2.1.1.3.3.6. Pro:
+              There is a notable selection of NES [152] and SNES [153] titles that use batteries, which have to be replaced every now and then.
+
+          1.4.2.1.1.4. Pro:
+          Industry leaders like Sony and Microsoft continue to produce disk versions [154] of their flagship gaming consoles.
+
+            1.4.2.1.1.4.1. Con:
+            These disc drive versions are progressively becoming less valuable as games move towards having less game data on discs.
+
+            1.4.2.1.1.4.2. Con:
+            In a recent leak, it has been shown that Microsoft is fully phasing-out the disc drive in their flagship consoles [155].
+
+          1.4.2.1.1.5. Con:
+          Some physical copies of games fail to function, necessitating a server download. If the server is dysfunctional or unavailable [156], it renders the physical copy useless.
+
+            1.4.2.1.1.5.1. Pro:
+            These physical games often now only contain a slice of the entire game, so for example, if you own a copy of Sunset Overdrive, and it gets removed from the Microsoft store, you cannot legitimately play this game again.
+
+              1.4.2.1.1.5.1.1. Pro:
+              For backwards compatibility on the Xbox One, users also have to install physical games to their consoles, even if the 360 or original Xbox game is completely on the disc. All it takes is for the Xbox One or Series models to not be able to connect online to play older games now.
+
+            1.4.2.1.1.5.2. Pro:
+            While Conker: Live and Reloaded is supported on backwards compatibility for Xbox One, it normally cannot access multiplayer features, such as it's iconic PVP mode 'Boot Camp' that can now only be played with bots.
+
+            1.4.2.1.1.5.3. Pro:
+            Users who own original copies of Halo games (CE-4, HW1) cannot access multiplayer features anymore [157] and thus have to invest extra cash into new software and potentially even hardware just to play their favorite game with friends.
+
+            1.4.2.1.1.5.4. Pro:
+            Many old MMOs are 100% unplayable due to sunset servers [158].
+
+            1.4.2.1.1.5.5. Pro:
+            After the sunset of the 3DS and WiiU [159], many games with online functionality broke.
+
+              1.4.2.1.1.5.5.1. Pro:
+              A major part of Pokémon was trading, even to the point where it is necessary for completing Pokedexes [160], but features such as trading have become defunct, making it difficult for hard-set fans trying to 100% their libraries.
+
+                1.4.2.1.1.5.5.1.1. Pro:
+                Piracy is also necessary for transferring mons from 3DS to Switch now, as since the eShop shut down, users have to jailbreak their console to install the Pokemon Bank application from an unofficial source.
+
+              1.4.2.1.1.5.5.2. Pro:
+              Most players' multiplayer experience with Mario Kart 8 on Wii U (and Mario Kart 7 on 3ds) was with online multiplayer. It is now physically impossible to play either without a party being physically together now.
+
+              1.4.2.1.1.5.5.3. Pro:
+              The first entry in the Splatoon series is nearly unplayable after the shutdown.
+
+          1.4.2.1.1.6. Con:
+          Demand for new physical games has been on a progressive decline [161].
+
+          1.4.2.1.1.7. Con:
+          Modern physical releases often do not contain the full content of the game anymore, a notable example being Halo Infinite [162].
+
+            1.4.2.1.1.7.1. Pro:
+            This has also incurred heated discussion from the gaming community over fears of being unable to play games if storefronts vanish [163].
+
+            1.4.2.1.1.7.2. Pro:
+            Additionally, many physical releases miss vital patches or updates, so even if the full game is on the disc, and if you cannot update your game, you are trapped with a lesser product.
+
+              1.4.2.1.1.7.2.1. Pro:
+              With the shutdown of the Xbox 360 storefront in 2024 [164], it is only a matter of time until users cannot play the final update version of their game on disc.
+
+                1.4.2.1.1.7.2.1.1. Pro:
+                This will likely devalue copies of Minecraft Xbox 360, as the game had seen frequent large updates until the discontinuation of MC legacy console versions.
+
+        1.4.2.1.2. Pro:
+        Physical stores selling games, media, and books have been closing down worldwide.
+
+          1.4.2.1.2.1. Pro:
+          GameStop, one of the world's largest chain of physical game stores, has closed hundreds of its stores worldwide [165] in the past year.
+
+            1.4.2.1.2.1.1. Pro:
+            It also is not helpful for collectors that they commonly do not stock up on games for many older consoles (PSP, GameCube, PS1, etc.) in many of their stores.
+
+              1.4.2.1.2.1.1.1. Pro:
+              The collection of DS and 3DS titles for Game Stop is quite paltry ever since the complete discontinuation of support for the Nintendo 3DS.
+
+            1.4.2.1.2.1.2. Con:
+            GameStop has not announced [166] any plans to formally shut down.
+
+          1.4.2.1.2.2. Con:
+          After shifting a significant portion of the bookstore business online, Amazon has reverted to opening brick-and-mortar locations [167] in some areas.
+
+      1.4.2.2. Pro:
+      Offline channels are not subject to the constraints of digital payment networks that could limit access to content.
+
+        1.4.2.2.1. Pro:
+        Cash payments and associated discounts are unique benefits offered by physical stores.
+
+        1.4.2.2.2. Con:
+        In underdeveloped areas, where digital payment networks are limited, large stores with extensive physical game collections are also likely to be scarce.
+
+      1.4.2.3. Pro:
+      Local public libraries often provide a diverse range of content that can be accessed and shared by a wide range of people.
+
+        1.4.2.3.1. Pro:
+        Public libraries frequently subscribe to academic journals [168], providing access either free of charge or for a minimal fee.
+
+        1.4.2.3.2. Pro:
+        Individuals typically have the option to rent old movies [169] from public libraries.
+
+        1.4.2.3.3. Con:
+        The global decline of public libraries [170] means they cannot be consistently relied upon as an alternative source for vital information and content.
+
+        1.4.2.3.4. Con:
+        Unlike internet access, public libraries are not equitably distributed [171] worldwide.
+
+      1.4.2.4. Con:
+      Even before the rise of the internet, many offline forms of media were still limited in availability, as publishers had even less incentive to distribute media in certain regions.
+
+    1.4.3. Pro:
+    Some digital content is not legally accessible or available, necessitating piracy for fans or those in need to gain access.
+
+      1.4.3.1. Pro:
+      Nintendo's older game titles, designed for its past platforms, are no longer available for purchase.
+
+        1.4.3.1.1. Pro:
+        The complete Mother series was not ported to the U.S. [172], leaving consumers with no legal alternatives but piracy if they wish to play this title.
+
+        1.4.3.1.2. Con:
+        Older Nintendo games can be purchased from second-hand marketplaces like eBay [173].
+
+          1.4.3.1.2.1. Con:
+          Since platforms like eBay rely on individual sellers, not all titles are available, and without additional production, some games may remain difficult to find.
+
+            1.4.3.1.2.1.1. Pro:
+            The most common results on eBay are illegal multi-cards for the NDS, not the 3DS.
+
+              1.4.3.1.2.1.1.1. Pro:
+              Unfortunately, many of these cartridges have degraded to the point where they are incapable of functioning.
+
+          1.4.3.1.2.2. Con:
+          Owing to limited supply, numerous titles on second-hand marketplaces often carry a high price tag.
+
+            1.4.3.1.2.2.1. Pro:
+            -> See 1.4.2.1.1.3.2.1.
+
+            1.4.3.1.2.2.2. Pro:
+            Some full sets of the 3DS Pokémon titles go for $1500 [174].
+
+            1.4.3.1.2.2.3. Con:
+            Due to the basic law of demand and supply [175], popular content or objects are likely to command higher prices in all spheres of life.
+
+              1.4.3.1.2.2.3.1. Con:
+              This basic law undermines accessibility for media that has halted 1st-party distribution.
+
+          1.4.3.1.2.3. Pro:
+          High demand [176] for old Nintendo games incentivizes owners to sell their copies, subsequently enriching the offerings on second-hand marketplaces such as eBay.
+
+          1.4.3.1.2.4. Con:
+          Purchasing second-hand incurs the same effect as pirating unmaintained media to the publisher. Any benefit would be to be capable of playing said title on its intended device, and that can be mitigated with the right tools.
+
+        1.4.3.1.3. Pro:
+        The digital storefronts of the Wii U and 3DS have been shut down [177] since March of 2023, leading to a massive library of 10+ consoles to be rendered unavailable for purchase.
+
+          1.4.3.1.3.1. Pro:
+          While some notable classics for the Nintendo DS recently are seeing modern system ports [178], such a large amount of the library has still yet to be legitimately obtainable since the closure of the Wii U eShop [179].
+
+          1.4.3.1.3.2. Con:
+          Nintendo Switch Online offers users access to NES, SNES, N64, GB/GBC, and GBA games via a subscription right now.
+
+            1.4.3.1.3.2.1. Con:
+            The library provided is far smaller than what could have been purchased on the Wii U and 3DS, especially considering the fact that 99% of the library on NSO are 1st-party releases.
+
+            1.4.3.1.3.2.2. Con:
+            A large chunk of the available library is locked behind a $50 subscription paywall [180], specifically being at the moment the N64, GBA, and Sega Genesis.
+
+            1.4.3.1.3.2.3. Pro:
+            Nintendo continues to add to and expand [181] its game library on the Switch Online platform.
+
+              1.4.3.1.3.2.3.1. Con:
+              NSO can only offer so much; Emulation for consoles (or even games) with specialized niche features may potentially never happen officially, thus gating off titles on the DS/3DS and many specialized GB/GBA games (ex: Gameboy Camera).
+
+              1.4.3.1.3.2.3.2. Con:
+              These expansions are often incredibly slow, getting only 3-6 titles every few months, rather than offering the full library in 1 go.
+
+            1.4.3.1.3.2.4. Con:
+            A subscription is not the same as complete access to a game.
+
+              1.4.3.1.3.2.4.1. Pro:
+              What NSO provides requires an internet connection to access media that initially did not require one.
+
+            1.4.3.1.3.2.5. Con:
+            Users have to connect to the internet once a week with the relevant console app open to retain access to each respective console library. All someone has to do is forget to open the NES NSO app for more than 1 week to be unable to play the NES library on the go.
+
+        1.4.3.1.4. Con:
+        -> See 1.4.3.1.3.2.
+
+      1.4.3.2. Con:
+      Companies typically remaster, re-issue, or adapt [182] content to newer platforms to ensure its accessibility for users.
+
+        1.4.3.2.1. Con:
+        These companies that do produce reproductions/remasters often overcharge and/or barely put any work into these games, thus only encouraging piracy further.
+
+          1.4.3.2.1.1. Pro:
+          Super Mario 3D All Stars [183] was a game that was just an emulator that played only 3 3D Mario games with barely any enhancements.
+
+          1.4.3.2.1.2. Pro:
+          The Final Fantasy Pixel Remaster collection [184] is a lower quality remake of the first 6 games, especially when compared to previous home console remasters and even the original games. [185] [1] [186]
+
+          1.4.3.2.1.3. Pro:
+          The SNES releases in The Final Fantasy franchise have been "remastered" for modern platforms, however they come at a strangely grand cost to own entries 1-6 [187].
+
+          1.4.3.2.1.4. Con:
+          It makes sense to charge more for a remastered title or any other product, as game studios need to generate revenue and support the labor involved in remastering content.
+
+            1.4.3.2.1.4.1. Con:
+            A mark-up makes sense only up to a point; a game that released 30+ years ago getting a port with minimal tweaks should not retain it's original price.
+
+          1.4.3.2.1.5. Con:
+          There have been many remakes that have received better reviews than the original [188], suggesting that game studios do put in effort when reproducing titles.
+
+        1.4.3.2.2. Con:
+        Limited or fragmented access to various Intellectual Properties (IPs) [189] can make it difficult to remake, re-release, or even provide access to some older content, thus necessitating piracy for fans.
+
+          1.4.3.2.2.1. Pro:
+          There are many dead studios [190] that hold the IPs to many games that cannot be enjoyed legitimately, so reproductions and remasters cannot happen to the original party that developed these games.
+
+            1.4.3.2.2.1.1. Pro:
+            Arena [191] is currently only available to play on a console that no-longer is in official active development [192], and thanks to the studio that owns the license currently being shut down [193], this game will never get any official port or re-release.
+
+            1.4.3.2.2.1.2. Con:
+            Dead studios, such as Radical Entertainment [194], have been acquired by larger companies, ensuring the preservation of their classic content.
+
+          1.4.3.2.2.2. Pro:
+          A studio for example could have loaned its rights to another studio to develop a game and several years later it could be confusing who can distribute the game, the IP holder or the creator of the game.
+
+          1.4.3.2.2.3. Con:
+          Disney's acquisition of Fox and Marvel [195] has facilitated the consolidation of a significant number of intellectual properties (IPs), thereby broadening access to previously hard-to-reach content.
+
+            1.4.3.2.2.3.1. Pro:
+            Disney's streaming service has provided access to thousands of hours [196] of high-definition content that was previously inaccessible.
+
+              1.4.3.2.2.3.1.1. Con:
+              Content such as the Willow TV series [197] were dropped from the platform, forcing many to have to find alternative means to watch media that was only legitimately available via a streaming service.
+
+            1.4.3.2.2.3.2. Con:
+            Consolidation has not increased access, as Disney has started retracting some content [198] to cut costs.
+
+            1.4.3.2.2.3.3. Con:
+            This still does not mean that content made by their defunct studio Disney Interactive Studios [199], such as Disney Infinity [200] and various games for movies, will ever return.
+
+        1.4.3.2.3. Pro:
+        Most popular game titles have been remastered or re-released [201] by creators for newer consoles.
+
+          1.4.3.2.3.1. Con:
+          Many of these remasters are only from major studio libraries, smaller and forgotten studios and their IPs have not exactly been able to get as far as testing the waters for remasters.
+
+          1.4.3.2.3.2. Con:
+          Famous nostalgaic franchises from the notorious publisher EA, such as Dungeon Keeper [202], SimCity [203], Ultima [204], and more have not seen even so much as a glance by their publisher in over a decade.
+
+            1.4.3.2.3.2.1. Pro:
+            Additionally, titles in series which still get attention from EA to this day, such as the Sid Meier games [205], Need for Speed [206], and Battlefield [207] have older titles pretty much blocked off from consumer purchase.
+
+            1.4.3.2.3.2.2. Pro:
+            Famous titles like Spore [208] and Darkspore [209] are legitimately unplayable without circumvention now due to DRM, however, the value is additionally diminished due to dependence on servers (some of which do not exist [210]) to facilitate these games.
+
+        1.4.3.2.4. Pro:
+        There has been a rise in the trend of filmmakers remastering or re-releasing older movies.
+
+          1.4.3.2.4.1. Pro:
+          Over the past few years, Disney has impressively produced 21 live-action [211] remakes of its classic films.
+
+            1.4.3.2.4.1.1. Con:
+            Many people dislike these remakes [212], reasons include oversaturation, hate for nostalgia bait, removal of iconic characters (such as Mushu from Mulan), and more.
+
+          1.4.3.2.4.2. Pro:
+          To mark its 25th anniversary, James Cameron's Titanic was re-released in 3D [213].
+
+            1.4.3.2.4.2.1. Con:
+            For many consumers, 3D effects in media can prove to hinder accessibility [214].
+
+          1.4.3.2.4.3. Con:
+          Only the most popular or critically acclaimed movies are likely to receive new releases or productions, thus access to many older titles remains limited.
+
+        1.4.3.2.5. Con:
+        Many remasters act as a new game entirely with its changes, thus still preventing individuals from experiencing the original game.
+
+          1.4.3.2.5.1. Pro:
+          Final Fantasy 7 Remake [215] has gameplay that is entirely different from its original title, among a drastic art style change as well.
+
+          1.4.3.2.5.2. Pro:
+          While Super Mario RPG has been announced to get a brand new remaster [216], there has been zero news on the original being offered on NSO.
+
+        1.4.3.2.6. Con:
+        Sega has mostly refrained from porting most of their library to other platforms, most notably titles on the Game Gear and Dreamcast.
+
+          1.4.3.2.6.1. Con:
+          Sega has been working on Dreamcast emulation on Switch recently. [217]
+
+            1.4.3.2.6.1.1. Con:
+            This may not mean that they will go beyond what is in the collection later on or even make this collection available on other platforms.
+
+      1.4.3.3. Pro:
+      Acquiring older titles for previous generations of PlayStation consoles can be challenging.
+
+        1.4.3.3.1. Pro:
+        Since the shutdown of the PSP store [218], acquiring titles for PSP consoles has become quite challenging.
+
+        1.4.3.3.2. Pro:
+        All non-PS4/5 titles can't physically be bought via retail now, forcing players to be under the whims of PS Now's [219] back-compatibility library or be lucky with a resaler.
+
+          1.4.3.3.2.1. Pro:
+          Sony has enforced restrictions [220] on the digital stores for PS Vita and PS3, complicating the acquisition of games for these consoles.
+
+            1.4.3.3.2.1.1. Pro:
+            Restrictions for the PSP are even worse, as it cannot reliably access the internet anymore, as it cannot support web3 standards.
+
+          1.4.3.3.2.2. Con:
+          The fact that Sony reversed its decision [221] to close the PS3 and PS Vita digital stores suggests its commitment to providing content as long as user demand exists.
+
+            1.4.3.3.2.2.1. Con:
+            PSP owners however must own an unhacked PS3 to be capable of buying digital copies of PSP games, and it is unknown how much of the PSP library can still be purchased digitally.
+
+            1.4.3.3.2.2.2. Con:
+            The reversal of a decision does not necessarily mean that the storefront can be maintained forever.
+
+              1.4.3.3.2.2.2.1. Pro:
+              Modern internet protocols cannot be supported by old enough tech. It would be logical that after a certain point in time that the PS3 would eventually be incapable of accessing the internet much like the PSP.
+
+            1.4.3.3.2.2.3. Con:
+            Even though these stores remain to be open, accessibility to these storefronts is worse [222], additionally, ways to purchase games are limited to preloading accounts externally [223].
+
+        1.4.3.3.3. Con:
+        PlayStation Plus Premium provides access to games from all generations [224] of PlayStation consoles.
+
+          1.4.3.3.3.1. Con:
+          This provides limited accessibility at best, as the user needs to be connected online and pay for the right subscription tier to play older games. This can be quite challenging if for example you own a PS2 game physically but want to play it on PS5.
+
+      1.4.3.4. Pro:
+      Fully legally obtaining ROMs for console emulators [225] such as Dolphin or PCSX2 is usually not possible despite that using console emulators on a PC is more sustainable than buying an additional video game console, a TV if one doesn't have such, and the physical games for it.
+
+        1.4.3.4.1. Pro:
+        This is especially true with DRM on the PS1 discs, which increase the difficulty of ripping ROMs from the disc due to the black coating underneath the disc.
+
+      1.4.3.5. Pro:
+      Large swaths of the Xbox/Xbox 360 library are not only inaccessible to purchase digitally on the current Xbox storefront [226], but also there are physicals that cannot be played via backwards compatibility [227], wherein only 36 original Xbox titles are legitimately playable/purchasable for backwards compatibility.
+
+        1.4.3.5.1. Pro:
+        -> See 1.4.2.1.1.7.
+
+        1.4.3.5.2. Pro:
+        The Xbox 360 Storefront is was shut down in July of 2024 [228], meaning an immense library of titles [229] under the "Xbox Live Arcade" library will vanish and be virtually unobtainable.
+
+          1.4.3.5.2.1. Pro:
+          Additionally, backwards compatibility has been halted [230], meaning while users may still be able to purchase certain games after the sunset via the Xbox One marketplace, titles such as Naughty Bear [231] and Jet Set Radio [232] will never be obtainable digitally.
+
+    1.4.4. Pro:
+    In a recent turn of events, companies have been delisting content to claim tax write-offs [233], thus literally forcing piracy to need to exist just to watch content that companies are legally required to not distribute.
+
+      1.4.4.1. Pro:
+      The popular Disney+ series Willow was delisted from its service, being cited for tax purposes [234], alongside many other shows and films on Disney+ and Hulu [235].
+
+      1.4.4.2. Pro:
+      WarnerDiscovery has been caught delisting plenty of content from their streaming service Max [236], most notably animation [237], even causing one of the cartoon creators to shout on social media to just pirate their show [238].
+
+        1.4.4.2.1. Pro:
+        Additionally, many projects that WarnerDiscovery was working on pre-merger have been canned [239], among them being Batgirl, which was nearly finished before its cancellation [240].
+
+          1.4.4.2.1.1. Pro:
+          Another such case was the hybrid live-action/animated film Coyote Vs. ACME, which has been indefinitely shelved despite being fully completed [241].
+
+    1.4.5. Pro:
+    Some digital content is prohibitively expensive, excluding less affluent individuals who should not be excluded from it.
+
+      1.4.5.1. Pro:
+      Accessing academic journals can be costly [242], creating a barrier for students.
+
+        1.4.5.1.1. Pro:
+        The lack of access to academic research hinders societal progress [243] and should not be restricted by paywalls.
+
+        1.4.5.1.2. Con:
+        Journal subscriptions are intended to be shared [244] among a large group of people within a university or library, resulting in minimal costs per person.
+
+      1.4.5.2. Pro:
+      With the increasing prevalence of recurring subscription models [245] for digital libraries, consumers face higher costs without viable alternatives.
+
+        1.4.5.2.1. Pro:
+        Users have to spend $49.99 a year to afford to play the N64 library on their switches now [246], which is not very cost effective seeing as many n64 games sold on the Wii U often went for around $10 [247].
+
+        1.4.5.2.2. Con:
+        Subscription-oriented models have enabled the bundling of otherwise expensive premium content [248] and created incentives for ongoing product improvement.
+
+          1.4.5.2.2.1. Con:
+          More often, when a product goes for a subscription model for access, it actually does not incentivize creating a better product, take for example Adobe [249].
+
+      1.4.5.3. Con:
+      With the rise in innovation and globalization, digital content is now more affordable than ever before.
+
+        1.4.5.3.1. Pro:
+        On average, the cost of consuming video games has significantly decreased [250] compared to the past.
+
+          1.4.5.3.1.1. Con:
+          The cost reduction may be true due to F2P (Free to Play) models becoming popularized by large publishers, however, F2P often will paywall more features.
+
+            1.4.5.3.1.1.1. Pro:
+            A horrendous model, pay to win (P2W) is built in such a way where users can pay to progress faster in a game than other users [251].
+
+            1.4.5.3.1.1.2. Pro:
+            While cosmetics may seem to not affect gameplay in the F2P space, users are often bullied over not paying for cosmetics [252].
+
+              1.4.5.3.1.1.2.1. Pro:
+              Additionally, there are numerous black markets surrounding cosmetics [253], notably Counter Strike [254] and Fortnite [255]. This shows signs for unhealthy obsessions for these products.
+
+              1.4.5.3.1.1.2.2. Pro:
+              Halo Infinite's cosmetic system faced heavy backlash from fans [256] over any visually appealing skins [257] requiring investing into the game to obtain, which is worsened when many of these good skins become permanently vaulted [258].
+
+        1.4.5.3.2. Pro:
+        Digital streaming is significantly cheaper than [259] traditional cable connections.
+
+          1.4.5.3.2.1. Con:
+          OTT streaming platforms have increased their prices [260], which is an ongoing trend.
+
+          1.4.5.3.2.2. Con:
+          There are far too many paid streaming services out there [261], so users are paying more to continue holding access to the same amount of content [262] due to having to pay for multiple streaming services [263]. [1] [264]
+
+        1.4.5.3.3. Con:
+        Over time, game prices are expected to rise as large firms go on acquisition sprees [265], attempting to bundle multiple titles together.
+
+        1.4.5.3.4. Con:
+        -> See 1.4.5.3.2.1.
+
+        1.4.5.3.5. Con:
+        -> See 1.2.1.1.1.2.2.2.3.
+
+      1.4.5.4. Pro:
+      Access can be more than just obtaining the media. Many individuals are incapable of affording the technology required to play hardware-intensive titles.
+
+      1.4.5.5. Pro:
+      -> See 1.2.1.1.1.5.
+
+    1.4.6. Pro:
+    Having more access to more cultural products could enable one to consume increasingly higher-quality content and/or content more relevant to one's personal interests and so on. Without such, one is limited to for example whatever cultural products are currently cheap.
+
+    1.4.7. Pro:
+    It is societally beneficial for piracy to enable people to decrease their expenditure and/or to have lesser disadvantages due to a smaller income, which many people across countries worldwide have. That allows people to prioritize and focus more on their work's meaning rather than what is financially most rewarded.
+
+      1.4.7.1. Pro:
+      A lot of quite meaningful and important work can be done only for low rewards or for no rewards as a volunteer, requiring or benefiting from expenses being relatively low.
+
+        1.4.7.1.1. Pro:
+        Large segments of science are done without high profits or even requiring expenditures for publication. Many studies declare they received no funding but still usually require thousand(s) of dollars [266] to have their paper published [267] in a reputable scientific journal.
+
+        1.4.7.1.2. Pro:
+        A lot of quite meaningful or critical work is done by volunteers without rewards such as editing Wikipedia (e.g. for summarized information on climate change or reviewing changes), writing open source software (e.g. GNU/Linux software & bug/feature reports), organizing free media (e.g. uploading & categorizing images on Wikimedia Commons), peer review [268], forum moderation [269], science communication, or participating on beneficial Q&A [270] websites [271] (e.g. solving software difficulties on StackExchange).
+
+    1.4.8. Pro:
+    -> See discussion #27658: Paywalls around academic publications slow scientific progress.
+
+    1.4.9. Pro:
+    For many people it is not reasonable or feasible to buy a book or study only to check a paragraph or so in regards to some specific content, such as is often needed when editing Wikipedia or when making artwork based on book contents. Often the document even turns out to be about something else and to not contain any useful relevant parts.
+
+      1.4.9.1. Pro:
+      When only looking for a source that supports an argument and the relevant parts of the text/data are paywalled, it may not be feasible for some to buy many or any entire studies and books just to be able to find out whether or not the source is relevant (often it isn't) and to use it to back an argument.
+
+        1.4.9.1.1. Pro:
+        This is especially visible within Kialo, wherein whole discussions could collapse due to article removals, paywalls, and more.
+
+      1.4.9.2. Pro:
+      One should not be required to have to buy an entire product test magazine when one only wants to e.g. retrieve the name of a food product that in a particular test did not contain toxic residues.
+
+    1.4.10. Pro:
+    As games become increasingly more digital, it has become almost a certainty that if a game is exclusive to a digital storefront, it will no-longer be legally accessible after the sunset of the digital store.
+
+      1.4.10.1. Pro:
+      -> See 1.4.3.5.2.
+
+      1.4.10.2. Pro:
+      The 3DS and Wii U eShops have been sunset since March of 2023 [272], meaning an immense library of titles beyond just these 2 consoles can never be purchased by consumers [273].
+
+        1.4.10.2.1. Con:
+        NSO offers access to many of the retro titles that were available for purchase on Wii U and 3DS.
+
+          1.4.10.2.1.1. Con:
+          This access is incredibly prohibitive; it costs $50 a year to play N64 and Sega Genesis titles [274], emulation remains to struggle [275], and most of the library are 1st-party releases, meaning amazing older 3rd-party games remain accessible only via illicit methods.
+
+          1.4.10.2.1.2. Con:
+          The Switch remains to not have support for NDS games, which were widely available for purchase on the Wii U pre-sunset.
+
+          1.4.10.2.1.3. Con:
+          NSO does not truly offer a way to own these games, it is just merely the equivalent of renting a product and paying to extend the rental period.
+
+      1.4.10.3. Pro:
+      While the PS3 and Vita storefronts narrowly avoided a shutdown [276], outdated servers and internet standards will eventually force these storefronts to become inaccessible.
+
+        1.4.10.3.1. Pro:
+        -> See 1.4.3.3.2.1.1.
+
+      1.4.10.4. Pro:
+      Epic Games has taken a massive dive in revenue with their storefront [277] [1] [278], meaning it may be a matter of time until whatever games that remain exclusive to the storefront will vanish.
+
+    1.4.11. Pro:
+    Piracy is a form of direct action towards a post-scarcity economy [279], a remix culture [280] and more free culture [281] where everybody has access to a lot or most cultural works and can freely use, get inspired by, and remix them. Since digital media can be copied without any loss, this potential for abundance should be used.
+
+      1.4.11.1. Pro:
+      This is most especially seen within meme culture [282] [1] [283], where a small slice of media is capable of being modified by anyone, and is shared by everyone. While copyright can be registered [284], it is often not acted upon.
+
+    1.4.12. Pro:
+    Piracy involves digitization, online accessibility, and digital distribution, all of which contribute to archiving, partly in organized well-findable manners, past and contemporary media, from old video games to the latest books. 'Archivists [285]' operate for instance large shadow libraries.
+
+      1.4.12.1. Pro:
+      This helps ensure media is and remains accessible. This means past works is much less likely to get lost as has happened many times throughout history until and throughout the digital era.
+
+      1.4.12.2. Pro:
+      The shadow library hub Anna's Archive [286] operated by 'AnnaArchivist [287]' is, as of 2023, humanity's largest library of books. Books in offline libraries can't be quickly and easily accessed and can perish as was the case with the library of Alexandria. Online centralized libraries face greater risks of data loss and contain much fewer books since they don't contain any newer pirated books.
+
+        1.4.12.2.1. Pro:
+        This is especially vital since companies can get away with revoking ebooks from honest users [288], meaning libraries worth of info can be ransacked [289] due to publishers wanting more money, or companies trimming the fat.
+
+    1.4.13. Con:
+    Pirated software often can't access Internet-based features such as the multiplayer mode of games. Thus, when software is pirated it can often limit rather than enhance access to content compared to if it was legally accessed.
+
+      1.4.13.1. Pro:
+      Often, there are server costs to companies for enabling people to use the online features of software.
+
+      1.4.13.2. Con:
+      In many cases, multiplayer features can be used nevertheless via VPN software like Tunngle [290]-alternatives [291] that don't use company-provided servers and can even be used for games where the multiplayer features have been disabled.
+
+        1.4.13.2.1. Con:
+        DRM may block access to unofficial/privately-hosted servers.
+
+      1.4.13.3. Con:
+      Despite this setback, pirated versions may find a way to circumvent this restriction later on, especially since software cracking sometimes is the only way to play MP games once more [292].
+
+    1.4.14. Pro:
+    -> See 1.2.1.4.1.
+
+  1.5. Pro:
+  Helps people access media they may not be able to afford.
+
+Sources:
+[1] https://www.wto.org/english/tratop_e/trips_e/intel1_e.htm
+[2] https://www.journals.uchicago.edu/doi/full/10.1086/674020
+[3] https://www.investopedia.com/terms/l/labor-theory-of-value.asp
+[4] https://en.wikipedia.org/wiki/Direct_action
+[5] https://guides.library.upenn.edu/copyright/international
+[6] https://www.newmediarights.org/business_models/artist/what_are_major_criticisms_copyright_laws_us
+[7] https://en.wikipedia.org/wiki/Copyright_Term_Extension_Act
+[8] https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory
+[9] https://artrepreneur.com/journal/copyright-duration-too-long/
+"Arthur Conan Doyle’s infamous character, Sherlock Holmes, was first put to paper in 1887, but since the last story was published in the 1930s, the Conan Doyle estate had managed to maintain copyright protection on the character for an extended period. So a character created 128 years ago, until recently, still required permission and hefty licensing fees for the usage.
+
+While some would say that Holmes is a valuable property and that value shouldn’t be taken away from the creator’s family, the same also holds true for any copyrighted works, including ones that few people would recognize today. Yet, we must still wait 100 years or more for some of them to be resurrected or used in some way to create a new work."
+[10] https://www.huffpost.com/entry/sherlock-holmes-public-domain-2023_n_63af2cf7e4b0d6724fbcb2b0
+[11] https://screenrant.com/sherlock-holmes-death-1893-great-hiatus-problems/
+[12] https://en.wikipedia.org/w/index.php?title=Climate_change_mitigation&oldid=1097842779#Fiction_and_culture
+[13] https://www.hp.com/us-en/shop/tech-takes/game-developers-vs-game-publishers
+[14] https://www.hp.com/us-en/shop/tech-takes/game-developers-vs-game-publishers
+"It’s not cheap to develop a video game. Developers, especially in the indie category, must work with other companies to put a game into your hands. This includes working with in-person retailers and online stores to ensure your product is visible to the gaming community.
+Developers don’t always have the resources to produce, deliver, and support a game all on their own servers. That’s why game publishers exist."
+[15] https://www.aljazeera.com/economy/2021/7/28/activision-blizzard-workers-walk-out-while-fans-call-for-boycott
+[16] https://www.statista.com/statistics/758917/reasons-illegal-file-sharing-services-download-stream-radio-music/
+[17] https://fossbytes.com/10-reasons-why-people-do-piracy-and-download-movies-shows-albums-software/
+"1. I don’t want to pay for it.
+Production houses and software companies charging money for their creation is the most common reason why people do piracy, and it fuels the biggest torrent websites in the world. People just want the movies and tv shows for free...
+
+2. I can’t afford it.
+Not all the online pirates out there are doing it just because they don’t want to pay money for the content they want to consume. Some of them may not be in the position to purchase it.
+
+A considerable example is of Adobe Photoshop, a name synonymous to photo editing, just like the iPod was for every music player in the past. Photoshop doesn’t come cheap, so, some people prefer obtaining it from elsewhere..."
+[18] https://en.wikipedia.org/wiki/Piracy_is_theft
+[19] #
+"such as policy-making, health literacy, education reform, climate change mitigation, ecosystem degradation, animal suffering, human conflict mitigation, regulation of chemicals, air pollution mitigation, hunger, economic transformation, solving open tasks in open source projects, meaningful educational journalism, and so on"
+[20] https://agoodmovietowatch.com/the-best-streaming-services-that-still-offer-free-trial/
+[21] https://www.cmu.edu/entertainment-analytics/documents/impact-of-piracy-on-sales-and-creativity/competing-with-free.pdf
+"Likewise, our finding that the presence of pirated content does not cannibalize sales for the movies in our sample suggests that if free and paid products appeal to separate customer segments, the presence of free products need not harm paid sales."
+[22] https://www.inverse.com/article/11990-it-turns-out-piracy-is-cannibalizing-ticket-sales-after-all
+"The study found that films from 2006 and 2008 could have made 15 percent more in theaters if it weren’t for piracy, while films from 2011 and 2013 could have made an extra 14 percent."
+[23] https://www.looper.com/189201/why-are-movie-tickets-so-expensive/
+[24] https://www.rd.com/article/movie-tickets-expensive/
+[25] https://deadline.com/2016/03/hollywood-studios-too-many-big-budget-films-hurt-profits-1201714566/
+[26] https://www.wired.com/2013/07/summer-movies-too-many/
+"Looking at the box office to date for 2013, it's clear that the movies that are successful are pretty damn successful, nonetheless. As a moviegoer, however, this summer has felt particularly overwhelming, unforgiving and exhausting, as well as unsupportive to features that could, otherwise, have found a more appreciative audience and greater success. If the trend continues in future years, the summer could end being a space reserved solely for mammoth movies and small upstarts that can easily make their money back in the three-week window they have in theaters, with mid-list movies looking for homes elsewhere."
+[27] https://www.cnn.com/2022/02/06/entertainment/movie-runtimes-longer-mcu-batman-oscar-bait-cec/index.html
+[28] https://www.inverse.com/article/11990-it-turns-out-piracy-is-cannibalizing-ticket-sales-after-all
+"While piracy does boost a film’s profile through word of mouth..."
+[29] https://game-enthusiast.com/2020/01/15/embracing-piracy-can-benefit-a-game-developer/
+[30] https://kotaku.com/what-happened-after-three-developers-pirated-their-own-1819695100
+[31] https://www.pcgamer.com/developers-tell-people-to-pirate-their-games-instead-of-using-g2a/
+[32] https://www.vice.com/en/article/xgzq9q/pirated-and-illegal-video-games-helped-india-market-grow
+[33] https://economictimes.indiatimes.com/between-the-lines-in-support-of-piracy/articleshow/8067307.cms
+[34] https://www.latimes.com/archives/la-xpm-2006-apr-09-fi-micropiracy9-story.html
+"The proliferation of pirated copies nevertheless establishes Microsoft products -- particularly Windows and Office -- as the software standard. As economies mature and flourish and people and companies begin buying legitimate versions, they usually buy Microsoft because most others already use it. It’s called the network effect."
+[35] http://qed.econ.queensu.ca/working_papers/papers/qed_wp_1354.pdf
+[36] https://www.gamesradar.com/gabe-newell-piracy-issue-service-not-price/
+[37] https://www.imdb.com/name/nm1674047/bio/
+[38] https://www.forbes.com/sites/nelsongranados/2016/02/01/how-online-piracy-hurts-emerging-artists/?sh=15f15c8f7774
+"Hollywood studios have the financial backing to track illegal downloads and streams, and with those numbers I have estimated losses in the hundreds of millions of dollars. But the less documented damage extends far beyond the "red carpet", to emerging artists, especially those who are on the verge of making it.
+
+Keith Kupferschmid, CEO of the Copyright Alliance, states: “Piracy arguably hurts independent creators who are struggling to make it – including photographers, film producers, musicians, and app developers – more than it harms established artists. Independent creators are striving to earn a livelihood and make a career. When they are pirated they lose essential income, they lose confidence, and the lost income prevents them from re-investing in their creative work.”"
+[39] https://www.washingtonpost.com/news/the-switch/wp/2013/08/09/game-of-thrones-exec-says-piracy-is-better-than-an-emmy-he-has-a-point/?utm_term=.826c58f830a9
+[40] https://www.washingtonpost.com/news/morning-mix/wp/2017/09/08/game-of-thrones-was-pirated-more-than-a-billion-times-far-more-than-it-was-watched-legally/
+[41] https://www.vox.com/2015/4/8/11561242/guy-who-complained-about-hbo-helps-sell-hbo-now-with-help-from-the
+[42] https://www.theglobalipcenter.com/report/digital-video-piracy/
+[43] https://www.cmu.edu/entertainment-analytics/documents/impact-of-piracy-on-sales-and-creativity/piracy-and-copyright-enforcement-mechanisms1.pdf
+[44] https://torrentfreak.com/us-government-told-piracy-losses-are-exaggerated-100616/
+[45] https://dot.la/movie-piracy-studios-2645859218.html
+[46] https://www.g2.com/articles/digital-rights-management-drm
+"Digital rights management limits the use of digital assets that are protected by copyrights. DRM tools safeguard the rights of copyright holders and stop unlawful distribution or modification."
+[47] https://www.bbc.com/news/technology-48511006
+[48] https://cs-agents.com/blog/steam/
+[49] https://www.g2.com/articles/digital-rights-management-drm
+"Despite having lawfully purchased the content, it forbids consumers from doing whatever they want with it. Consumers may experience a number of drawbacks, including not being able to copy content for backup purposes or not being able to access the product on certain devices."
+[50] https://www.g2.com/articles/digital-rights-management-drm
+"DRM’s primary goal is to prevent piracy, but piracy networks sail smoothly from even one unlocked copy."
+[51] https://en.wikipedia.org/wiki/Always-on_DRM
+[52] https://www.digitalcitizen.life/intel-core-i9-13900k/
+[53] https://www.statista.com/statistics/267474/average-life-of-pc-and-tablets/
+[54] https://technical.city/en/hardware-survey
+[55] https://technical.city/en/cpu/Core-i3-1115G4#general-info
+[56] https://technical.city/en/hardware-survey
+[57] https://technical.city/en/video/Radeon-RX-580#gaming
+[58] https://www.aroged.com/2023/02/25/denuvo-in-hogwarts-legacy-still-does-not-affect-performance/
+"Re-testing showed that the frame rate in the hacked version of Hogwarts Legacy remained at about the same level as the version with the current Denuvo system. As YouTuber KyoKat, who conducted the tests, explains, during the first benchmarks, the influence of the Steam overlay was not taken into account.
+
+According to additional tests, the frame rate in the original Hogwarts Legacy and the hacked version is more or less equal if the overlay is disabled in the game. With the overlay enabled, the licensed version is slower."
+[59] https://www.gamesindustry.biz/were-not-always-online-games-shouldnt-be-either
+"Now EA has stepped up to implement similar ideas in the new Sim City, in the process fomenting a backlash that has almost entirely eclipsed years of superb build-up and excitement around the resurrection of this beloved franchise."
+[60] https://cardozoaelj.com/2021/09/27/always-online-drm-and-video-games/
+"A notorious example is Blizzard’s Diablo III, an action RPG which offers single and multiplayer gameplay. Upon its release in 2012, Blizzard set the video game community aflame when it botched the launch of Diablo III due to its overloaded servers preventing users from connecting and accessing the game. Diablo III’s always-on DRM continues to inconvenience players today—players who frequently encounter in-game lag or end up completely disconnected from the game if their internet connection is weak or if the company’s servers are experiencing any issues."
+[61] https://gamingbolt.com/far-cry-5-will-use-denuvo-on-pc
+[62] https://www.extremetech.com/gaming/282924-denuvo-really-does-cripple-pc-gaming-performance
+[63] https://www.trustedreviews.com/news/assassins-creed-origins-drm-3319485
+"Ubisoft has yet to release any statement on the reported performance issues on the PC version of Origins, but the problem would appear to lie with poor implementation of anti-piracy DRM.
+
+Origins applies two DRM tools, Denuvo and VMProtect on top of it, with the latter running code in a virtual machine environment on a user’s PC, according to game cracker Voksi.
+
+“Basically, Ubisoft have implemented VMProtect on top of Denuvo, tanking the game’s performance by 30-40%, demanding that people have a more expensive CPU to play the game properly, only because of the DRM. It’s anti-consumer and a disgusting move,” he told TorrentFreak."
+[64] https://www.theverge.com/2023/5/25/23736811/hp-plus-printer-ink-drm-firmware-update-cant-cancel
+[65] https://www.youtube.com/watch?v=XEKPUARYckc
+[66] https://in.ign.com/midnight-club-ii/193566/news/rockstar-games-is-apparently-selling-cracked-versions-of-its-own-games-on-steam#:~:text=Rockstar%20Games%20has%20been%20caught%20selling%20cracked%20versions,allowing%20for%20the%20illegal%20distribution%20of%20a%20game.
+[67] https://www.pcworld.com/article/444770/gamespy-is-shutting-down-but-it-doesnt-matter-if-youre-proactive.html
+[68] https://www.ifixit.com/News/42453/five-weird-ways-old-games-tried-to-prevent-copying
+[69] https://kotaku.com/why-ubisoft-is-obsessed-with-games-as-a-service-1822938255
+"Ubisoft’s strategy for the past two to three years has been simple: Release fewer games, but stick with them longer, hooking players for months if not years after launch. From Ghost Recon Wildlands to Assassin’s Creed Origins, Ubisoft’s whole lineup is full of these service games, designed to be supported with a regular stream of updates and downloadable content."
+[70] https://en.wikipedia.org/wiki/Digital_rights_management#Opposition
+[71] https://www.defectivebydesign.org/
+[72] https://www.g2.com/articles/digital-rights-management-drm
+"DRM technologies that require online registration enable businesses to monitor users’ purchases, invading their privacy."
+[73] https://www.electronicdesign.com/content/article/21802339/why-drm-is-bad-very-bad
+[74] https://en.wikipedia.org/wiki/Always-on_DRM
+[75] https://www.wikiwand.com/en/Always-on_DRM
+[76] https://www.makeuseof.com/why-we-need-always-on-drm/
+"A big problem with always-on DRM (and standard DRM) in video games is that you don't own what you're playing. And, with always-on DRM, each time you play, it's with a spotlight on you that's constantly verifying you, which can feel intrusive and unnecessary.
+
+While most people have a constant internet connection, there's always going to be power cuts, network shortages, and other internet issues that'll frustrate you as you play a game with always-on DRM. And, that's not mentioning the server being down from time to time, and errors that can cause the server to revoke your license, although you're legally playing the game and have an internet connection.
+
+Always-on DRM is especially egregious in offline single-player games. Yes, these games might receive a lot of updates and DLC, which you need to be online to get. But, it doesn't stop us from asking, 'why do I need an active internet connection when I'm playing a single-player game with no online component?'."
+[77] https://www.nytimes.com/2021/05/17/business/infrastructure-rural-broadband.html
+[78] https://www.pcgamingwiki.com/wiki/List_of_games_using_Always_Online_DRM
+[79] https://gamerant.com/10-ways-steam-changed-pc-gaming-last-decade/?newsletter_popup=1#emphasizing-community
+"Love it or hate it, few PC gamers can deny that Valve's Steam platform has done a ton of good for the community. They've introduced a ton of new, innovative features over the past ten years, and, while it may not be immediately apparent, the service's contributions to gaming over the past decade are remarkable."
+[80] https://gamerant.com/10-ways-steam-changed-pc-gaming-last-decade/?newsletter_popup=1#emphasizing-community
+"In 2010, the gaming community was totally different: conversation surrounding games was mostly relegated to obscure forums, YouTube was little more than a collection of Call of Duty commentary videos, and comparatively few internet users had connections capable of playing online games reliably. As such, the concept of a gaming community had yet to truly take off.
+
+Steam, believe it or not, played a major role in that. Rather than acting as a simple online retailer, Steam provided users with a space to talk about, stream, play, and celebrate games. Other outlets may have been more influential, but Steam's contribution to the gaming world in the past decade shouldn't go unrecognized."
+[81] https://www.g2.com/articles/digital-rights-management-drm
+"By the 2010s, digital rights management became a priority rather than an afterthought as governments implemented new regulations and leadership teams investigated new methodologies for protecting their companies' work."
+[82] https://www.gamesindustry.biz/were-not-always-online-games-shouldnt-be-either
+"In games, a handful of "tough" DRM concepts have flared up briefly before being extinguished - either the technology didn't actually work, rendering it pointless, or the restrictions it imposed on legitimate consumers were so onerous that DRM actually ended up damaging the commercial potential of the game and its sequels. Again, credit where it's due - even those in the games industry who are most ideologically inclined towards DRM based solutions to piracy have generally been quick to accept facts ("this isn't working" or "this is screwing over our paying customers") and back down in such cases."
+[83] https://kitaboo.com/digital-rights-management-latest-trends/
+[84] https://www.defectivebydesign.org/so_youve_got_some_questions_do_you#:~:text=DRM%20only%20restricts%20and%20punishes%20those%20who%20have,to%20lock%20in%20their%20customers%20to%20their%20platform.
+[85] https://nerdist.com/article/playstation-store-will-delete-users-purchased-discovery-tv-shows-with-no-refunds/#:~:text=Playstation%2FSony%20notes%2C%20%E2%80%9CAs%20of%2031%20December%202023%2C%20due,content%20will%20be%20removed%20from%20your%20video%20library.%E2%80%9D
+[86] https://www.ign.com/articles/sony-pulls-discovery-videos-playstation-users-already-own-sparking-concern-over-our-digital-future
+[87] https://www.nytimes.com/2023/12/06/technology/sony-playstation-discovery-shows-removal.html
+[88] https://www.youtube.com/watch?v=6bpzyz5kf_A
+[89] https://www.welivesecurity.com/2022/07/12/play-it-safe-5-reasons-not-download-pirated-games/
+"There may be bugs or glitches that severely impair its performance. It might be incomplete. Or the game may simply stop working after a while, if its developers run continuous software registration checks. In other situations there may be compatibility issues. For example, if users try to add pirated software to their Steam library they will be identified as non-Steam games, and won’t be able to access the full functionality of the platform."
+[90] https://www.welivesecurity.com/2022/07/12/play-it-safe-5-reasons-not-download-pirated-games/
+"There’s also a chance that the legitimate developer may be able to track pirated software back to specific devices and PCs and partially or permanently blacklist linked accounts. This is a particular risk on gaming console platforms like Xbox, where providers have been extremely proactive with such efforts in the past."
+[91] https://help.steampowered.com/en/faqs/view/46DB-4CEC-F7E9-49E5
+[92] https://minecraft-servers.gg/cracked-servers
+[93] https://gmodcrackedservers.blogspot.com/
+[94] https://www.redpoints.com/blog/what-is-game-cracking/
+[95] https://karnavpopat.medium.com/the-scene-the-pirates-and-the-empress-2132713836ca
+"But as it turned out, Fairlight was just the first of many. By the mid-90s, they’d been driven out of the cracking scene-proper by increasing competition and had instead turned into a demoscene group, creating various pieces of art and music that the vintage cracking scene was famous for. They continue to exist in this niche even today, under the leadership of the now-veteran Bacchus."
+[96] https://karnavpopat.medium.com/the-scene-the-pirates-and-the-empress-2132713836ca
+"Like the tech industry, though, the Scene is ever-shifting and ever-dominated, by one group or the other. This ties in fundamentally with its very ethos, its motivation, the reason for its existence. The Scene is not a group of pirates. It’s not even a group of crackers. It’s more like… a bunch of bored, talented people, trying to have fun. It’s hard to explain, especially when the concept of warez scenes has forever been linked to piracy and especially game piracy, but the Scene doesn’t really care about pirating at all; in truth, the piracy is just incidental to their real purpose.
+
+The fact is, to the members of this shadowy Scene, it’s all a game. They choose fanciful names and tags because they can, and it’s fun to have cool names. They crack games and rip films, because they can, and because everyone else can’t. The real purpose of the Scene isn’t to pirate, it’s to prove you’re the best, to write your name in internet history."
+[97] https://karnavpopat.medium.com/the-scene-the-pirates-and-the-empress-2132713836ca
+"The members of the Scene are not exactly career intellectual-property-violators. Most have real jobs, careers, families, usually semi-important positions in the tech world. The cracking is just a side-project; they’re hobbyists, using the internet for fun and competition in the same way a DOTA or Fortnite player would."
+[98] https://www.reddit.com/r/Games/comments/i549li/compilation_of_the_best_rom_hacks_from_various/
+[99] https://insider-gaming.com/rockstar-games-caught-selling-cracked-versions-of-its-own-games-again/
+[100] https://cardozoaelj.com/2021/09/27/always-online-drm-and-video-games/
+"Though this is less intrusive than requiring users to stay connected in order to play the game, the closing of the game’s servers has left players unable to proceed past Act I of the game and unable to access any downloadable content. Shortly after shutting down these services, Ubisoft also pulled the game from Steam and left thousands of players—from those who owned an existing copy to those who recently purchased the game—unable to access the game, unless they applied an “unofficial workaround” to play past a certain point in the game."
+[101] https://osgamers.com/frequently-asked-questions/what-happens-when-a-game-server-shuts-down
+[102] https://toontown.fandom.com/wiki/Closure_of_Toontown_Online
+[103] https://www.destructoid.com/company-of-heroes-servers-close-may-7-in-favor-of-steam/
+[104] https://www.gamerbraves.com/why-are-so-many-live-service-games-shutting-down/
+"With less income overall, many companies are being forced to tighten their belts when it comes to budgets. This leaves lives services pretty vulnerable since unlike single-player games they continuously require funding to keep their servers running and new content being made. As such, closing down a live service to shave away the costs are a possible option that many companies may be resorting to."
+[105] https://www.g2.com/categories/digital-rights-management-drm
+[106] https://en.wikipedia.org/wiki/Project_M
+[107] https://www.polygon.com/2017/12/28/16823744/super-smash-bros-wii-u-mod-melee-hd-4xm-beta-download
+[108] https://techcrunch.com/2022/07/27/protestware-code-sabotage/
+[109] https://venturebeat.com/business/take-this-game-developers-face-serious-mental-health-challenges/
+[110] https://gamedevinsider.com/what-is-crunch-culture-how-bad-is-it-really/
+[111] https://www.fbi.gov/news/stories/pirated-software-may-contain-malware1
+[112] https://www.tutorialspoint.com/what-are-the-risks-of-using-pirated-games-and-software
+"According to research, 34% of pirated software downloaded through P2P was infected with malware, which infects a computer once it is downloaded."
+[113] https://www.checkpoint.com/cyber-hub/threat-prevention/ransomware/
+[114] https://www.theverge.com/2022/6/16/23170743/microsoft-defender-ios-android-mac-windows-app-dashboard-microsoft-365
+[115] https://www.eff.org/deeplinks/2020/01/new-report-exposes-adtech-invading-our-privacy
+[116] https://nordvpn.com/blog/worst-privacy-apps/#:~:text=The%205%20worst%20apps%20for%20your%20privacy%201,5%205.%20The%20next%20app%20you%20download%20
+[117] https://www.tutorialspoint.com/what-are-the-risks-of-using-pirated-games-and-software
+"You may discover that the pirated software is incompatible with your device. Because the applications are cracked copies of the originals, this is the case. If they function, these software tools are likely to change the accuracy of your results. Because some organizations verify the registration of their software, it's conceivable that the application may run for a while and then fail."
+[118] https://www.makeuseof.com/tag/reasons-start-using-virtual-machine/
+"Note: this seems not viable for graphics-intensive games due to performance issues. Quote:
+
+4. Handle Potential Malware Safely
+
+As we've seen, one of the major benefits of a virtual machine is its isolation from your main system. This means you can take security risks that you would normally avoid.
+
+For instance, say you want to download a program but are not sure if the site it came from is legitimate. Or maybe you want to put your antivirus to the test without risking an infection getting through."
+[119] https://siulaw.typepad.com/international_ip_policy/2009/11/the-effect-of-piracy-in-the-developing-world.html
+"By not enforcing it they accept the infringing conduct, and, because of this acceptance, it is allowed to flourish."
+[120] https://osgamers.com/frequently-asked-questions/does-anyone-get-caught-pirating
+"ISPs and copyright trolls are constantly monitoring P2P networks like Bittorrent and uTorrent to identify who is downloading and sharing copyrighted files. If you live in the US, UK, Australia, or Europe and you torrent these files without using a private and secure VPN, it's quite possible you will get caught."
+[121] https://www.justia.com/entertainment-law/piracy-in-the-entertainment-industry/
+"Maximum penalties for misdemeanor copyright infringement are one year in prison and a $100,000 fine."
+[122] https://legal.thomsonreuters.com/blog/copyright-litigation-101/
+[123] https://www.cnbc.com/2022/03/20/how-much-money-different-age-groups-lose-to-online-scammers.html
+"In general, the older the victims, the more money they lost. Those in their 30s lost an average of $5,570 each in 2020, while those in their 40s lost $7,832.
+
+On average, the oldest Americans lost the most money to online fraud. Roughly 105,000 individuals 60 and older reported a combined $966 million in losses, averaging more than $9,100 per person. But it was those in their 50s who had the highest losses, with an average of $9,864 each."
+[124] https://www.independent.co.uk/tech/uk-pirates-will-get-four-warning-letters-a-year-9618818.html
+[125] https://www.techradar.com/news/piracy-sites-are-bombarding-users-with-malicious-ads-to-download-actual-malware
+[126] https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-payments-in-africa
+"...cash is still king in Africa..."
+[127] https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-payments-in-africa
+"...on average, only 5 to 7 percent of all payment transactions in Africa were made via electronic or digital channels..."
+[128] https://www.worldbank.org/en/news/press-release/2022/06/29/covid-19-drives-global-surge-in-use-of-digital-payments
+"About 36% of adults in developing economies now receive a wage or government payment, a payment for the sale of agricultural products, or a domestic remittance payment into an account. The data suggests that receiving a payment into an account instead of cash can kickstart people’s use of the formal financial system – when people receive digital payments, 83% used their accounts to also make digital payments. Almost two-thirds used their account for cash management, while about 40% used it to save – further growing the financial ecosystem."
+[129] https://www.worldbank.org/en/news/press-release/2022/06/29/covid-19-drives-global-surge-in-use-of-digital-payments
+"As of 2021, 76% of adults globally now have an account at a bank, other financial institution, or with a mobile money provider, up from 68% in 2017 and 51% in 2011."
+[130] https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-payments-in-africa
+"However, this growth is likely to be uneven across the continent and will depend on infrastructure readiness, e-commerce penetration, mobile-money penetration, and regulation, among other factors, in each market. Some countries—notably Egypt, Ghana, Kenya, Nigeria, and South Africa—have managed the transition to digital faster than others and either have or are rapidly developing the appropriate infrastructure and relevant policy frameworks to deliver a sophisticated electronic-payments system."
+[131] https://gameworldobserver.com/2023/08/16/steam-minimum-price-new-thresholds-equivalent-to-0-99-usd
+[132] https://www.gamesindustry.biz/valve-dropping-turkish-and-argentinian-currencies-on-steam#:~:text=Valve%20is%20changing%20the%20currency%20used%20for%20sales,and%20MENA-USD%20%28including%20Turkey%29%2C%20Valve%20announced%20on%20Steamworks.
+[133] https://www.imf.org/en/Publications/fandd/issues/2022/09/Digital-Journeys-Africa-freeing-foreign-exchange-wellisz
+[134] https://www.statista.com/statistics/618115/number-of-visa-credit-cards-worldwide-by-region/
+"Nearly one out of three of all Visa credit cards issued worldwide were found within the United States, as of the fourth quarter of 2020. The value inside the U.S. has remained constant over the past few years."
+[135] https://www.valuepenguin.com/where-visa-mastercard-american-express-discover-accepted
+"Visa and Mastercard are by far the most widely accepted cards..."
+[136] https://marketfinder.thinkwithgoogle.com/intl/en/guide/payments-in-africa
+"At $8.97, cross-border payments within sub-Saharan Africa have the most expensive remittance structure, too."
+[137] https://www.imf.org/en/Publications/fandd/issues/2022/09/Digital-Journeys-Africa-freeing-foreign-exchange-welliszhttps://www.imf.org/en/Publications/fandd/issues/2022/09/Digital-Journeys-Africa-freeing-foreign-exchange-wellisz
+"Working in tandem with the agreement will be the Pan African Payment and Settlement System (PAPSS), a project of the AfCFTA secretariat and Cairo-based Afreximbank, which specializes in trade finance. The system aims to link African central banks, commercial banks, and fintechs into a network that would enable quick and inexpensive transactions among any of the continent’s 42 currencies."
+[138] https://www.keengamer.com/articles/features/opinion-pieces/why-physical-games-are-still-the-future-of-gaming/
+[139] https://www.ebay.com/
+[140] https://www.goodhousekeeping.com/uk/consumer-advice/technology/a566875/how-to-stay-safe-when-buying-or-selling-on-ebay/
+[141] https://www.keengamer.com/articles/features/opinion-pieces/why-physical-games-are-still-the-future-of-gaming/
+"However, that’s the thing that makes physical games so great—the ability to share games with your friends. You know, sharing is caring. Thus, you and your friends can both save money. Let’s face it, games are expensive, and it helps to have a friend you can trust in borrowing games."
+[142] https://www.denofgeek.com/games/retro-games-prices-market-bubble-explained-reasons/?utm_source=emailshare&utm_medium=article&utm_campaign=articleshare
+"This kind of goes without saying, but game publishers aren’t producing retro games anymore. The number of old game cartridges and discs out there will never increase. That produces a natural scarcity that, in many cases, drives up prices over a long enough period of time. Furthermore, physical media has a tendency to degrade. For instance, the screens of Game Boys fade and blur over time. Add in the sad fact of failing capacitors, and the number of properly working Game Boys decreases every year."
+[143] https://screenrant.com/retro-games-expensive-prices-auctions-collectors-market-speculation/
+"Part of the answer is that people have begun to view them as investments. The two aforementioned copies of Super Mario 64 were not sold in the traditional way, but rather sold as shares, making it easier for people to hop in and invest. Similar to the Antstream Arcade subscription, which makes retro arcade games more accessible by providing them as a service for a monthly subscription, this method of selling classic games provides an easy and modern solution for people to get in on the market, giving those who invested the opportunity to walk away with massive earnings, making it a lucrative investment. In a traditional auction, copies of the game just in the past few years were selling in the $100,000 range, and now due to changing the way it is sold, it can be worth so much more."
+[144] https://www.keengamer.com/articles/features/opinion-pieces/why-physical-games-are-still-the-future-of-gaming/
+"The resale is still present. Not only that, but you have more options than you think."
+[145] https://www.gamestop.com/video-games/more-gaming/nintendo-3ds/games/products/miitopia/10147392.html?utm_source=rakutenls&utm_medium=affiliate&utm_content=Bing+Rebates+-+Core&utm_campaign=10&utm_kxconfid=tebx5rmj3&cid=afl_10000087&affID=77777&sourceID=msYS1Nvjv4c-MmUOlX83JWDFEaf6rMTGLg
+[146] https://www.bing.com/aclk?ld=e8YQVCcFzzHL0_6lwEjIsdLjVUCUyTBWx9n7NC75AqiOJdGnKBNIwt80ps6CQ_dAu-OAvQyCO3Ap-fp5K22y0xUMAB7W_wJqc0x6BBmAs48NVNBQCT5mhGTiymqzZbPeEcg6utp4D2_9nQZK3HbuJNuJ2M6aHG3gDWA2ePAV5vQWqd-gnKMN6dfCh-_35EZoGF1wwgEQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuZWJheS5jb20lMmZpdG0lMmYzODIxODI1NjA0MDUlM2ZjaG4lM2RwcyUyNm5vcm92ZXIlM2QxJTI2bWtldnQlM2QxJTI2bWtyaWQlM2Q3MTEtMjEzNzI3LTEzMDc4LTAlMjZta2NpZCUzZDIlMjZpdGVtaWQlM2QzODIxODI1NjA0MDUlMjZ0YXJnZXRpZCUzZDQ1ODA2MzQxNzA1ODc0OTAlMjZkZXZpY2UlM2RjJTI2bWt0eXBlJTNkJTI2Z29vZ2xlbG9jJTNkJTI2cG9pJTNkJTI2Y2FtcGFpZ25pZCUzZDQxMDQ5MDEwNyUyNm1rZ3JvdXBpZCUzZDEyMzI1NTI3NjE0MTg3NDMlMjZybHNhdGFyZ2V0JTNkcGxhLTQ1ODA2MzQxNzA1ODc0OTAlMjZhYmNJZCUzZDkzMDA0OTElMjZtZXJjaGFudGlkJTNkNTEyOTElMjZtc2Nsa2lkJTNkZmEwZDEzODBjOWQyMTM2MDRjMTM3MzIwZmVhZmM1NjY&rlid=fa0d1380c9d213604c137320feafc566&ntb=1
+[147] https://gamefaqs.gamespot.com/boards/217-pokemon/71085862
+[148] https://forums.digitalspy.com/discussion/1701448/whats-the-lifespan-of-a-playstation-xbox-360-disc#:~:text=Average%20life%20spans%20range%20from,30%20to%20100%20years%20for%20DVD
+[149] https://www.remodelormove.com/why-is-my-xbox-one-scratching-discs/
+[150] https://www.nintendolife.com/news/2021/05/psa_yes_your_ds_and_3ds_cartridges_will_eventually_deteriorate_but_dont_panic
+"every time you save and load a DS / 3DS game you take a tiny amount off its life. Major players in the space continue to develop and enhance the number of 'cycles' before their memory degrades, and this includes progress from Macronix. How long, though? Only time will ultimately tell, and guesswork based on cycle-data can give you estimates from 20-50 years, potentially longer. But the key point is that it is a lifecycle; just like retro game media, it'll eventually stop working."
+[151] https://retrocomputing.stackexchange.com/a/6156
+[152] https://www.dkoldies.com/blog/-complete-list-of-nintendo-nes-games-with-save-batteries/
+[153] https://www.dkoldies.com/blog/complete-list-of-snes-games-with-save-batteries/
+[154] https://www.usatoday.com/story/tech/2020/11/14/xbox-and-playstation-microsoft-and-sonys-history-video-games/6233775002/
+[155] https://www.digitaltrends.com/gaming/xbox-leak-biggest-reveals/
+[156] https://www.engadget.com/xbox-series-x-games-playable-offline-093952400.html
+[157] https://www.windowscentral.com/halo-xbox-360-servers-have-been-shut-down
+[158] https://www.pcgamer.com/mmo-graveyard/
+[159] https://www.ign.com/articles/nintendo-3ds-wii-eshop-discontinued-date
+[160] https://pokemondb.net/evolution/trade
+[161] https://arstechnica.com/gaming/2022/02/fewer-and-fewer-console-games-are-seeing-a-physical-release/
+[162] https://www.techradar.com/news/halo-infinites-physical-disc-doesnt-contain-the-full-game-whats-going-on
+[163] https://gbatemp.net/threads/full-games-not-on-disc-anymore-rant.526196/
+[164] https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+[165] https://gamerant.com/gamestop-stores-ireland-shut-down-possible/
+[166] https://piunikaweb.com/2023/01/20/is-gamestop-shutting-down-in-2023-heres-what-we-know-so-far/
+"...it's important to note that the company has not officially announced any plans to shut down."
+[167] https://www.reuters.com/markets/us/amazon-opens-first-physical-fashion-retail-store-2022-05-25/
+[168] https://journalistsresource.org/media/academic-research-free-journalists/
+"Public libraries often subscribe to academic journals and anyone with a library card can read them. The good news for busy journalists is some libraries allow their users to access online databases of peer-reviewed research from any location. Ask a research librarian for help tracking down research on narrow or specialized topics."
+[169] https://www.makeuseof.com/how-to-get-free-movies-music-from-libraries/
+[170] https://www.theguardian.com/commentisfree/2016/dec/22/libraries-dying-books-internet
+[171] https://librarymap.ifla.org/
+[172] https://gamerant.com/mother-3-western-localization-sales-adult-themes/
+[173] https://developer.ebay.com/api-docs/static/gs_understand-ebay-marketplaces.html
+[174] https://www.ebay.com/itm/124674398230?hash=item1d072c5816:g:Z10AAOSwpe9gcMr7
+[175] https://www.investopedia.com/ask/answers/033115/how-does-law-supply-and-demand-affect-prices.asp
+"It's a fundamental economic principle that when supply exceeds demand for a good or service, prices fall. When demand exceeds supply, prices tend to rise."
+[176] https://www.npr.org/2017/12/25/572883081/retro-games-and-consoles-are-the-latest-craze-in-the-gamer-world
+[177] https://www.engadget.com/nintendos-eshop-closures-are-putting-generations-of-games-out-of-reach-140052823.html
+[178] https://store.steampowered.com/app/1967430/Ghost_Trick_Phantom_Detective/
+[179] https://www.polygon.com/22937165/nintendo-wii-u-3ds-eshop-closing-date-virtual-console
+[180] https://www.nintendo.com/switch/online/
+[181] https://www.techtimes.com/articles/292292/20230606/nintendo-switch-online-drops-new-snes-nes-game-boy-games%E2%80%94what.htm
+[182] https://www.gamerbraves.com/video-game-remakes-remasters-rereleases-whats-the-difference/
+[183] https://www.thegamer.com/super-mario-3d-all-stars-biggest-fixes-needed/
+[184] https://www.pcgamer.com/people-are-really-pissed-at-final-fantasy-pixel-remasters-ugly-fonts/
+[185] https://cdn.fanbyte.com/wp-content/uploads/2021/06/final_fantasy_pixel_remaster_series_comparison-with-pc1-1024x1024.png?x63990
+[186] https://store.steampowered.com/bundle/21478/FINAL_FANTASY_IVI_Bundle/
+[187] https://store.steampowered.com/bundle/21478/FINAL_FANTASY_IVI_Bundle/
+[188] https://gamerant.com/remakes-reviewed-better-than-original-game-metacritic/
+[189] https://www.wipo.int/about-ip/en/
+[190] https://electronics.howstuffworks.com/greatest-video-game-companies-that-no-longer-exist.htm
+[191] https://en.wikipedia.org/wiki/Arena:_Maze_of_Death
+[192] https://sega.fandom.com/wiki/Game_Gear
+[193] http://gdri.smspower.org/wiki/index.php/Eden_Entertainment_Software
+[194] https://xboxera.com/2022/02/04/where-in-the-world-is-radical-entertainment/
+[195] https://www.vox.com/culture/2019/3/20/18273477/disney-fox-merger-deal-details-marvel-x-men
+[196] https://flixed.io/us/en/disney-content-library
+[197] https://www.disneyplusinformer.com/why-was-willow-removed-from-disney-plus/#:~:text=Disney%20decided%20to%20remove%20Willow%20from%20Disney%2B%20because,aiming%20to%20save%20%245%20billion%20through%20cost-cutting%20measures.
+[198] https://deadline.com/2023/05/disney-pulling-content-off-streaming-in-strategic-rethink-1235362374/
+"Disney will be yanking content from streaming as it rethinks its costs and strategy, and is looking at a content impairment charge of $1.5 billion to $1.8 billion as it does.
+
+“We are in the process of reviewing the content on our DTC services to align with the strategic changes in our approach to content curation,” said CFO Christine McCarthy on the company’s post-earnings call."
+[199] https://en.wikipedia.org/wiki/Disney_Interactive_Studios
+[200] https://en.wikipedia.org/wiki/Disney_Infinity
+[201] https://www.digitaltrends.com/gaming/best-game-remasters-2022/
+[202] https://en.wikipedia.org/wiki/Dungeon_Keeper_\(series\)
+[203] https://en.wikipedia.org/wiki/SimCity
+[204] https://en.wikipedia.org/wiki/Ultima_\(series\)
+[205] https://en.wikipedia.org/wiki/Sid_Meier#Games
+[206] https://en.wikipedia.org/wiki/Need_for_Speed
+[207] https://en.wikipedia.org/wiki/Battlefield_\(video_game_series\)
+[208] https://en.wikipedia.org/wiki/Spore_\(2008_video_game\)
+[209] https://en.wikipedia.org/wiki/Darkspore
+[210] https://techraptor.net/gaming/news/darkspore-servers-shut-down
+[211] https://editorial.rottentomatoes.com/guide/all-disney-live-action-remakes-ranked/
+[212] https://www.reddit.com/r/movies/comments/dne454/why_people_hate_disney_live_action_remakes_so_much/
+[213] https://greekreporter.com/2023/01/12/titanic-25th-anniversary-comeback-3d/
+[214] https://www.themorning.lk/articles/ok6PjoPIbgpfF1o57QKy
+[215] https://en.wikipedia.org/wiki/Final_Fantasy_VII_Remake
+[216] https://www.techradar.com/news/super-mario-rpg-remake-release-date-gameplay-trailers
+[217] https://nichegamer.com/sega-is-close-to-porting-dreamcast-games-to-switch/
+[218] https://osgamers.com/frequently-asked-questions/are-psp-games-still-being-made
+"The PSP game store shut down way back in 2016..."
+[219] https://www.pocket-lint.com/playstation-now-explained-price-devices-how-to-get-it/
+[220] https://www.makeuseof.com/sony-ps3-ps-vita-games-harder-to-buy-options/
+"In an email to users, Sony explained that as of October 27, 2021, you can no longer purchase digital content on the PS3 or PS Vita store using a credit card, debit card, or PayPal. This includes adding a set amount of credit to your wallet for future purchases, as well as funding the cost of your purchase directly."
+[221] https://www.makeuseof.com/sony-ps3-ps-vita-games-harder-to-buy-options/
+"While Sony's PlayStation 3 console launched back in 2006, its digital storefront is still available after Sony backtracked on a decision to close the PS3 and Vita stores in 2021."
+[222] https://www.makeuseof.com/sony-ps3-ps-vita-games-harder-to-buy-options/
+"However, you cannot buy PS3 or Vita titles on a PS4 or PS5 console, or by using a web browser. Sony removed PS3 and Vita games from the web version of the PlayStation Store to focus the platform on current offerings.
+
+Now, you can only buy PS3 or Vita games using the Store app on the respective console. To do so, you'll need to open the PlayStation Store on your system and browse from there. You'll also need to add credit to your account to fund the purchases, which we explain below."
+[223] https://www.tomsguide.com/opinion/buy-ps3-games-online
+"After adding the game to my cart, I attempted to check out. When you first log into the PS3’s store, a notice reminds you that credit cards and PayPal don’t work, and that you’ll have to add funds via either smartphone or PC."
+[224] https://www.eurogamer.net/playstation-plus-games-list-premium-extra-this-month-6300
+[225] https://en.wikipedia.org/wiki/Video_game_console_emulator
+[226] https://www.trueachievements.com/not-backwards-compatible/games
+[227] https://www.ign.com/wikis/xbox-series-x/Backward_Compatibility
+[228] https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/
+[229] https://www.videogameschronicle.com/news/analysis-more-than-220-digital-games-will-disappear-when-the-xbox-360-store-closes/
+[230] https://www.ign.com/articles/xbox-backward-compatibility-ends
+[231] https://marketplace.xbox.com/en-US/Product/Naughty-Bear/66acd000-77fe-1000-9115-d802464f07d8
+[232] https://www.xbox.com/en-US/games/store/Jet-Set-Radio/BVQL7V5TXBHB
+[233] https://deadline.com/2023/01/as-tv-turns-to-tax-write-offs-top-showrunner-details-betrayal-of-scrapped-shows-1235215154/
+[234] https://www.thewrap.com/disney-plus-show-removals-willow/
+[235] https://www.thewrap.com/disney-takes-write-off-after-removing-shows-disney-plus-hulu/
+[236] https://www.indiewire.com/gallery/removed-hbo-max-movies-shows-warner-bros-discovery-merger-list/
+[237] https://www.cartoonbrew.com/streaming/hbo-max-removes-animated-series-warner-220212.html
+[238] https://www.cbr.com/infinity-train-creator-piracy-only-way/
+[239] https://tbivision.com/2022/08/04/hbo-max-faces-radical-change-following-tax-write-offs-disappearing-content-looming-staff-cuts/
+[240] https://www.theguardian.com/film/2022/aug/03/irredeemable-batgirl-movie-unexpectedly-cancelled-despite-being-in-final-stages
+[241] https://finance.yahoo.com/news/coyote-vs-acmes-cancellation-broken-172500877.html
+[242] https://blogs.scientificamerican.com/information-culture/why-are-journals-so-expensive/
+"The students' eyes went wide at the last statement about the cost of journal subscriptions. You can get a year of People for just $100, or a year of Scientific American for only $25. So why does a library subscription to the Journal of Co-ordination Chemistry (24 issues per year) cost $11,367 per year?"
+[243] https://bigthink.com/surprising-science/sci-hub/
+"Sci-Hub has already amassed a library of over 47,000,000 papers and counting. “At this time the widest possible distribution of research papers, as well as of other scientific or educational sources, is artificially restricted by copyright laws. Such laws effectively slow down the development of science in human society.”"
+[244] https://blogs.scientificamerican.com/information-culture/why-are-journals-so-expensive/
+"In the end, I told the student there were two main reasons why publishers charge so much for journal subscriptions:
+
+1. The subscription isn't just for one person, it is so that everyone at the university could (theoretically) read that content."
+[245] https://thebusinessofesports.com/2023/01/18/subscription-based-gaming-is-going-to-experience-major-growth/
+[246] https://www.imore.com/nintendo-switch-online-expansion-pack-prices-release-date-and-everything-you-need-know
+[247] https://www.bestbuy.com/site/the-legend-of-zelda-majoras-mask-nintendo-wii-u-digital/5918627.p
+[248] https://www.makeuseof.com/reasons-to-get-xbox-game-pass/
+"Usually, you need to spend upwards of $50 to purchase a new game. While some games can have a lower launch price, most AAA titles cost about $100 or more to unlock everything.
+
+With Xbox Game Pass, you have access to several game titles, and you can play them without needing to make a separate purchase. Of course, you will need to shell out some money for premium content or DLCs, but you no longer need to spend to access the standard edition."
+[249] https://andreabianco.eu/blog/2020/03/05/adobe-and-the-problem-with-their-subscription-model/
+[250] https://www.gamesindustry.biz/are-video-games-really-more-expensive
+"Between 1977 and 2020 the average relative price of games declined by almost 2% every year."
+[251] https://www.makeuseof.com/what-is-pay-to-win-in-video-games/
+[252] https://www.polygon.com/2019/5/7/18534431/fortnite-rare-default-skins-bullying-harassment
+[253] https://newzoo.com/resources/blog/u-s-core-gamers-81-of-those-aware-of-in-game-cosmetics-want-to-trade-skins-for-real-world-money
+[254] https://www.gamingbible.com/news/counterstrike-gun-skin-sells-for-400k-of-actual-reallife-money-832556-20230419
+[255] https://mastersofmedia.hum.uva.nl/blog/2021/10/29/real-money-on-virtual-items-a-visual-analysis-of-fortnite-skins/
+[256] https://www.eurogamer.net/as-halo-infinite-cosmetics-backlash-intensifies-343-says-feedback-is-being-heard-loud-and-clear
+[257] https://www.thegamer.com/halo-infinite-cosmetic-system-confusing/
+[258] https://dotesports.com/halo/news/how-to-get-the-void-ultra-armor-coating-in-halo-infinite
+[259] https://www.cnet.com/tech/home-entertainment/is-streaming-actually-cheaper-than-cable-we-do-the-math/
+[260] https://www.theverge.com/23460947/netflix-hulu-disney-plus-apple-tv-streaming-price-hikes-truth-behind
+"Streaming services just keep creeping up in price. Netflix, Hulu, Disney Plus, ESPN Plus, and Apple TV Plus all announced price hikes this year, which means we’re forced to have to pay more money to keep up with the shows that are actually relevant, like Andor or Stranger Things.
+
+The truth is, this trend isn’t going to stop anytime soon."
+[261] https://www.lifewire.com/why-too-many-streaming-services-will-make-us-go-back-to-cable-5192602
+[262] https://www.pcmag.com/news/welcome-back-cable-tv-americans-think-there-are-too-many-streaming-services
+[263] https://www.indiewire.com/features/general/too-many-streaming-services-television-decentralization-1202149596/
+[264] https://www.reviews.org/tv-service/streaming-overload-streamers-overwhelm-america/
+[265] https://www.theguardian.com/games/2022/jan/19/monopoly-money-is-microsofts-acquisition-of-activision-blizzard-good-for-gaming
+[266] https://www.nature.com/articles/d41586-023-03506-4
+"charge authors APCs to cover publishing costs, such as administration, editing and typesetting. In return, when these papers are published, they are immediately accessible to all. The fees can range from less than $1,000 to more than $10,000 per paper. In some cases authors don’t pay them directly, if their institutions have entered into contracts with publishers that cover the costs of open-access publishing, or if their funders cover the costs."
+[267] https://en.wikipedia.org/wiki/Article_processing_charge
+[268] https://researchintegrityjournal.biomedcentral.com/articles/10.1186/s41073-021-00118-2
+[269] https://www.newscientist.com/article/2325828-reddit-moderators-do-3-4-million-worth-of-unpaid-work-each-year/
+[270] https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.24548
+[271] https://aisel.aisnet.org/amcis2013/VirtualCommunities/RoundTablePresentations/2/
+[272] https://en-americas-support.nintendo.com/app/answers/detail/a_id/57847/~/wii-u-%26-nintendo-3ds-eshop-discontinuation-q%26a
+[273] https://arstechnica.com/gaming/2023/03/todays-the-last-day-to-buy-eshop-games-for-the-wii-u-and-3ds/
+[274] https://www.denofgeek.com/games/nintendo-switch-online-expansion-n64-sega-genesis/
+[275] https://www.youtube.com/watch?v=jSyBMSOfPxg
+[276] https://www.polygon.com/22392132/playstation-store-ps3-ps-vita-psp-shut-down-cancel-reversed-why#:~:text=The%20PlayStation%20Store%20for%20PlayStation%203%20and%20PlayStation,to%20their%20digital%20content%20on%20the%20legacy%20platforms.
+[277] https://www.theverge.com/2023/11/6/23949372/the-epic-games-store-still-isnt-profitable
+[278] https://www.techradar.com/gaming/consoles-pc/the-epic-games-store-isnt-profitable-after-five-years-growth-is-still-epics-goal
+[279] https://en.wikipedia.org/wiki/Post-scarcity_economy
+[280] https://en.wikipedia.org/wiki/Remix_culture
+[281] https://en.wikipedia.org/wiki/Free-culture_movement
+[282] https://en.wikipedia.org/wiki/Meme
+[283] https://www.usatoday.com/story/news/2022/10/13/what-is-a-meme-definition-examples/8074548001/
+[284] https://kotaku.com/the-maker-of-the-trollface-meme-is-counting-his-money-1696228810
+[285] https://en.wikipedia.org/wiki/Archivist#On_the_Internet
+[286] https://en.wikipedia.org/wiki/Anna%27s_Archive
+[287] https://twitter.com/AnnaArchivist/
+[288] https://www.pcworld.com/article/524327/kindle_e_book.html
+[289] https://www.wired.com/story/microsoft-ebook-apocalypse-drm/
+[290] https://second.wiki/wiki/tunngle
+[291] https://alternativeto.net/software/tunngle/
+[292] https://www.youtube.com/watch?v=eQOOx4mmY6I

@@ -1,0 +1,198 @@
+Discussion Name:
+Do covalent bonds have preferable qualities for human survival?
+
+1. Thesis:
+Covalent bonds have preferable qualities for human survival.
+
+  1.1. Pro:
+  Covalent bonds form the basis of many essential compounds for human survival.
+
+    1.1.1. Con:
+    Covalent bonds are used in bombs and explosives.
+
+      1.1.1.1. Con:
+      Some ionic solids, such as ammonium nitrate, can be used to make high explosives [1].
+
+      1.1.1.2. Pro:
+      Covalent compounds that have a significant unequal sharing of electrons are highly unstable because of this. They are therefore components in many contact explosives [2].
+
+    1.1.2. Pro:
+    Humans could not breathe without covalent bonds.
+
+      1.1.2.1. Pro:
+      Oxygen [3] is a covalently bonded compound.
+
+    1.1.3. Pro:
+    Water, which is essential to the makeup of the human body, is made from covalently bonded hydrogen and oxygen.
+
+      1.1.3.1. Pro:
+      The total cell mass of the body is 60-70% water [4]: the brain and heart 73%, the lungs 83%, the skin 64%, muscles and kidneys 79%, and the bones 31%.
+
+      1.1.3.2. Pro:
+      The carbohydrates and proteins our bodies use are metabolised and carried in the bloodstream by water [5].
+
+      1.1.3.3. Pro:
+      Water regulates [6] the body's internal temperature through perspiration and respiration.
+
+      1.1.3.4. Con:
+      It is less the covalent bonds in water that make it so vital as it is the polarity [7] of water. Polarity can be the result of covalent or ionic bonds.
+
+    1.1.4. Pro:
+    The ozone layer consists of covalent bonds. Without these covalent bonds, life could not exist on Earth.
+
+      1.1.4.1. Pro:
+      The ozone layer is formed [8] by molecules composed of three oxygen atoms held together with one single (coordinate) covalent bond and one double covalent bond.
+
+      1.1.4.2. Con:
+      The involvement of the sun's UV rays is just as essential in this process of ozone creation. It is not only reliant on covalent bonding.
+
+        1.1.4.2.1. Pro:
+        In the stratosphere, oxygen free radicals are formed by the action of short wavelength UV radiation [9] on O2 and O3. These O radicals then react with the excess of O2 to form O3, or the ozone layer.
+
+  1.2. Con:
+  Ionic bonds are necessary for human bodies to function.
+
+    1.2.1. Pro:
+    Ionic bonds [10] are key to the structure of human DNA.
+
+    1.2.2. Con:
+    There is no such thing as an entirely ionic [11] bond. Therefore, covalent bonds are heavily involved in most of these processes/compounds.
+
+      1.2.2.1. Con:
+      Entirely covalent bonds are also exceedingly rare [12].
+
+    1.2.3. Pro:
+    Ionic compounds containing calcium [13] are the reason for rigid, hard human bones and tooth enamel.
+
+    1.2.4. Pro:
+    Ionic bonds allow amino acids to fold, causing enzymes to interact with the amino acids and form proteins.
+
+      1.2.4.1. Pro:
+      The attraction [14] between an aspartic acid carboxylate ion and a lysine ammonium ion helps maintain the folded area of an amino acid.
+
+      1.2.4.2. Pro:
+      At the level of a single cell, metal ions [15] are associated with ribozymes and protein metalloenzymes and are thus involved in the stabilization of secondary and tertiary protein structures.
+
+      1.2.4.3. Con:
+      Hydrogen bonds [16] are also largely responsible for the folding patterns of proteins.
+
+        1.2.4.3.1. Pro:
+        Hydrogen bonds are a separate category of bonds [17] from ionic bonds, being considerably weaker than the latter.
+
+    1.2.5. Pro:
+    Nerve transmission [18], an essential function of the human body, would not work without ionic bonds.
+
+  1.3. Con:
+  Ionic bonds form many compounds that have important medical functions.
+
+    1.3.1. Con:
+    Drugs which target enzymes act using covalent bonds [19].
+
+      1.3.1.1. Pro:
+      Covalent drugs typically have much stronger binding affinity [20], allowing for more prolonged interactions with the target enzymes.
+
+    1.3.2. Con:
+    Although covalently bonded drugs had fallen out of academic favour for a while, they have been making a resurgence [21] of late.
+
+    1.3.3. Pro:
+    The high activity of ionic [22] liquids towards microorganisms means they inhibit the growth of pathogenic and nonpathogenic bacteria and fungi, and can thus be used as antimicrobial agents in medicine.
+
+    1.3.4. Pro:
+    The excellent solubilising and emulsifying abilities of ionic [23] liquids mean they may be used as key adjuvant components in important drugs that are otherwise very hard to deliver.
+
+      1.3.4.1. Pro:
+      Ionic bonds help improve the capacity to transport drugs [24] to their intended destination in the body, overcoming physiological barriers along the way.
+
+    1.3.5. Pro:
+    Ionic compounds can be used to produce artificial enzymes [25].
+
+  1.4. Pro:
+  Covalent bonds are essential to the functioning of the human body.
+
+    1.4.1. Pro:
+    Covalent bonds are used to create tertiary protein structures, such as disulfide links [26], which are highly important in human biology.
+
+      1.4.1.1. Con:
+      Ionic bonds [27] are also important to the formation of tertiary protein structures.
+
+        1.4.1.1.1. Con:
+        While both bonds are involved, covalent bonds provide the strongest forces [28] involved in these structures.
+
+      1.4.1.2. Pro:
+      Over 90% [29] of the dry weight of human hair is comprised of proteins called keratins, which have a high disulfide content.
+
+        1.4.1.2.1. Con:
+        There are many diseases [30] and medical complications involved with keratin, implying that it is not an unambiguous good for human biology.
+
+      1.4.1.3. Pro:
+      Microbial eukaryotes [31] containing disulfide bonds are an important component of the human gut microbiome.
+
+        1.4.1.3.1. Con:
+        Ionic bonds [32] are also heavily involved in the structure and function of human microbiome.
+
+      1.4.1.4. Pro:
+      Disulfide bonds stabilise sperm [33] DNA and are thus instrumental in condensing the human sperm nucleus into its fully mature state.
+
+    1.4.2. Pro:
+    Covalent bonds are key to the structure of human DNA [34].
+
+      1.4.2.1. Pro:
+      Covalent bonds are much stronger and more stable than hydrogen bonds [35]: the other common chemical bond within DNA.
+
+    1.4.3. Con:
+    Extracellular ions [36] are shown to control neuronal activity during sleep–wakefulness cycles.
+
+    1.4.4. Con:
+    Ionic [37] channel proteins are involved in the regulation of important bodily processes as cell proliferation, differentiation and migration, embryonic development, and cardiac automaticity.
+
+    1.4.5. Pro:
+    The energy produced for use by the body (via cellular respiration) is stored in the covalent bonds of glucose molecules [38].
+
+    1.4.6. Pro:
+    Covalent bonds are key to the structure of carbon-based organic modules. [39]
+
+      1.4.6.1. Con:
+      Ionic bonds allow for the synthesis of specific organic compounds [40].
+
+Sources:
+[1] https://www.nap.edu/read/10998/chapter/6
+[2] https://en.wikipedia.org/wiki/Contact_explosive#Reasons_for_instability
+[3] https://techiescientist.com/is-o2-ionic-or-covalent/
+[4] https://www.usgs.gov/special-topic/water-science-school/science/water-you-water-and-human-body?qt-science_center_objects=0#qt-science_center_objects
+[5] https://www.usgs.gov/special-topic/water-science-school/science/water-you-water-and-human-body?qt-science_center_objects=0#qt-science_center_objects
+[6] https://www.usgs.gov/special-topic/water-science-school/science/water-you-water-and-human-body?qt-science_center_objects=0#qt-science_center_objects
+[7] https://www.ncbi.nlm.nih.gov/books/NBK9879/
+[8] http://atmospheric-chemistry.weebly.com/the-ozone-molecule.html
+[9] https://earthobservatory.nasa.gov/features/UVB/uvb_radiation3.php
+[10] https://www.biologydiscussion.com/dna/dna-replication/3-main-types-of-bonds-in-dna-replication-genetics/67561
+[11] https://chem.libretexts.org/Bookshelves/General_Chemistry/Book%3A_ChemPRIME_\(Moore_et_al.\)/07%3A_Further_Aspects_of_Covalent_Bonding/7.10%3A_Polar_Covalent_Bonds
+[12] https://chem.libretexts.org/Bookshelves/General_Chemistry/Book%3A_ChemPRIME_\(Moore_et_al.\)/07%3A_Further_Aspects_of_Covalent_Bonding/7.10%3A_Polar_Covalent_Bonds
+[13] https://www.rsc.org/Education/Teachers/Resources/cfb/inorganicions.htm
+[14] https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_A_Molecular_Approach_\(Tro\)/22%3A_Biochemistry/22.04%3A_Proteins_and_Amino_Acids
+[15] https://pubs.acs.org/doi/full/10.1021/acs.chemrev.6b00562#
+[16] https://www.nature.com/scitable/topicpage/protein-structure-14122136/
+[17] https://www.britannica.com/science/hydrogen-bonding
+[18] https://bio.libretexts.org/Bookshelves/Human_Biology/Book%3A_Human_Biology_\(Wakim_and_Grewal\)/11%3A_Nervous_System/11.4%3A_Nerve_Impulses
+[19] https://www.mdpi.com/1420-3049/20/2/1984
+[20] https://www.mdpi.com/1420-3049/20/2/1984
+[21] https://www.nature.com/articles/nrd3410
+[22] https://pubs.acs.org/doi/full/10.1021/acs.chemrev.6b00562#
+[23] https://pubs.acs.org/doi/full/10.1021/acs.chemrev.6b00562#
+[24] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5773981/
+[25] https://pubs.acs.org/doi/10.1021/acs.chemrev.6b00562
+"The principal role of tunable nature of ionic bonds is not limited to the simple examples described above. The crucial role in the structuring of complex natural biological molecules and self-organizing materials is established. (130-134) Controlled and predictable production of such compounds, including artificial enzymes, (135, 136) nanoreactors, (137, 138) and nanotubes, (139) is possible, when quantitative data on the strength of ionic interactions in the solution are available."
+[26] https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/disulfide-bond
+[27] https://earth.callutheran.edu/Academic_Programs/Departments/BioDev/omm/jsmolnew/bonding/chymo.html
+[28] https://earth.callutheran.edu/Academic_Programs/Departments/BioDev/omm/jsmolnew/bonding/chymo.html
+[29] https://en.wikipedia.org/wiki/Disulfide#In_hair_and_feathers
+[30] https://my.clevelandclinic.org/health/body/23204-keratin
+[31] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3135866/
+[32] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773683/#s0010title
+[33] https://www.sciencedirect.com/science/article/pii/S0006349517309797
+[34] https://science.howstuffworks.com/life/cellular-microscopic/dna1.htm
+[35] https://en.wikibooks.org/wiki/Structural_Biochemistry/Chemical_Bonding/Hydrogen_bonds
+[36] https://pubs.acs.org/doi/full/10.1021/acs.chemrev.6b00562#
+[37] https://pubs.acs.org/doi/full/10.1021/acs.chemrev.6b00562#
+[38] http://www2.yvcc.edu/Biology/109Modules/Modules/cellrespiration.htm
+[39] https://www.sciencedirect.com/topics/chemistry/covalent-bond
+[40] https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_\(Organic_Chemistry\)/Fundamentals/Ionic_and_Covalent_Bonds

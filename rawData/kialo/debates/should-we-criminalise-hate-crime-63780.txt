@@ -1,0 +1,396 @@
+Discussion Name:
+Should we criminalise hate crime?
+
+1. Thesis:
+Hate crimes [1] should be recognised in the criminal justice system.
+
+  1.1. Con:
+  We should allow hateful ideas to naturally dissipate.
+
+    1.1.1. Pro:
+    We got through sexism, racism and ableism without outlawing hate speech or crimes. Why start now? Sometimes things take time, but in the end, it's better for everyone. People take time to change their opinion, and we should allow that.
+
+      1.1.1.1. Con:
+      Sexism, racism and ableism is hurtful to go through and is currently a problem. Starting hate crime legislation may help this.
+
+      1.1.1.2. Pro:
+      There is already help available for victims of hate crimes to help them get through it.
+
+        1.1.1.2.1. Con:
+        Prevention would be easier than to repair the problem.
+
+        1.1.1.2.2. Con:
+        Help takes time and can't fully undo the pain caused by hate crime.
+
+      1.1.1.3. Pro:
+      We shouldn't start solving the problem now because of what victims had to go through already.
+
+        1.1.1.3.1. Con:
+        Things should not remain unjust so that the unjustness balances out. Anything bygone should be treated as a sunk cost [2].
+
+    1.1.2. Pro:
+    Criminalising hateful ideas in the short-term only validates them in the long-term.
+
+      1.1.2.1. Pro:
+      There may be a Streisand effect [3] that by trying to hide an idea, it is made more conspicuous.
+
+    1.1.3. Con:
+    Allowing hateful ideas to exist without challenge can normalize them, leading to their acceptance as legitimate viewpoints.
+
+      1.1.3.1. Con:
+      There is a difference between allowing ideas to exist and leaving them unchallenged.
+
+        1.1.3.1.1. Con:
+        Effectively challenging them is becoming more difficult and making ideas punishable by law is a simple solution. Without overarching principles for moderation across all social spaces, hateful ideas and misinformation can be amplified by group polarisation, especially on the Internet. [4]
+
+        1.1.3.1.2. Pro:
+        Novel ways can be used to ensure hateful ideas are sufficiently challenged as also should be the case for misinformation. These ways include social media platform bots that challenge a misinformation post [5] with high-quality correcting information and facts or for example point out its hatefulness and flag it similar to Community Notes on Twitter/X [6].
+
+    1.1.4. Con:
+    Hate speech and ideas have the potential to incite violence or discrimination [7], creating an unsafe and hostile environment for everyone. Ignoring or allowing these ideas to spread unchecked can contribute to societal unrest.
+
+    1.1.5. Con:
+    Hateful ideas may damage generations of people before they naturally dissipate, this is dependent on the longevity of the social groups that perpetuate these harmful ideas.
+
+  1.2. Pro:
+  Hate crimes inflict significant harm on society, and individuals require legal protection from them, including safeguards against hate speech.
+
+    1.2.1. Pro:
+    Hate crimes disproportionately impact [8] society's most vulnerable individuals [9], highlighting the need for legal assistance to ensure their security, as they often lack the means to effectively counter or resist such crimes.
+
+      1.2.1.1. Con:
+      Assuming (for instance) trans women get assaulted more often than other women, those assaults are also prosecuted more often as there are more of them. The "disproportionate" part is already compensated for. That is, the point above does not logically justify an enhanced penalty beyond the existing assault statutes. One might argue that we need stiffer penalties, but then why not stiffer penalties for other assaults?
+
+      1.2.1.2. Con:
+      Every crime victim "lacks the means to effectively counter" by virtue of the fact they are a victim and did not counter. This does not distinguish hate crimes.
+
+      1.2.1.3. Con:
+      Part of this claim is that law enforcement does not respond equally to hate crimes. If that is accurate, it argues for fixing that problem, not for increasing the penalties. Thus, this does not support the original top-level claim.
+
+    1.2.2. Con:
+    "Safeguards against hate speech" become censorship of ideas as "hate speech" becomes anything the censor does not like. Witness Jordan Peterson being banned from Twitter (pre-Musk) for referring to a transwoman by her previous male name in a time frame before transitioning. Insensitive perhaps, but not hate speech. This is legitimate debate stifled, not a "safeguard".
+
+      1.2.2.1. Con:
+      It is reasonable for a platform to ban someone knowingly behaving in a disrespectful manner while having a debate.
+
+        1.2.2.1.1. Pro:
+        This encourages civil debates, not stifles them.
+
+      1.2.2.2. Con:
+      Jordan Peterson was not charged with a criminal offense and still had many venues to speak to people who wanted to listen.
+
+        1.2.2.2.1. Con:
+        This con is that censorship is not censorship unless the government does it. That is an artificial legalistic distinction, which does not refute the higher level point: "safeguards against hate speech" can become censorship as evidenced by the Peterson example. If one wishes to change "censorship" to "restrictions on legitimate debate", that fixes the objection.
+
+    1.2.3. Con:
+    Crime generally inflicts "significant harm" on society, but mostly because it inflicts harm on the victims, and they need legal protection. The claim here does not show how hate crimes inflict *more* harm than a similar crime, and that *more* part is necessary to justify more punishment. For instance, does killing someone because they are gay "harm society" more than killing someone who is a rape victim so they won't talk?
+
+    1.2.4. Pro:
+    Individuals who commit crimes often belong to dominant societal groups [10]. Taking action against such people is difficult without the aid of the state.
+
+  1.3. Con:
+  Laws that punish improper thinking are dangerous for society.
+
+    1.3.1. Con:
+    Laws that punish improper thinking are in direct conflict with personal freedoms.
+
+      1.3.1.1. Pro:
+      No smoking signs are in direct conflict with personal freedom, but it is believed that they are for the good of society. Personal freedoms are a subset of what is considered to be good for society and depending on the context they may or may not be.
+
+    1.3.2. Pro:
+    Practically, punishing improper thinking requires restrictions on freedom of expression. This is also dangerous for society.
+
+      1.3.2.1. Pro:
+      It would establish and justify systems of surveillance and exuberant control or intrusion as well as provide sufficiently plausible rationales for why free speech has been restricted or selected individuals or groups, such as certain activists, silenced.
+
+      1.3.2.2. Pro:
+      Drawing reasonable lines for improper expression quickly gets out of control.
+
+        1.3.2.2.1. Pro:
+        Understanding the Needs of Hate Crime Victims [11] by the ODIHR [12], an office of an IGO, has already started referring to "rightwing attackers", factoring moderate political expression into violence.
+
+          1.3.2.2.1.1. Con:
+          This is not a statement about tendencies of all right-wing people but indicative of what sort of violence it is against.
+
+            1.3.2.2.1.1.1. Pro:
+            The violent far-left is supportive of minority rights [13] and would not likely be against minorities.
+
+          1.3.2.2.1.2. Con:
+          It is not referring to moderate political expression. Politically motivated hate crime aims to dramatically shift society to complete intolerance of a protected characteristic.
+
+    1.3.3. Con:
+    It is not possible to punish improper thinking, something unidentifiable to law enforcement, so it can have no effect.
+
+    1.3.4. Con:
+    It is when those thoughts are acted upon that it becomes criminal. Malice aforethought [14] is a widely accepted concept in criminal justice.
+
+      1.3.4.1. Con:
+      People expressing hateful ideas that cause a crime is not the same as expressing intention to commit it.
+
+        1.3.4.1.1. Pro:
+        -> See discussion #10134: Hate speech should be legally protected.
+
+      1.3.4.2. Con:
+      Determining someone's expressed malicious ideology is possible without them having to premeditate committing any specific hate crime, which could be a crime of passion.
+
+    1.3.5. Pro:
+    Hate crimes often result from cultural beliefs. Cultural beliefs are better changed through education than restrictive laws.
+
+      1.3.5.1. Con:
+      Yes, but sometimes this can pass into indoctrination.
+
+        1.3.5.1.1. Pro:
+        Lessons that try to combat hate are more likely to dismiss opinions uncritically because they may be considered personally hateful.
+
+        1.3.5.1.2. Pro:
+        Mainstream cancel culture supports ignoring the opinions of hateful people [15]. Great caution must be taken in education to discredit this.
+
+          1.3.5.1.2.1. Con:
+          -> See discussion #39528: Cancel culture is beneficial.
+
+      1.3.5.2. Con:
+      It is unjust for marginalized communities to endure oppression while waiting for societal attitudes to gradually evolve.
+
+      1.3.5.3. Pro:
+      Enforcing laws against hate speech without dealing with the structural issues that cause it will likely worsen resentment against already oppressed communities.
+
+    1.3.6. Pro:
+    Criminalising thoughtcrime [16] is widely regarded as oppressive.
+
+      1.3.6.1. Con:
+      Thoughtcrime criminalises thought on its own, which would be legal under hate crime laws and it is not widely regarded as oppressive to punish people whose ideologies drove them to violence.
+
+      1.3.6.2. Pro:
+      The government will arbitrarily define hate crimes to its own advantage, using these laws to snuff out political opposition and silence critics.
+
+        1.3.6.2.1. Pro:
+        Supposedly protecting people's political views, which are fundamental to democratic society, would receive support in those societies. The hate crime ideology would support this slippery slope all the way.
+
+    1.3.7. Con:
+    There is no place in a society for people who believe a crime is good.
+
+      1.3.7.1. Con:
+      Society or Government declaring a specific act to be a "crime" does not render that act fundamentally immoral.
+
+        1.3.7.1.1. Con:
+        If a government has a moral standard that generally works to the benefit of its citizens, treating breaking the law as sometimes permissable makes other laws less effective overall, especially when they serve an important but obscure purpose.
+
+          1.3.7.1.1.1. Pro:
+          People may not see the need to wear seatbelts when it is statistically unlikely that they will need them.
+
+          1.3.7.1.1.2. Pro:
+          People may trust themselves or others and not follow the correct process.
+
+      1.3.7.2. Con:
+      Advocation for decriminalisation [17] is necessary to stop oppressive laws.
+
+  1.4. Pro:
+  Having a distinction for hate crimes show the victims that their specific case is being taken seriously [18].
+
+    1.4.1. Con:
+    It is unfair for the courts to dish out specialized punishments to a specific group to validate their concerns.
+
+    1.4.2. Pro:
+    It acknowledges the unique nature of crimes motivated by hate, validating the experiences of victims who have been targeted based on their identity.
+
+    1.4.3. Pro:
+    By specifically identifying hate crimes, it allows for a more accurate understanding of the motives behind an offense, enabling appropriate legal action and penalties that reflect the severity of the crime.
+
+      1.4.3.1. Pro:
+      Recognizing hate crimes helps in developing targeted prevention strategies.
+
+    1.4.4. Con:
+    It is not the role of the criminal justice system to show solidarity with the victims.
+
+    1.4.5. Con:
+    Having the crime recorded as a hate crime is possible without abusing the court system.
+
+  1.5. Con:
+  They already are since the question refers to them as 'hate crimes'!
+
+  1.6. Pro:
+  Hate crimes are worse than other crimes so they should have enhanced sentencing.
+
+    1.6.1. Pro:
+    Hate crimes attacks the community [19] the prejudice was against in addition to the the victim. This causes more hurt overall.
+
+      1.6.1.1. Con:
+      This would mean that victims of hate crimes unfairly recieve more retribution for the attacker.
+
+        1.6.1.1.1. Con:
+        As with other crimes, perpetrators are punished seperately for everyone they inflict damage on. The primary victim is recieving the same justice as everyone else, and the secondary victims recieve justice too which adds to the punishment.
+
+      1.6.1.2. Con:
+      The effect depends on the size of the community (smaller can be more personal and bigger can affect more people) and how closely-knit they are they are.
+
+      1.6.1.3. Con:
+      This is true for other communities that aren't united by protected charactereristics.
+
+    1.6.2. Con:
+    Enhanced penalties for hate crimes could be viewed as a departure from the principle of equal justice, as they create a legal hierarchy based on the motivation behind the crime.
+
+    1.6.3. Pro:
+    Hate crimes are less fair than other crimes because they attack people for things they can't change.
+
+      1.6.3.1. Con:
+      Attacking people for making the world more fair (e.g. investigative journalists) has more of an effect on equality.
+
+        1.6.3.1.1. Pro:
+        Crimes like these are more dangerous for a society overall, as it can create corruption.
+
+    1.6.4. Pro:
+    Hate crimes are more personal than other crimes and hurt more as a result.
+
+      1.6.4.1. Pro:
+      Hate crimes are against a person's identity, so they will always be personal.
+
+      1.6.4.2. Con:
+      Hate crimes are not as personal by definition as they show a prejudice against shared characteristics and not the induvidual specifically.
+
+      1.6.4.3. Con:
+      Asessing the mental effect on a victim to determine the punishment is wrong.
+
+        1.6.4.3.1. Con:
+        Usually compensation for victims is done outside the courts.
+
+          1.6.4.3.1.1. Pro:
+          In the United States, the Crime Victims Fund is allocated to victims [20] of crime and comes from [21] fines and penalties paid by criminals convicted in federal cases.
+
+          1.6.4.3.1.2. Pro:
+          In Ireland, the Scheme of Compensation for Personal Injuries Criminally Inflicted [22] is allocated to victims of crime and comes from the Department of Justice [23], after decision by a Tribunal [24] seperate to the court.
+
+        1.6.4.3.2. Pro:
+        The perpetrator may not know what the effect on the victim will be.
+
+          1.6.4.3.2.1. Con:
+          In civil cases, damages [25] does not take into account what the perpetrator knew loss or injury would be.
+
+          1.6.4.3.2.2. Con:
+          The perpetrator would be acting recklessly ignorant if they did not do a background check on their victim.
+
+            1.6.4.3.2.2.1. Con:
+            It is not reckless to fail to predict someone's reaction to a hate crime if they had never been a victim before, as it can be life-changing.
+
+      1.6.4.4. Pro:
+      It is more likely hate crime victims fear further attacks [26] because it targets the victim for things they cannot change.
+
+        1.6.4.4.1. Pro:
+        Victims can easilly stop crime if it is because of something they can change.
+
+          1.6.4.4.1.1. Con:
+          People should have the freedom to be who they want to be.
+
+          1.6.4.4.1.2. Pro:
+          It is more unfair if someone is targeted for something they can't control.
+
+            1.6.4.4.1.2.1. Con:
+            If somebody chooses to do a good thing and is victimised because of it, then overall there is more injustice because they deserve respect more than anyone else.
+
+        1.6.4.4.2. Con:
+        This is a property of targeted crime and not hate crime.
+
+          1.6.4.4.2.1. Pro:
+          If someone is frequently the victim of a crime by the same perpetrator, this also would make them fear.
+
+            1.6.4.4.2.1.1. Con:
+            There is more legal protection for these crimes if the perpetrator can be identified.
+
+            1.6.4.4.2.1.2. Con:
+            There is no way to hide from a perpetrator with hate crime, as anyone could be a violent bigot.
+
+              1.6.4.4.2.1.2.1. Con:
+              Hate crime can still be committed by one perpetrator repeatedly targeting one victim.
+
+              1.6.4.4.2.1.2.2. Con:
+              This is only true for visibly obvious characteristics.
+
+  1.7. Con:
+  Identifying hate crime is inherently based on imprecise assumptions.
+
+    1.7.1. Con:
+    Many jurisdictions have clear legal definitions [27] and criteria for what constitutes a hate crime. These definitions guide law enforcement and prosecutors in making precise determinations based on evidence, not mere assumptions.
+
+    1.7.2. Pro:
+    There is no way to tell a perpetrator's true motivation.
+
+      1.7.2.1. Con:
+      The perpetrator's expressed motivation is the only one that counts for sentencing.
+
+        1.7.2.1.1. Pro:
+        Ireland's hate crime bill has implemented a "demonstration test [28]" to in addition to the motivation test, which was decidedly difficult to establish.
+
+      1.7.2.2. Con:
+      There is no way to tell anything for sure and that is the purpose of the court system: to deduce what is likely.
+
+    1.7.3. Pro:
+    The effect of hate crimes should be assessed on a case-by-case basis.
+
+      1.7.3.1. Pro:
+      Every hate crime victim is affected differently [29] so it is not a good generalisation.
+
+      1.7.3.2. Con:
+      If criminal law didn't make generalisations, then as a whole it would be less fair.
+
+Sources:
+[1] https://hatecrime.osce.org/
+"Hate crimes are criminal acts motivated by bias or prejudice towards particular groups of people."
+[2] https://en.wikipedia.org/wiki/Sunk_cost#Fallacy_effect
+"People demonstrate "a greater tendency to continue an endeavor once an investment in money, effort, or time has been made". This is the sunk cost fallacy, and such behavior may be described as "throwing good money after bad", while refusing to succumb to what may be described as "cutting one's losses"."
+[3] https://en.m.wikipedia.org/wiki/Streisand_effect
+[4] https://online.utpb.edu/about-us/articles/psychology/lost-in-the-crowd-the-phenomenon-of-group-polarization/
+"• Online debate is highly fragmented and polarized. 
+
+• Social media communication is prone to manipulation. 
+
+• Group polarization facilitates the spread of misinformation"
+[5] https://en.wikipedia.org/wiki/Draft:Online_semi-censorship#Research
+[6] https://techcrunch.com/2023/08/02/x-formerly-twitter-streamlines-its-crowdsourced-fact-checking-system-community-notes/
+[7] https://www.un.org/en/hate-speech/understanding-hate-speech/hate-speech-and-real-harm
+[8] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"the impact of hate crime can be far greater than that of crimes com-
+mitted without a bias motive, particularly in terms of the impact on individual victims
+and those immediately associated with them. Recognizing the impact of hate crime
+provides a basis for the respectful and sensitive treatment of its victims and can provide
+a better understanding of hate crime victims’ needs."
+[9] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"30
+Young LGBTI people can be especially sensitive about their physical and psy-
+chological safety. Young people are more likely to be in internal conflict about
+their identity, which they may still be discovering and exploring. They may
+hide it from their family and others around them. At such a stage of identity
+development, young people may be more vulnerable to offence and humiliation. Contact with the police can therefore be especially threatening for young
+people."
+[10] https://nij.ojp.gov/topics/articles/hate-crimes-national-database-identifies-traits-and-motivations-marking-distinct
+[11] https://www.osce.org/files/f/documents/0/5/463011.pdf
+[12] https://www.osce.org/odihr
+[13] https://newlinesinstitute.org/nonstate-actors/operating-under-the-radar-violent-left-wing-extremism-is-becoming-more-dangerous/
+"Since then, they have been energized by a variety of issues such as minority rights, growing negative impacts of climate change, economic inequality, threats to democratic norms and institutions, a desire to counter-mobilize against a resurgent far-right movement, and most recently, violence in Israel and the Palestinian Territories."
+[14] https://en.m.wikipedia.org/wiki/Malice_aforethought
+"Malice aforethought is the "premeditation" or "predetermination" (with malice) required as an element of some crimes..."
+[15] https://www.vox.com/culture/2019/12/30/20879720/what-is-cancel-culture-explained-history-debate
+"“When you see people canceling Kanye, canceling other people, it’s a collective way of saying, ‘We elevated your social status, your economic prowess, [and] we’re not going to pay attention to you in the way that we once did. ... ‘I may have no power, but the power I have is to [ignore] you.’”"
+[16] https://en.m.wikipedia.org/wiki/Thoughtcrime
+"In contemporary English usage, the word thoughtcrime describes the personal beliefs that are contrary to the accepted norms of society; thus thoughtcrime describes the theological practises of disbelief and idolatry, and the rejection of an ideology."
+[17] https://en.m.wikipedia.org/wiki/Decriminalization
+[18] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"Being taken seriously is synonymous with solidarity with hate crime victims, many of
+whom suffer in silence."
+[19] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"A hate crime attack sends a message of rejection and devaluation, not only to the targeted person but to the community they represent"
+[20] https://ovc.ojp.gov/about/crime-victims-fund#allocation-process
+"Federal, state, and Tribal victim assistance programs receive formula grants, discretionary grants, and set-asides according to a carefully established annual allocation process…"
+[21] https://ovc.ojp.gov/about/crime-victims-fund#overview
+"The Fund is financed by fines and penalties paid by persons convicted in federal cases, not from tax dollars."
+[22] https://www.gov.ie/en/publication/90be4-terms-and-conditions-of-the-criminal-injuries-compensation-scheme/
+[23] https://www.gov.ie/en/organisation/department-of-justice/
+[24] https://www.gov.ie/en/campaigns/criminal-injuries/
+[25] https://en.wikipedia.org/wiki/Damages
+[26] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"The fear of (repeat) victimization is typical among hate crime victims. Realizing that they have been targeted for their social identity and characteristics they cannot change, victims are afraid that this can happen again at any time."
+[27] https://academic.oup.com/book/9414/chapter/156247209
+[28] https://www.lawsociety.ie/gazette/top-stories/2022/october/hate-crime-bill-published-after-changes
+"This means that a perpetrator demonstrates hatred towards a member of a protected group or characteristic at the time of an offence being committed.
+
+This will be an additional/alternative test to the ‘motivation test’ previously outlined in the general scheme, as it was decided that motivation alone could be difficult to establish."
+[29] https://www.osce.org/files/f/documents/0/5/463011.pdf
+"Every victim of hate crime is different and is affected differently."

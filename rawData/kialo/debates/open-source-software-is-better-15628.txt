@@ -1,0 +1,448 @@
+Discussion Name:
+Open source software is better.
+
+1. Thesis:
+Open source software is better and more secure.
+
+  1.1. Pro:
+  Open source software usually does not cost the end user any money.
+
+    1.1.1. Pro:
+    This makes the software more accessible also to poorer people.
+
+    1.1.2. Pro:
+    It enables people to not reveal their identity when they wish to use a software through payment processes, protecting privacy.
+
+    1.1.3. Pro:
+    There is a large community providing help for free [1] around the clock for Linux and other major open source software.
+
+  1.2. Con:
+  Software developers need to financially support themselves. Open source software gives little way to do so.
+
+    1.2.1. Con:
+    Open source software can still make money, for example Redhat which provides support for their systems.
+
+      1.2.1.1. Con:
+      Redhat is a commercial Linux provider. A truly open source OS does not usually pay their developers.
+
+        1.2.1.1.1. Con:
+        Redhat is indeed commercial, but all work they do is open source. It is free to use.
+
+    1.2.2. Con:
+    It shouldn't be like that. This problematic current situation is not really an argument against FOSS being better, it is an argument against FOSS development.
+
+      1.2.2.1. Pro:
+      Many solutions could be thought of, developed, proposed, trialed and implemented, including for example schemes of tiered universal basic income or tiered unemployment benefits, regular rewards for anonymously verified constructive open source work, regular challenges with rewards, donations-based organizations, or new economic mechanisms and applied indicators on the fundamental level of socioeconomics.
+
+      1.2.2.2. Pro:
+      The existing options for financial support of open source [2] development could be used more intensively and more extensive use of them could get encouraged and facilitated in various ways.
+
+    1.2.3. Pro:
+    Concerning software development companies or companies based on software products, immediately open sourcing their entire source code could give competitors a head-start and could mean that they outcompete them using their own source code.
+
+      1.2.3.1. Con:
+      There are no or not many cases known where this has occurred. Usually, the company releasing the code keeps its usage/market-share rather than losing some to competitors who use the same code. (Data needed)
+
+      1.2.3.2. Con:
+      They could commit to a full FOSS release in the future (e.g. "by 2025" or "once we have reached x k active users").
+
+    1.2.4. Pro:
+    If software developers are unable to financially support themselves, this may affect the maintenance and quality of the software because they may not be able to continue working on it.
+
+    1.2.5. Con:
+    That the current socioeconomics do not financially reward their work has or could have positive effects. Non-paid and demonetized activities have great potential are important for GDP-degrowth which is necessary [3] for human well-being and continuation if human civilization as GDP growth is found to be ecologically unsustainable – "decoupling" is [4] insufficient [5], an inadequate approach and limited. Not paying contributors to useful or important products raises support for needed socioeconomic changes.
+
+    1.2.6. Con:
+    Income can be created by proposing consultancy and support, and/or a commercial version of the software.
+
+      1.2.6.1. Con:
+      These are two separate approaches. A commercial version is problematic because it usually artificially limits features to paying users. If the version for private-use only is feature-complete, it still often comes with restrictions such as maximum number of users. Requiring payment for commercial versions can make the software inferior to alternatives that don't and could often hinder corporate usage and progress.
+
+    1.2.7. Con:
+    There are many approaches [6] developers could use to make money.
+
+    1.2.8. Con:
+    Services like patreon.com [7] can be used to support individual software developers.
+
+      1.2.8.1. Con:
+      This does not work in practice in most cases.
+
+      1.2.8.2. Con:
+      This requires developers to give up their anonymity/pseudonymity.
+
+  1.3. Pro:
+  Open source software benefits the tech world.
+
+    1.3.1. Pro:
+    Open source software promotes collaboration and building a community around a project, which has numerous benefits.
+
+      1.3.1.1. Pro:
+      A real community is growing around open source software, and it is an opportunity to meet great people.
+
+      1.3.1.2. Pro:
+      Bringing the community into the project can speed up development.
+
+        1.3.1.2.1. Con:
+        Lengthy mailing list discussions about where to set priorities or coordinating and working with developers who work in their spare time and are thus unreliable, and other such issues can slow down development.
+
+    1.3.2. Pro:
+    Many scientific and R&D organizations make extensive use of free software (and contribute to or create [8] such) such as N [9]A [10]S [11]A [12], DLR [13], and many other [14] such organizations.
+
+    1.3.3. Pro:
+    Making the code available to everyone is a big contribution to the general tech world and allows easy code-reuse.
+
+      1.3.3.1. Pro:
+      Being able to use existing software or re-use code allows people and organizations of the tech industry to save time and effort and lower costs or reduce project requirements as they do not need to reinvent the wheel and can focus on the vehicle.
+
+      1.3.3.2. Pro:
+      Sharing the code allows better interoperability between various software systems.
+
+  1.4. Pro:
+  FOSS allows more rapid or extensive development than closed source because more people can get involved and more of the code can be changed, rather than only extensions that use its APIs.
+
+    1.4.1. Con:
+    This requires many or at least some to participate which even in large projects often doesn't occur. Example: Lutris [15] is a large FOSS project but only has one main developer and ~10 devs who substantially contributed to the code. Participation is often limited to mainly the Issues (bug reports, innovative ideas, and feature requests).
+
+      1.4.1.1. Con:
+      This could be changed if there were more rewards for contributing to useful or popular FOSS or for example if digital education made students contribute to existing FOSS projects for applied learning.
+
+    1.4.2. Pro:
+    Open source software allows building more configurability and extensions into and for software because more people with different needs and ideas can get involved. This makes the software more useful to more people and expands its applications.
+
+    1.4.3. Con:
+    The heartbleed bug [16] is an example of a critical open source software where a security problem was not fixed fast because people often only use the software and don't contribute to it
+
+      1.4.3.1. Con:
+      It is boring to fix security issues and does not benefit developers. Funded organizations and individuals could be paid to systematically audit and improve popular or selected open source software. After Log4j some U.S. government entities took note [17] of the (national-) security importance of such.
+
+  1.5. Pro:
+  FOSS accelerates innovation because other developers can build upon, readily reuse and get inspired by existing code.
+
+    1.5.1. Pro:
+    For example, free software allows people and organizations to rapidly try out new things [18] because they do not have to develop them from scratch.
+
+    1.5.2. Pro:
+    Open source software allows people to build apps on top of an existing software. These software can be combined.
+
+    1.5.3. Pro:
+    More people can develop in parallel as they can write extensions and changes at the same time.
+
+    1.5.4. Pro:
+    Open source enables companies, other organizations, and individuals to build on the software or parts of it.
+
+  1.6. Pro:
+  Open source benefits the science world and scientific progress.
+
+    1.6.1. Pro:
+    It accelerates science because scientists can build upon reused code from others or extend existing software or examine the code of projects and so on. This concerns scientific software but also software more generally if it is indirectly related to scientific progress [19].
+
+      1.6.1.1. Pro:
+      Countless major studies have their source code linked from the study, usually from a section in the paper like "Code availability" which links to a GitHub repo.
+
+      1.6.1.2. Con:
+      In many, possibly most, cases the software repos for studies get little activity and have few follow-ups that use their code.
+
+      1.6.1.3. Pro:
+      Generative and predictive AI (e.g. chemprop [20]) can help create medical compounds. In this field efficient collaboration is possible and important.
+
+      1.6.1.4. Pro:
+      Open source software can help better understanding or predicting highly complex interconnected systems such as in the case of the FOSS Geneformer [21] or BacterAI [22]. Because such software is too difficult to create anew every time and users may want to modify them or be in control of them (e.g. be able to see and trace the code), open source is the best approach.
+
+      1.6.1.5. Pro:
+      This allows replicating studies, which is important in science, as is being able to readily understand how exactly results were achieved.
+
+        1.6.1.5.1. Pro:
+        A "core aspect of research is that you can validate and build upon the results of other research groups" – that the used data sets and software are openly available [23] is beneficial and often required for that purpose.
+
+      1.6.1.6. Pro:
+      Publishing free software helps to exchange knowledge inside a research community and between different research communities [24]. With proprietary software, the specific underlying methodologies and methods are unknown or are not used, extended and investigated.
+
+  1.7. Pro:
+  When there is a free and open source software and an equivalent proprietary software, the FOSS will usually "win" over time as in becoming the de-facto standard, dominating the market/usage share, and being the most accessible recommended option. Making a software open source thus enables it to become the best software for a given functionality.
+
+    1.7.1. Con:
+    There are some cases where FOSS could be argued to have reached equivalence to proprietary software but has not yet become the de-facto standard, such as LibreOffice vs other Office suites and GNU/Linux on the desktop.
+
+      1.7.1.1. Con:
+      GNU/Linux on the desktop still has some problems to solve before it is truly equivalent. It can sometimes be difficult for beginners and gaming is not yet as well-supported as on Windows.
+
+    1.7.2. Pro:
+    FOSS is very popular among developers as well as the general public. Exemplary reasons for that include having a sense of being in control of one's data and machine, better privacy, better security, transparency, no costs for the product, and so on. Most people who know what FOSS is prefer such over proprietary software at least if functionality is equivalent.
+
+    1.7.3. Pro:
+    If free software is used, modified, extended, or developed, this can prevent "reinventing the wheel [25]". Proprietary software often implement the same functionality and algorithms over and over instead of developing only a few times as open source. Sometimes, when adequate FOSS is missing the same software is developed from the ground up for e.g. different specific clients many times.
+
+      1.7.3.1. Pro:
+      This wastes valuable time and effort of software developers whose contribution would be needed for countless popular or important open source software among other purposes.
+
+  1.8. Pro:
+  People are more motivated to contribute to platforms that use free software.
+
+    1.8.1. Pro:
+    If Wikipedia wasn't using free software, far fewer people would contribute to it or many would contribute much less. Knowing one's work is in the Commons rather than mostly benefiting one company is a large motivation, as is the larger likelihood of long-term persistence of one's contributions.
+
+    1.8.2. Con:
+    A lot of software-based platforms do not depend on users to contribute (like Wikipedia or StackExchange) rather than simply using their site (like Twitter or Netflix).
+
+    1.8.3. Con:
+    People contribute a lot to StackExchange sites, the largest Q&A sites network, even when only the content is free but the software is not.
+
+    1.8.4. Pro:
+    Such platforms are more likely to last a long time which also has effects on the software they use. For example, if a site goes down and it used open source software, it can be simply recreated by the community or another organization or team. Long durability could also come from contributors viewing it as the best most durable option due to its FOSS nature.
+
+  1.9. Pro:
+  The free and opensource software defends the original values of Internet.
+
+    1.9.1. Pro:
+    The first ideas for a structure that would become the internet was intended for information management [26] of scientific data.
+
+    1.9.2. Pro:
+    Tim Berners-Lee is opposed [27] to monetary incentives that go against other users' interests, such as disinformation or click bait.
+
+    1.9.3. Con:
+    "Original values" are not a good thing per se. Tradition and/or original mentality and ethical principles can be heavily flawed.
+
+    1.9.4. Con:
+    It is unclear whether anyone can specify what these "original values" were when the internet became commercially available.
+
+  1.10. Con:
+  Open source can sometimes lead to fragmentation [28], duplicating work, making standardization more difficult and reducing interoperability among other issues.
+
+    1.10.1. Pro:
+    This wastes valuable time and effort of open source developers whose contribution is needed in countless popular or important software.
+
+    1.10.2. Con:
+    A large diversity of software can be beneficial [29] as users and developers can pick the option that best suits their needs and there is no single point of failure or target of malicious influence.
+
+    1.10.3. Con:
+    By forking projects [30], the initial work is minimal and rather if the forked project is rather slow-moving its code-changes could be mirrored to the new project by for example manually going through the pull-requests.
+
+  1.11. Pro:
+  Using open source software can help ensure that public entities like the EU, nations, or public institutions do not become too dependent on other actors and maintain their sovereignty.[1 [31]][2 [32]][3 [33]][4 [34]][5 [35]][6 [36]][7 [37]]
+
+    1.11.1. Pro:
+    With open source one can store data locally or specify how where it is stored or to be stored.
+
+    1.11.2. Pro:
+    It enables federal actors to have control over the software that they use – with open source one can see and check its entire code and also change or if necessary fork it.
+
+    1.11.3. Pro:
+    This is a matter of digital sovereignty of states. Other actors include foreign and multinational companies and it is not wise for states to become dependent on them.
+
+  1.12. Con:
+  There may be exceptions in certain areas or types of software.
+
+    1.12.1. Pro:
+    Open source drone [38] and robotics [39] software could be particularly dangerous.
+
+    1.12.2. Pro:
+    -> See discussion #62470: Keeping advanced AI innovations closed source is safer and better for society than completely open sourcing AI.
+
+  1.13. Con:
+  Open source software could have intentional vulnerabilities in the code.
+
+    1.13.1. Con:
+    Open-source development usually involves the same process of reviewing the code before merging as closed-source projects.
+
+      1.13.1.1. Con:
+      For a part time developer it is very hard to verify that all code changes, especially if they include the usage of new libraries, are safe.
+
+        1.13.1.1.1. Con:
+        This assumes volunteer FOSS developers are part time developers.
+
+    1.13.2. Con:
+    If a serious vulnerability existed, it would be noticed faster in an open-source project.
+
+      1.13.2.1. Pro:
+      Those working on a closed-source project likely over-trust each other and may not even think about the idea of malicious code being placed in, whereas open-source contributors may have that in mind more than usual.
+
+      1.13.2.2. Pro:
+      Open-source software can be viewed by everyone, whereas closed-source software can only be read by a small number of people.
+
+      1.13.2.3. Con:
+      Whilst some open source projects have large numbers of contributors, it can often be the case that a well resourced closed source project will have more developers working on it than open source alternatives.
+
+      1.13.2.4. Con:
+      Having a vulnerability noticed faster also means that it is noticed faster by those who wish to exploit it.
+
+        1.13.2.4.1. Con:
+        In larger projects, the difficulty of exploiting these vulnerabilities would be much higher than otherwise because more people can audit the code or create issues and bots can audit the code.
+
+        1.13.2.4.2. Con:
+        Latent bugs will inevitably be discovered, however, exposing code to a larger group of people means it has a higher probability of being handled safely.
+
+          1.13.2.4.2.1. Pro:
+          The hacker ethic [40] aims at world improvement.
+
+  1.14. Pro:
+  Without a wide audience of impartial reviewers such as open source software has, users must fully trust a corporate entity who may not have the users best interest in mind.
+
+    1.14.1. Con:
+    Without reproducible builds [41], people still have to trust various entities that the software actually matches the source code. For example, a company could simply add a backdoor on top of the open source code before releasing the software or a software distribution tool like PlayStore can deliver malicious versions to users.
+
+      1.14.1.1. Con:
+      Reproducible builds are only possible for open source software.
+
+      1.14.1.2. Con:
+      Many Linux desktop software packages are already reproducible.
+
+    1.14.2. Pro:
+    The open source operating system Linux is built for security by design with a strict division of access rights [42]. The code is transparent, scrutinized by many developers, and there are readily available ways to further improve the security through sandboxing and so on. There only is little malware that is a threat to Linux users.
+
+  1.15. Con:
+  Free software isn't as good as paid software.
+
+    1.15.1. Con:
+    Open source or "free" software (free software foundation meaning) does not in itself mean free. Free software can still be commercial. This argument is irrelevant.
+
+      1.15.1.1. Pro:
+      Google for example ships lots of products for free.
+
+    1.15.2. Con:
+    This only concerns some software but not all of it and even in those cases that could change over time. For example, GIMP could become as good as Photoshop.
+
+    1.15.3. Con:
+    Linux is a free software, and it is more used than Windows or Mac. Usage share of operating system on Wikipedia [43]
+
+      1.15.3.1. Con:
+      The majority of corporate Linux use is RHEL [44], which is not free and comes with a support contract.
+
+    1.15.4. Pro:
+    Libre software often starts out in a beta-testing version, which turns off casual users.
+
+      1.15.4.1. Con:
+      Later versions are generally as good as any proprietary software.
+
+    1.15.5. Pro:
+    Gimp, the leading open-source photo editor, has fewer features [45] than the proprietary leader Photoshop, as well as being less user-friendly [46].
+
+    1.15.6. Pro:
+    FOSS desktop adoption has always been and is next to nothing compared to Windows and OSX adoption
+
+      1.15.6.1. Con:
+      That's not necessarily because FOSS desktop operating systems isn't as good in some respects but may be due to other reasons such as habit, difficulties in switching and popularity.
+
+    1.15.7. Con:
+    There are many cases where free software is better in many or all respects than their proprietary equivalents.
+
+      1.15.7.1. Pro:
+      Linux does not have built-in privacy intrusion like Windows 11 and other common operating systems.
+
+      1.15.7.2. Pro:
+      Linux operating system can be customized much more [47] than what people are used to with Windows or Apple.
+
+      1.15.7.3. Pro:
+      Linux operating systems can be used to get old computers running fairly performantly [48] and still be secure.
+
+    1.15.8. Pro:
+    More software is supported by the more widely used Windows compared to the free Linux.
+
+      1.15.8.1. Con:
+      There is an open source substitute for essentially each of those.
+
+      1.15.8.2. Con:
+      More and more programs now also work under Linux and the number is increasing [49].
+
+      1.15.8.3. Con:
+      At worst case one could use a virtual machine to get the software running nevertheless.
+
+        1.15.8.3.1. Con:
+        These can be relatively difficult to set up.
+
+        1.15.8.3.2. Con:
+        The performance is much lower and there can be technical issues.
+
+      1.15.8.4. Con:
+      One can use Wine [50] to get many Windows applications running under Linux.
+
+    1.15.9. Pro:
+    The city of Munich, started migrating all their desktops to Linux, gave up and is now reverting back to Windows. LiMux [51]
+
+      1.15.9.1. Con:
+      Microsoft may have lobbied for that, and the reasons may not be issues with technical functionality.
+
+        1.15.9.1.1. Pro:
+        Microsoft's moved its headquarters to Munich at that time and a former Munich mayor has elaborated on earlier efforts Microsoft made to retain their contract with the city. Many have [52] concluded [53] that this decision was a political rather than a rational or functionality-based one.
+
+      1.15.9.2. Con:
+      The fact that the city of Munich abandoning LiMux and Microsoft moving their German headquarters to Munich both happened within a short timerange makes it hard to believe that the quality of free software was the main driver for abandoning LiMux, but instead also political reasons played a key role. winfuture.de [54]
+
+        1.15.9.2.1. Pro:
+        The migration to Microsoft will cost approximately 86 million EUR over a timespan of 6 years [55].
+
+          1.15.9.2.1.1. Con:
+          Assuming this is the real cost, with each migration the costs would get brought down because the problems have been solved once. For example, the required software has been built afterwards, data migration processes/scripts have been developed or relevant questions were posted or answered on Q&A sites. Expertise and guides or tools that help with migration would also proliferate with each such migration.
+
+  1.16. Con:
+  Licensing options for open source software are complex.
+
+    1.16.1. Con:
+    There are multiple [56] websites [57] dedicated to helping you understand and choose the right license.
+
+    1.16.2. Con:
+    Proprietary software licenses are often longer than open source licenses and unique to each program. They are more difficult [58] to read and understand.
+
+Sources:
+[1] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[2] https://github.com/PayDevs/awesome-oss-monetization
+[3] https://www.sciencedirect.com/science/article/abs/pii/S0959652618335236
+[4] https://iopscience.iop.org/article/10.1088/1748-9326/ab842a
+[5] https://researcharchive.lincoln.ac.nz/bitstream/handle/10182/14001/Leap%2057%20-%20Degrowth%2c%20green%20growth%2c%20a-growth%20and%20post-growth.pdf?sequence=1&isAllowed=y
+[6] https://github.com/PayDevs/awesome-oss-monetization
+[7] https://www.patreon.com/
+[8] https://code.nasa.gov/
+[9] https://www.zdnet.com/article/fedoras-in-space-red-hat-helps-with-nasas-artemis-lunar-missions/
+[10] https://www.zdnet.com/article/to-infinity-and-beyond-linux-and-open-source-goes-to-mars/
+[11] https://mars.nasa.gov/news/8982/meet-the-open-source-software-powering-nasas-ingenuity-mars-helicopter/?site=insight
+[12] https://www.zdnet.com/to-the-space-station-and-beyond-with-linux-7000014958/
+[13] https://fsfe.org/news/2023/news-20231102-01.html
+"Free Software is an important basis for DLR’s software development efforts. There is likely no software project which does not rely on at least one Free Software library or uses a Free Software tool to aid in the process of software development"
+[14] https://en.wikipedia.org/wiki/List_of_Linux_adopters#Scientific_institutions
+[15] https://github.com/lutris/lutris/graphs/contributors
+[16] https://en.wikipedia.org/wiki/Heartbleed
+[17] https://www.zdnet.com/article/after-log4j-white-house-worries-about-the-next-big-open-source-flaw/
+[18] https://fsfe.org/news/2023/news-20231102-01.html
+"Tobias Schlauch: Free Software is an important basis for DLR’s [The German Aerospace Center] software development efforts. There is likely no software project which does not rely on at least one Free Software library or uses a Free Software tool to aid in the process of software development. Thus, Free Software helps us to rapidly try out new things because we do not have to develop them from scratch. Besides these more efficiency-related aspects, publishing Free Software in the research domain helps to exchange knowledge inside a research community and between different research communities. In this way, Free Software can be a driver for innovation in research."
+[19] https://commons.wikimedia.org/wiki/Category:Scientific_progress
+[20] https://github.com/chemprop/chemprop
+[21] https://huggingface.co/ctheodoris/Geneformer
+[22] https://interestingengineering.com/science/revolutionizing-scientific-experimentation-artificial-intelligence
+[23] https://fsfe.org/news/2023/news-20231102-01.html
+[24] https://fsfe.org/news/2023/news-20231102-01.html
+"Tobias Schlauch: Free Software is an important basis for DLR’s [The German Aerospace Center] software development efforts. There is likely no software project which does not rely on at least one Free Software library or uses a Free Software tool to aid in the process of software development. Thus, Free Software helps us to rapidly try out new things because we do not have to develop them from scratch. Besides these more efficiency-related aspects, publishing Free Software in the research domain helps to exchange knowledge inside a research community and between different research communities. In this way, Free Software can be a driver for innovation in research."
+[25] https://en.wikipedia.org/wiki/Reinventing_the_wheel
+[26] https://www.w3.org/History/1989/proposal.html
+[27] https://www.theguardian.com/technology/2019/mar/12/tim-berners-lee-on-30-years-of-the-web-if-we-dream-a-little-we-can-get-the-web-we-want
+[28] https://www.kialo.com/open-source-can-lead-into-too-much-fragmentation-58221.14
+[29] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+"We already reported at the beginning of the year that there is a huge selection of Linux distributions. There are distributions that offer a really wide range of functions, or just the standard functions, as well as well-known and popular distributions, exotics, etc. There is a suitable Linux operating system for every need and every idea, and even old computers can be revitalized with Linux."
+[30] https://en.wikipedia.org/wiki/Fork_\(software_development\)
+[31] https://www.unicef.org/innovation/stories/open-source-digital-sovereignty
+[32] https://joinup.ec.europa.eu/collection/open-source-observatory-osor/news/digital-sovereignty
+[33] https://www.gnu.org/philosophy/free-software-even-more-important.html
+[34] https://digital-strategy.ec.europa.eu/en/library/recommendations-and-roadmap-european-sovereignty-open-source-hardware-software-and-risc-v
+[35] https://www.brookings.edu/research/the-geopolitics-of-ai-and-the-rise-of-digital-sovereignty/
+[36] https://www.euractiv.com/section/digital/news/french-government-seeks-to-speed-up-deployment-of-open-source/
+[37] https://commons.wikimedia.org/wiki/File:The_impact_of_Open_Source_Software_and_Hardware_on_technological_independence,_competitiveness_and_innovation_in_the_EU_economy.pdf
+[38] https://doi.org/10.1126%2Fscirobotics.abl6259
+[39] https://en.wikipedia.org/wiki/Open-source_robotics
+[40] https://en.wikipedia.org/wiki/Hacker_ethic#The_hacker_ethics
+[41] https://reproducible-builds.org/
+[42] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[43] https://en.wikipedia.org/wiki/Usage_share_of_operating_systems#Worldwide_device_shipments
+[44] https://www.reddit.com/r/redhat/comments/7tzj7x/why_most_of_the_big_companies_use_red_hat_os_not/
+[45] https://www.makeuseof.com/tag/can-photoshop-gimp-cant/
+[46] https://ecommerce-platforms.com/articles/if-gimp-is-so-good-why-does-everyone-use-photoshop
+[47] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[48] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+"Of course you can run an old Windows system on an old computer and play old games, for example - as long as the device is not connected to the Internet, everything is fine. This is because there is no longer any support for old systems. The situation is different with a Linux distribution. There are many systems that are also suitable for old computers and continue to be supplied with updates. The distributions do not take up so much space, so that even old devices can cope well with them. So if you don’t want to throw your laptop or PC on the scrap heap just yet because it still works well as a gaming PC for the kids, you can recycle a bit here."
+[49] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[50] https://en.wikipedia.org/wiki/Wine_\(software\)
+[51] https://en.wikipedia.org/wiki/LiMux
+[52] https://itsfoss.com/munich-linux-failure/
+[53] https://www.zdnet.com/article/linux-not-windows-why-munich-is-shifting-back-from-microsoft-to-open-source-again/
+[54] https://winfuture.de/news,102016.html
+[55] https://winfuture.de/news,100761.html
+[56] https://opensource.org/licenses
+[57] https://itsfoss.com/open-source-licenses-explained/
+[58] https://www.maketecheasier.com/open-source-vs-proprietary-license/

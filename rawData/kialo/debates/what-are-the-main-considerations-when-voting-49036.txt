@@ -1,0 +1,358 @@
+Discussion Name:
+What are the main considerations when voting?
+
+1. Question:
+What should be the main considerations when voting?
+
+  1.1. Thesis:
+  Which of my biases are influencing my decision (e.g. confirmation bias. In-group favouritism.)
+
+    1.1.1. Pro:
+    Citizens who base their vote on intergroup bias [1] tend to be irrationally loyal to and forgiving of our/their own group while irrationally hateful of the other group.
+
+    1.1.2. Con:
+    It is futile to consider personal biases when their influence on decision-making can never be negated
+
+      1.1.2.1. Con:
+      Even if biases cannot be completely removed, they can be effectively mitigated through different strategies.
+
+        1.1.2.1.1. Pro:
+        A study on racial biases found that awareness is sufficient to neutralize [2] their influence on decision-making.
+
+      1.1.2.2. Pro:
+      Overconfidence as an example of one of the many cognitive biases or "various flaws that bedevil decision-making... is built so deeply into the structure of the mind that you couldn’t change it without changing many other things”."https://www.theguardian.com/books/2015/jul/18/daniel-kahneman-books-interview [3]
+
+  1.2. Thesis:
+  Whether I understand well enough the different options available to choose from.
+
+    1.2.1. Pro:
+    This is important because most people make voting decisions merely based on family history [4].
+
+      1.2.1.1. Con:
+      This may not be entirely attributable to family influence, as there appears to be a genetic basis to voting behaviors.
+
+        1.2.1.1.1. Pro:
+        Genes can predict [5] whether individuals will vote [6].
+
+        1.2.1.1.2. Pro:
+        Genes influence whom [7] we vote for.
+
+    1.2.2. Pro:
+    Most people could put enough time and effort into learning and understanding broadly the different options available.
+
+      1.2.2.1. Pro:
+      The majority of fuman brains are capable of change and learning- this is known as brain plasticity (known also as neuroplasticity) [8]
+
+      1.2.2.2. Pro:
+      The majority of people spend less time working than previous generations [9] (and therefore potentially have more time for leisure and/or education)
+
+      1.2.2.3. Con:
+      People cannot be expected to put in time and effort into learning what they think they already understand well enough. (See availability cascade (cognitive bias [10]) and shared information bias [11])
+
+        1.2.2.3.1. Pro:
+        If a person has been constantly exposed to information about a single particular political narrative through media (including when they were young and were less likely to have the tools to analyse or debate the information they're being exposed to) why would they challenge this view of the world?
+
+    1.2.3. Con:
+    Are the options presented showing both pros and cons of suggested changes or actions?
+
+    1.2.4. Pro:
+    It is only when we understand the range of choices and what they mean that we can vote meaningfully.
+
+  1.3. Thesis:
+  Whether the candidate's values matches my own
+
+    1.3.1. Pro:
+    It would be absurd to vote for a candidate whose values contradict my own.
+
+      1.3.1.1. Con:
+      And yet as stated elsewhere in the discussion, few voters are likely to agree with every single value a candidate has. (And so it's not absurd to vote for a candidate whose few values contradict my own if there are other values the voter shares with the candidate that seem more important.) See kialo.com [12]
+
+    1.3.2. Con:
+    This could prove disastrous if voters hold values that are otherwise immoral or unethical.
+
+    1.3.3. Con:
+    It is unlikely that a candidate and a voter will match on every value relevant to voting decision making.
+
+      1.3.3.1. Pro:
+      It is more likely that voters will internalize the values endorsed by their favored candidates [13].
+
+    1.3.4. Con:
+    Candidates may say one thing but do something else. Relying on candidates' expressed values can render one blind to their hypocritical lifestyles.
+
+      1.3.4.1. Pro:
+      Republicans consider themselves to be the protector of traditional family values, but Trump's marital history [14] runs counter to such principles.
+
+    1.3.5. Con:
+    One's vote [15] impacts not just one's own life but also the lives of others. Therefore, voters should not base their decision simply upon personal values and committments.
+
+      1.3.5.1. Con:
+      An individual vote [16] usually has no significant impact on others.
+
+      1.3.5.2. Con:
+      Across party lines, values are justified based on their implications for greater good.
+
+        1.3.5.2.1. Pro:
+        As an example, same-sex marriage supporters may argue that marriage equality would empower the LGBT community, whereas their opponents may fear that such strides would threaten the traditional model of family, which, they claim, is the basic building block of society.
+
+      1.3.5.3. Pro:
+      One must vote for parties that empower individual citizens to make their own decisions about their own lives, rather than for parties that make value-driven policies, which limit the options available to the general public.
+
+  1.4. Thesis:
+  The extent to which the political views of each party align with the current state of scientific knowledge.
+
+    1.4.1. Pro:
+    Political "opinions" such as climate change denial could prove disastrous to humanity. Thus, citizens have a duty to not vote for parties espousing such opinions.
+
+    1.4.2. Pro:
+    A lack of scientific literacy underlies political views that marginalize people based on their characteristics such as socioeconomic, gender, sexual orientation, and race. Voting for parties with such views contributes to their oppression.
+
+    1.4.3. Pro:
+    Disregard for scientific opinion [17] amid the COVID-19 pandemic resulted in hundreds of thousands of avoidable deaths [18].
+
+      1.4.3.1. Pro:
+      President Jacinda Arden who has been lauded for her excellent handling of the outbreak relied on science [19] and scientific expertise [20].
+
+    1.4.4. Con:
+    Scientific opinion changes across time. Thus, a visionary politician may lose the opportunity to move society forward, simply because their scientific opinion on a given subject is incorrect.
+
+    1.4.5. Con:
+    Requiring politics-science alignment could encourage politicians or political parties to fund studies to generate findings that suit their preferred political narrative.
+
+      1.4.5.1. Con:
+      This would be a positive thing as then more scientific data would be available, enabling better-informed decision-making.
+
+        1.4.5.1.1. Pro:
+        All parties could do so. Ultimately, it would result in a more scientific decision-making.
+
+      1.4.5.2. Con:
+      They could already do so but this is rarely done as such studies may find results contradicting their views or because scientific organizations and people do not allow such funding. They usually only fund reports that involve some research and even that relatively rarely.
+
+    1.4.6. Con:
+    Not all subjects of political debate and decision-making such as EU migration policy questions have been sufficiently studied with scientific papers and data to be able to evaluate how well the views align with scientific opinion.
+
+      1.4.6.1. Pro:
+      In such cases, one can only check whether certain individual claims such as those about public opinion or crime rates are backed by such data but the factors in that topic are not limited to these and e.g. overall policies haven't been studied.
+
+    1.4.7. Pro:
+    If the views already fail to align with robust scientific conclusions and data, then their views would be heavily distorted as that is a baseline to which all parties should be aligned to. There is no scientific opinion and parties could also base their views on minority/nondominat theories as long as these are backed by science and not refuted.
+
+  1.5. Thesis:
+  There is only one rational consideration which should be uppermost in voters' minds: "What's in it for me?"
+
+    1.5.1. Con:
+    Considering "What's in it for me?" may lead people to neglect considering the impact on their wider communities.
+
+    1.5.2. Pro:
+    Ensuring government benefits citizens on an individual level is likely to lead to a more effective form of government overall.
+
+  1.6. Thesis:
+  What the vote actually means and how it weighed... Ie. Is the vote is advisory/consultative or binding or something else?
+
+  1.7. Thesis:
+  A single issue (or a few) that could override all other issues.
+
+    1.7.1. Con:
+    Voters should refrain from making decisions based on a party's stand on a given issue because the underlying value may run counter to the party's stand on another independent issue.
+
+      1.7.1.1. Pro:
+      Republicans are largely anti-abortion because they believe that life [21] is precious, but they also tend to oppose gun regulations, which could reduce the number of deaths caused by guns substantially.
+
+  1.8. Thesis:
+  What the chance of winning is for the preferred candidate.
+
+    1.8.1. Con:
+    Voters often draw conclusions about who is likely to win based on poll results, which are often wrong [22], as was the case with the 2016 presidential elections in the US.
+
+      1.8.1.1. Con:
+      The polls were right in that, even though the electoral college votes favored Trump, the popular vote [23] was won by Clinton.
+
+      1.8.1.2. Pro:
+      The rate of accuracy with which polls predict election outcomes is 60% [24]--only a little more than what would be expected by chance (i.e., a 50-50).
+
+        1.8.1.2.1. Pro:
+        Poll accuracy is largely dependent on methodological considerations, such as sample representativeness [25], which can be difficult to achieve.
+
+          1.8.1.2.1.1. Pro:
+          How the survey questions are phrased [26] influence poll outcomes.
+
+            1.8.1.2.1.1.1. Pro:
+            Poll questions can sometimes be deliberately phrased [27] to serve as a leading question.
+
+          1.8.1.2.1.2. Con:
+          New research findings that enhance our understanding of the methodological factors that adversely affect political accuracy could help surveyors develop better surveys [28] that yield more accurate results.
+
+            1.8.1.2.1.2.1. Pro:
+            There is evidence to suggest that asking voters whom others will vote for [29] yields more reliable poll results than questions that ask them to name whom they intend to vote for.
+
+            1.8.1.2.1.2.2. Pro:
+            Algorithms developed based on these findings have been found to be superior [30] to traditional polling strategies, when it comes to the accuracy of poll results.
+
+          1.8.1.2.1.3. Pro:
+          Scientific [31] surveys predict election outcomes more accurately than nonscientific surveys.
+
+      1.8.1.3. Pro:
+      Politically motivated polling agencies can distort poll results to influence voter behaviors.
+
+        1.8.1.3.1. Pro:
+        Poll results influence voter [32] decision-making.
+
+          1.8.1.3.1.1. Pro:
+          Biased poll results influence voter decisions even when they are informed about the bias [33].
+
+        1.8.1.3.2. Con:
+        Few voters change sides [34] following exposure to poll results that cast their preferred candidate in an unfavorable light.
+
+          1.8.1.3.2.1. Con:
+          As the study authors themselves have noted, the percentage of voters might be small but significant enough to sway an election in the opposite direction.
+
+      1.8.1.4. Con:
+      Many voters mistrust election poll results. In one study, they considered them to be "unreliable and useless [35]."
+
+    1.8.2. Con:
+    Because many voters live in partisan information bubbles, they draw incorrect conclusions [36] about the voting behaviors of others.
+
+      1.8.2.1. Pro:
+      Information gerrymandering [37] can bias experimental and real-world election outcomes.
+
+    1.8.3. Pro:
+    Individual votes are unlikely to make any difference in the outcome of an election.
+
+      1.8.3.1. Con:
+      And yet in the event of a tie or an agreed percentage needed to win, one individual vote can make all the difference in the outcome of an election.
+
+    1.8.4. Pro:
+    A vote cast for a candidate with low odds of winning is a vote wasted.
+
+      1.8.4.1. Con:
+      Even if in the short term the vote might be considered 'wasted', in the long term, if enough people vote for a candidate with low odds of winning, it will increase the chance of more people noticing this candidate as an option and supporting them to win a future election.
+
+      1.8.4.2. Pro:
+      Most election campaigns are, in essence, a battle between two parties. Therefore, irrespective of how much one may dislike or disagree with the two parties, one must refrain from voting for a third candidate or choosing a "None of the above [38]" (NOTA) option.
+
+        1.8.4.2.1. Con:
+        Voters choose the NOTA option as an expression of protest [39].
+
+        1.8.4.2.2. Con:
+        Including a NOTA option increases voter participation [40].
+
+        1.8.4.2.3. Pro:
+        Where a NOTA option is presented to voters and receives the most votes, the candidate with the next highest [41] number of votes will be declared the winner.
+
+          1.8.4.2.3.1. Con:
+          This is only part of the rules deciding on what happens what to do faced with NOTA. Alternatives could exist for re-voting, or changing the entire voting system when NOTA has the highest vote.
+
+  1.9. Thesis:
+  Current injustices that would be reinforced or challenged by voting for a certain party.
+
+    1.9.1. Pro:
+    Example: (UK) It's been suggested that members of the government have given preferential treatment to their own business contacts during the covid pandemic. Guardian News article [42] So an argument for a future election could be that if you vote for the government with this seemingly in-group thinking and favoured treatment you are condoning them to continue doing it.
+
+    1.9.2. Pro:
+    Should a party/authority with more radical views win, it shifts perceptions of what is acceptable and what is the norm, then allowing more radical ideas and actions to take place. See overton window [43]
+
+    1.9.3. Pro:
+    Citizens in a democracy [44] have a duty to vote to avoid complicity with injustice and therefore are required to vote for those policies that combat injustices.
+
+      1.9.3.1. Con:
+      Voting does not necessarily avoid complicity with injustice. In fact, voting may support injustices whereas abstaining from voting may lower the risk of supporting injustices.
+
+        1.9.3.1.1. Pro:
+        If citizens are unaware of injustices or how their voting reinforces current systems leading to injustice, there is a higher likelihood of them voting in ignorance for options that are complicit with injustice.
+
+    1.9.4. Con:
+    "Injustice" is a rather nebulous term, and each party accuses the other of perpetuating injustice.
+
+      1.9.4.1. Pro:
+      The issue of abortion is a good example. Specifically, abortion access can be construed as injustice against fetuses, and abortion restrictions can be construed as injustice against women.
+
+    1.9.5. Pro:
+    It is immoral to vote for a candidate who is expected to make decisions that would perpetuate or turn a blind eye to injustice.
+
+  1.10. Thesis:
+  The time I have to educate myself on the nuances between the different options/parties.
+
+    1.10.1. Pro:
+    Voters have a duty to vote for what they perceive as the best outcome [45], and that they make this decision in an informed and rational way.
+
+    1.10.2. Con:
+    There are sometimes more options and implications than a voter can be expected to sufficient information about.
+
+  1.11. Thesis:
+  The personal reputation of the candidate.
+
+    1.11.1. Pro:
+    The individuals should be 'upstanding' citizens- trustworthy and competent to do what they have agreed to set and do
+
+    1.11.2. Con:
+    Reputation isn't as important as a candidate's platform. Some people could have a good reputation but poor quality policies.
+
+    1.11.3. Con:
+    Reputation is a subjective perception, not an indication of objective facts. It would be unwise to base voting decisions on a person's reputation.
+
+      1.11.3.1. Pro:
+      Politicians can use reputation management strategies [46] to effectively influence how the public perceives them.
+
+  1.12. Thesis:
+  Whether the candidate is the best for the majority or a minority (who will be impacted by their policies).
+
+    1.12.1. Con:
+    Perceptions of the impact of a candidate are subjective judgments and expectations, which may prove to be wrong once they are elected.
+
+    1.12.2. Pro:
+    Voters [47] should choose based on collective interests of the community rather than personal preferences.
+
+Sources:
+[1] https://plato.stanford.edu/entries/voting/#OtheReasVote
+[2] https://www.iza.org/publications/dp/7945/awareness-reduces-racial-bias
+[3] https://www.theguardian.com/books/2015/jul/18/daniel-kahneman-books-interview
+[4] https://www.nytimes.com/2016/11/07/well/family/what-really-makes-us-vote-it-may-be-our-parents.html
+[5] https://www.journals.uchicago.edu/doi/10.1017/S0022381608080638
+[6] https://www.scientificamerican.com/article/the-genetics-of-politics/
+[7] https://www.theguardian.com/science/2015/apr/15/do-our-genes-tell-us-how-to-vote-study-of-twins-says-they-might
+"[T]he findings of this study suggest that our choices at the polling booth may not be as free or rational as we would like to believe."
+[8] https://en.m.wikipedia.org/wiki/Neuroplasticity
+[9] https://ourworldindata.org/working-hours
+[10] https://en.wikipedia.org/wiki/Availability_cascade
+[11] https://en.wikipedia.org/wiki/Shared_information_bias
+[12] https://www.kialo.com/a-single-issue-or-a-few-that-could-override-all-other-issues-49036.3?path=49036.0~49036.3
+[13] https://www.vox.com/policy-and-politics/2018/1/30/16943786/trump-changed-public-opinion-russia-immigration-trade
+"And yet Trump has nonetheless reshaped American public opinion across a number of topics. Political scientists have known for decades that political elites like presidents help form public opinion, especially among supporters, and evidence has recently begun to accumulate suggesting that people’s opinions follow those of leaders they respect more often than vice versa. That is, it’s likelier for voters to follow elite opinion than for politicians to follow public opinion."
+[14] https://www.wiscnews.com/baraboonewsrepublic/opinion/columnists/nash-column-trump-a-terrible-frontman-for-the-family-values-party/article_626b7e0b-c52f-5d2c-9473-fb20b5803dca.html
+"The party of family values elected a man who displays fewer family values and less morality than any other president in recent history."
+[15] https://plato.stanford.edu/entries/voting/#EpisEthiVoti
+[16] http://Her individual bad vote is of no consequence—just as an individual shot is of no consequence
+[17] https://www.nature.com/articles/d41586-020-03035-4
+[18] https://www.businessinsider.in/politics/world/news/damning-analysis-of-trumps-pandemic-response-suggested-40-of-us-covid-19-deaths-could-have-been-avoided/articleshow/80868530.cms
+[19] https://www.forbes.com/sites/brucelee/2020/10/17/how-science-helped-jacinda-ardern-labor-party-dominate-new-zealand-election-control-covid-19-coronavirus/
+[20] https://www.bbc.com/news/world-asia-52344299
+[21] https://www.stltoday.com/opinion/mailbag/letter-pro-life-advocates-are-hypocritical-for-being-pro-gun/article_f6770abc-3b6e-588a-af8a-c1e515405469.html
+[22] https://www.scientificamerican.com/article/why-polls-were-mostly-wrong/
+[23] https://www.redlands.edu/bulldog-blog/2020/october-2020/are-election-polls-accurate/
+[24] https://newsroom.haas.berkeley.edu/research/election-polls-are-95-confident-but-only-60-accurate-berkeley-haas-study-finds/
+"[A]n analysis of 1,400 polls from 11 election cycles found that the outcome lands within the poll’s result just 60% of the time. And that’s for polls just one week before an election—accuracy drops even more further out."
+[25] https://www.redlands.edu/bulldog-blog/2020/october-2020/are-election-polls-accurate/
+[26] https://www.redlands.edu/bulldog-blog/2020/october-2020/are-election-polls-accurate/
+[27] https://blog.cengage.com/an-exercise-on-question-wording-and-political-polling/
+"A DNC Survey from 2020 asks voters to list the aspects of the Trump presidency they found most disturbing. By assuming voters found the presidency disturbing, they make assumptions that don’t exactly follow good polling practice."
+[28] https://newsroom.haas.berkeley.edu/research/election-polls-are-95-confident-but-only-60-accurate-berkeley-haas-study-finds/
+[29] https://theconversation.com/election-polls-are-more-accurate-if-they-ask-participants-how-others-will-vote-150121
+[30] https://theconversation.com/election-polls-are-more-accurate-if-they-ask-participants-how-others-will-vote-150121
+"One algorithm, called the “Bayesian Truth Serum,” gives more weight to the answers of participants who say their voting intentions, and those of their social circles, are relatively more prevalent than people in that state think. Another algorithm, called a “full information forecast,” combines participants’ answers across several poll questions to incorporate information from each of them. Both methods largely outperformed the traditional polling question and the predictions from an average of polls."
+[31] https://www.apa.org/research/action/speaking-of-psychology/voter-behavior
+"Scientific surveys involve truly random samples of people and that methodology, done with what's called random digit dialing where we generate random numbers to call all possible landlines and cellphones with known probabilities. That method has produced startlingly accurate pre-election predictions for decades. And in fact, that method worked beautifully in 2016. The polls done during the last week before the election, either national polls or state polls, predicted the outcomes for President Trump and for Secretary Clinton with about 1 percentage point of error, just about exactly right."
+[32] https://www.gsb.stanford.edu/insights/how-polls-influence-behavior
+[33] https://www.le.ac.uk/economics/research/RePEc/lec/leecon/dp19-06.pdf
+[34] https://www.cambridge.org/core/journals/italian-political-science-review-rivista-italiana-di-scienza-politica/article/abs/impact-of-exposure-to-preelection-polls-on-voting-behaviour/7A57514ED5427D10C37351D212F0A445
+[35] https://www.cambridge.org/core/journals/italian-political-science-review-rivista-italiana-di-scienza-politica/article/abs/impact-of-exposure-to-preelection-polls-on-voting-behaviour/7A57514ED5427D10C37351D212F0A445
+[36] https://news.mit.edu/2019/information-gerrymandering-influences-voters-0904
+[37] https://news.mit.edu/2019/information-gerrymandering-influences-voters-0904
+[38] https://en.wikipedia.org/wiki/None_of_the_above
+[39] https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3280591
+[40] https://epub.wu.ac.at/7522/
+[41] https://en.wikipedia.org/wiki/None_of_the_above_\(India\)#:~:text=percent%20NOTA%20voters.-,Responses,the%20highest%20number%20of%20votes.
+[42] https://www.theguardian.com/world/2020/dec/03/government-secrecy-over-huge-covid-contracts-completely-unnecessary-say-critics
+[43] https://en.m.wikipedia.org/wiki/Overton_window
+[44] https://plato.stanford.edu/entries/voting/#MoraObliVote
+[45] https://plato.stanford.edu/entries/voting/#EpisEthiVoti
+[46] https://blog.reputationx.com/political-reputation-management
+[47] https://plato.stanford.edu/entries/voting/#MoraObliVote

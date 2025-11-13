@@ -1,0 +1,233 @@
+Discussion Name:
+Anarchist Economies: Universal Unit of Account?
+
+1. Thesis:
+A working economy needs a Universal Unit of Account [1]
+
+  1.1. Con:
+  Who in their right mind could ever in trust central unit management?!!! Statism is the enemy of free people. Concentrations of power call for a degree of character, integrity and trust that humanity has never demonstrated.
+
+  1.2. Con:
+  In the context of anarchist economic theories, the concept of a universal unit of account—whether it is a form of circulating money or non-circulating tokens based on hours of work—poses significant challenges and may ultimately undermine the principles of freedom and solidarity that are central to anarchist ideals. An anarchist economy, grounded in the values of decentralization, voluntary cooperation, and mutual aid, may function more effectively without a universal unit of account.
+
+  1.3. Pro:
+  It's needed for an efficient economy since it allows any exchange based systeme i.e. the only one beside gift or theft, to be as efficient as possible. As it is a symbolic representation of the value of things, it allows its discretization, and it allows for a common valuation of everything, disambiguating exchanges
+
+    1.3.1. Con:
+    There are other ways of efficient distribution besides exchange, gift, and theft. E.g. needs based distribution, commons, library methods.
+
+    1.3.2. Con:
+    Needs based distribution is effective (in terms of distribution to where it is needed) and doesn't need a UUA.
+
+  1.4. Pro:
+  Markets and prices regulate access to scarce products/services by increasing the prices of scarce products.
+
+    1.4.1. Con:
+    Requiring money (or similar) to get a product/service is against the principle of "each according to their need".
+
+    1.4.2. Pro:
+    E.g. emission markets/CO₂ certificates can be a tool to reduce carbon emissions.
+
+    1.4.3. Con:
+    Markets are prone to crisis [2] and thus don't work reliably.
+
+  1.5. Con:
+  Most concepts advocating a universal unit of account, also include ideas of work remuneration. Remuneration has negative aspects.
+
+    1.5.1. Pro:
+    The idea of work remuneration is contrary to the idea of distribution based on need.
+
+      1.5.1.1. Pro:
+      The idea of work remuneration requires additional social welfare regulations (i.e. pity) for those who can't work (a lot). That's ableist.
+
+      1.5.1.2. Pro:
+      Remuneration requires distinctions of work and non-work which can lead to unnecessary disputes.
+
+      1.5.1.3. Pro:
+      This could lead to unnecessary conflicts about slow working and "qualified" vs "unqualified" work.
+
+      1.5.1.4. Con:
+      Some anarchist models [3] suggest work remuneration only for optional additional work hours to get an extra quota of luxury goods, while the basic needs are covered without work remuneration. According to these concepts, distribution based on need does not conflict with work remuneration.
+
+        1.5.1.4.1. Con:
+        As human needs are diverse (e.g. able bodied or not), defining which goods/services fall into the basic needs and which in the luxury category is problematic.
+
+        1.5.1.4.2. Con:
+        The idea of extra benefit for those who do additional work seems contrary to the idea of solidarity.
+
+          1.5.1.4.2.1. Pro:
+          People who are capable and willing to do extra work will already get social recognition.
+
+    1.5.2. Pro:
+    Remuneration is an external motivation. Internal motivation is better.
+
+    1.5.3. Con:
+    Work remuneration is a way of getting unpopular work done.
+
+      1.5.3.1. Con:
+      Work remuneration is a hidden form of pressure that only works as long as people are unable to fulfill their needs otherwise. I.e. the economy needs to keep basic needs unfulfilled to function.
+
+    1.5.4. Pro:
+    Fair remuneration is not possible: you can't tell who had which part in the production, as the value contributions usually can't be quantified and as production also depends on the discoveries and work of previous generations.
+
+  1.6. Pro:
+  Distribution without a universal unit of account is too complicated and thus not possible in real life.
+
+    1.6.1. Pro:
+    A universal unit of account allows for statistics and transparency into production, distribution, and consumption.
+
+      1.6.1.1. Con:
+      Data about every product and every individual might actually not be needed and might even lead to privacy invasion and surveillance. It might be enough to have e.g. energy consumption data on communities and production branches.
+
+      1.6.1.2. Con:
+      A unit of account reduces every product/service to one value, ignoring other important information about the product/service.
+
+        1.6.1.2.1. Pro:
+        In times of climate crisis, e.g. the consumed energy, the emissions, the use of scarce resources, and the land use of the production are important pieces of information.
+
+        1.6.1.2.2. Con:
+        The value can integrate anything.
+
+          1.6.1.2.2.1. Con:
+          Value can integrate anything but it's not transparent what it does integrate and to which degree.
+
+            1.6.1.2.2.1.1. Con:
+            Having a value doesn't mean you have to obfuscate what went into its composition.
+
+              1.6.1.2.2.1.1.1. Pro:
+              The current obfuscations is only there because the actors do not share informations, otherwise you could know every piece of a price
+
+              1.6.1.2.2.1.1.2. Con:
+              If the goal is not to obfuscate the composition, than multiple key figures like environmental impact, work conditions, scarce resource usage could be given instead of the price. This would allow everyone to make an informed decision, weighting the individual factors as they want.
+
+                1.6.1.2.2.1.1.2.1. Con:
+                Both a composite value and individual key figures are good. You want the quick info for if you're in a hurry, already know the long version, want to quickly check if nothing change, are not interested in the long info,... And the long one to know what’s going on.
+
+                  1.6.1.2.2.1.1.2.1.1. Con:
+                  There is no universal way of combining the key factors into one value. A decentralized anarchist society will probably have diverse ways of valuing things and weighting key indicators.
+
+                    1.6.1.2.2.1.1.2.1.1.1. Con:
+                    That is the purpose of the UUA, translating different things into a common value
+
+                      1.6.1.2.2.1.1.2.1.1.1.1. Con:
+                      The fact that the UUA is a "the one" translation of multiple indicators in one value, and thus a centralized dictum of how to weight key indicators, proves that it's not compatible with anarchist decentralized decision making.
+
+                        1.6.1.2.2.1.1.2.1.1.1.1.1. Con:
+                        Communities can co‑design the UUA, maintain it collectively, and use it as a shared reference point without centralizing power.
+
+                        1.6.1.2.2.1.1.2.1.1.1.1.2. Con:
+                        Different communities can produce a “local UA” that can still be compared with the UUA baseline.
+
+                        1.6.1.2.2.1.1.2.1.1.1.1.3. Con:
+                        Communities can collaboratively define the list of things and the weights that reflect their values, and they can be periodically reviewed and updated by the community.
+
+                        1.6.1.2.2.1.1.2.1.1.1.1.4. Con:
+                        A single metric does not automatically grant authority. Authority comes from the power to set the metric and enforce it, not from the metric itself. What matters is how the UUA is created, who has authority over it, and how it is used in practice.
+
+                        1.6.1.2.2.1.1.2.1.1.1.1.5. Con:
+                        A UUA means an agreement, not a centralized dictum.
+
+            1.6.1.2.2.1.2. Pro:
+            In capitalism prices often obfuscate e.g. ecological cost and production work conditions.
+
+              1.6.1.2.2.1.2.1. Pro:
+              -> See 1.6.1.2.2.1.1.2.
+
+              1.6.1.2.2.1.2.2. Con:
+              This is about an anarchist economy
+
+              1.6.1.2.2.1.2.3. Con:
+              It's not because it's often done that way that it needs to be
+
+        1.6.1.2.3. Con:
+        You can add complimentary metrics to account for what it doesn't integrate.
+
+    1.6.2. Pro:
+    Exchange of products/services is very easy using a unit of account.
+
+      1.6.2.1. Con:
+      The idea of exchange of equals is against the principle of "each according to their need".
+
+    1.6.3. Con:
+    Huge corporations like Walmart or Amazon have many suppliers and many warehouses and distribute internally without market transactions.
+
+    1.6.4. Con:
+    Modern technology like the internet, increased computation power, digitalized processes, tracking, data science, optimizations, demand forecasting, and simulations make allocation without markets and without a unit of account feasible.
+
+      1.6.4.1. Con:
+      Technical tools for the organization of allocation come with dangers of centralization, bureaucracy, and surveillance.
+
+        1.6.4.1.1. Con:
+        Tools should and can be transparent and usable by everyone, distributed and decentralized, while keeping privacy at the local/individual level.
+
+    1.6.5. Pro:
+    The huge variety of products and services can not be managed without market.
+
+      1.6.5.1. Con:
+      -> See 1.6.3.
+
+      1.6.5.2. Con:
+      Not every product and not every product variation needs to be tracked of planned in detail.
+
+    1.6.6. Con:
+    Even within capitalism, distribution patterns unrelated to markets exist: lotteries, waiting lists, free food sharing (e.g. food not bombs), neighborhood gift economies, give-away shops, ...
+
+      1.6.6.1. Pro:
+      Self-organized distribution patterns like neighborhood solidarity and free food sharing often provide for basic needs when capitalism fails to do so.
+
+    1.6.7. Con:
+    Central planning is not feasible as it can't know about individual needs. However, decentralized planning is able to process information about individual needs locally and is thus feasible.
+
+  1.7. Con:
+  The idea of a universal unit of account is based on the idea of exchange. Exchange usually happens on markets. Markets are an indirect method of allocation, which carry the information about needs in a very distorted way.
+
+    1.7.1. Pro:
+    Universal value assumes the value of all things are in comparable in some definitive and universal way. This is simply not the reality, as most markets assume value based entirely on what someone is willing to pay or do in exchange, which is highly subjective.
+
+    1.7.2. Pro:
+    Prices reflect the demand to supply ratio. More important information would be about need and negative externalities.
+
+    1.7.3. Pro:
+    The information provided by markets is a distorted representation of needs in order to maximize profits (e.g. via advertising).
+
+    1.7.4. Pro:
+    Market based economies tend to produce goods which are profitable on markets. Those don't necessarily match what would be needed (e.g. planned obsolescence).
+
+      1.7.4.1. Con:
+      Profit seeking is to blame for planned obsolescence.
+
+  1.8. Con:
+  -> See 1.6.1.2.
+
+  1.9. Pro:
+  Using a universal unit of account you can ensure equal distribution of resources between regions and individuals.
+
+    1.9.1. Con:
+    We don't need equal distribution but distribution based on need.
+
+    1.9.2. Con:
+    Equality according to the prices of distributed goods does not necessarily mean equality of chances for good lives.
+
+    1.9.3. Pro:
+    The "1 working hour" can be the most suitable unit. Though in anarchist communist society there will not be a "market" "buying" and "selling", accounting will be needed for achieving better allocations of resources.
+
+      1.9.3.1. Pro:
+      As an example: I have a strange musical trend. I need an electronic gadget not in production. I was told it needs about 10 hours of work to be created but my quota of luxeries to choose from for this year was finished. I was suggested to contribute extra 10 of working hours to cover the extra work needed.
+
+  1.10. Con:
+  Distribution based on unit of account is confusing and misleading.
+
+    1.10.1. Pro:
+    Calculation in kind [4] is more intuitive when discussing various distribution options.
+
+    1.10.2. Pro:
+    Discussing based on a unit of account can lead to the wrong assumption that a cheaper option is better.
+
+    1.10.3. Pro:
+    Discussing based on a unit of account moves the focus away from other important factors of the discussed options like e.g. environmental and social impact and working conditions.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Unit_of_account
+[2] https://www.bsg.ox.ac.uk/blog/why-are-financial-systems-prone-crisis
+[3] https://theanarchistlibrary.org/library/ilan-shalif-glimpses-into-the-year-2100-50-years-after-the-revoution
+[4] https://en.wikipedia.org/wiki/Calculation_in_kind

@@ -1,0 +1,630 @@
+Discussion Name:
+How did our Universe begin to exist?
+
+1. Question:
+How did our Universe come into existence – why [1] does it exist?
+
+  1.1. Thesis:
+  Our universe is part of a chain of universes where the causes for our world are that or at least partly in that chain (e.g. physical laws and processes of earlier universe/s).
+
+    1.1.1. Con:
+    It is unclear which natural or priornatural processes would cause such events.
+
+      1.1.1.1. Pro:
+      There would need to be coherent reasonable hypotheses for fundamentals of processes that metaphysically outline a) the origin of our universe and b) how this stage (where such could and did occur) was both possible and arising from only some necessary existence.
+
+        1.1.1.1.1. Pro:
+        -> See discussion #63748: Why does something exist instead of nothing? [2]
+
+        1.1.1.1.2. Pro:
+        For example, an explanation of how mathematics and/or fluctuations between existence and nonexistence led to physical [3] laws and/or time or some physical force [4].
+
+    1.1.2. Pro:
+    This may be one of the two best fits for how most origins are explained: e.g. humans are caused by earlier humans and Homo sapiens is caused by a continuum of earlier animals and precursors [5], starting with e.g. highly uncomplex objects of the chemistry-to-protocells [6] period and so on. By the principle of Occam's razor [7], such explanations may be fit to prioritize in cosmological and generally cognitive efforts. Moreover, it could enable cosmological natural selection [8].
+
+      1.1.2.1. Pro:
+      Measures or metrics that evaluate the viability, likelihood, reasonability, coherence, and so on of cosmological hypotheses would require some level of explanation. Such measures could include: explanatory power, unsolved problems, and so on. These are useful since many of the hypotheses are not falsifiable.
+
+    1.1.3. Pro:
+    Conformal cyclic cosmology [9]
+
+    1.1.4. Pro:
+    Cyclic/sequential models could solve the problem of a singularity in alternative models, specifically Big Bang models.
+
+      1.1.4.1. Pro:
+      One of the main problems with the Big Bang theory [10] is that at the moment of the Big Bang, there is a singularity of zero volume and infinite energy.
+
+      1.1.4.2. Pro:
+      In 2011, Nikodem Popławski showed that [11] a nonsingular Big Bounce appears naturally in the Einstein-Cartan [12]-Sciama-Kibble theory of gravity. In 2019, he authored a study according to which [13] it it "spin of fermions produces spacetime torsion that prevents gravitational singularities and replaces the big bang with a nonsingular big bounce". This is one route by which a singularity can be removed [14]. According to him [15], spacetime torsion could [16] eliminate the singularity problem in black holes.
+
+      1.1.4.3. Pro:
+      Nonsingular bouncing cosmology using single scalar field matter with non-trivial potential and non-standard kinetic term [17]
+
+      1.1.4.4. Pro:
+      Quintom scenario [18] models [19]
+
+      1.1.4.5. Pro:
+      A cyclic theory [20] pioneered by Ijjas and Steinhardt in which the Hubble parameter, energy density and temperature oscillate periodically, but the scale factor grows by an exponential factor from one cycle to the next, could resolve the homogeneity, isotropy, flatness, singularity and monopole problems.
+
+      1.1.4.6. Con:
+      Hawking proposed that when modelled with so-called 'imaginary time' [21], the singularity can be removed [22] from the Big Bang model and that "well-defined" mathematical imaginary time could help explain the earliest stage. A description of it [23] is that "Imaginary time would be perpendicular to [time as in our concept of time] allowing for many things to happen at once".
+
+    1.1.5. Pro:
+    Some scientists have argued [24] that distant supermassive black holes [25] whose large size is hard to explain so soon after the Big Bang, such as ULAS J1342+0928 [26], may be evidence pointing to a Big Bounce, with these supermassive black holes being formed before the Big Bounce.
+
+      1.1.5.1. Pro:
+      Galaxies found by JWST in 2022 and 2023 are also difficult to explain to have existed as early as the data implies they already existed, at least one existing already less than 400 million years after when [27] the Big Bang would have occurred.
+
+    1.1.6. Pro:
+    Quintessence [28], a hypothetical form [29] of dark energy [30], could be one way [31] the accelerating expansion of the Universe [32] could smoothly inverse to contraction [33].
+
+    1.1.7. Pro:
+    If time does not have a start, which would contradict current thinking and major theories, nothing never existed because a prototime or some 'time' was always running.
+
+      1.1.7.1. Pro:
+      A novel quantum gravity theory known as causal set theory [34] breaks down space-time into distinct units which suggests the possible that the universe had no beginning — that it has always existed into the infinite past and only recently evolved into what we call the Big Bang.
+
+        1.1.7.1.1. Con:
+        According to the cosmologist authors [35], the "new framework requires that new elements be born to the past of existing ones, thus making it (nearly if not entirely) impossible to conceive of the growth process as a physical process of becoming".
+
+      1.1.7.2. Con:
+      This would not explain why time was always running.
+
+      1.1.7.3. Pro:
+      The nature of time may have been different but still have a nature for which the term 'time' sufficiently applies or which could be used in this context for e.g. a preliminary understanding.
+
+        1.1.7.3.1. Pro:
+        Time may have been running orthogonally to our universe's time or conventional time via variations in e.g. spontaneously arising universes/actualities and/or this process of potentials becoming actualities that each contain time.
+
+      1.1.7.4. Pro:
+      With closed timelike curves [36], spacetimes may return to their starting points.
+
+      1.1.7.5. Pro:
+      Some cyclic hypotheses may possibly involve infinite cycles [37] of which some may reach into an infinite past from the human perspective.
+
+      1.1.7.6. Con:
+      The nature of time requires that something else or underneath time exists because otherwise there is no change in time: something such as entropy has to change to enable time to exist. It is not explained why that and/or time would exist.
+
+      1.1.7.7. Pro:
+      One hypothesis in which there is no beginning is what has been described as the idea of a Rainbow Universe [38].
+
+      1.1.7.8. Pro:
+      Time-symmetric hypotheses interpretations of quantum mechanics [39] may involve retrocausality [40] by which the future has effects on its past or time or reality is somewhat circular or holistic (as in 'coherent history') in nature.
+
+    1.1.8. Pro:
+    The worlds could grow increasingly more complex, for example via interactions between worlds.
+
+      1.1.8.1. Pro:
+      According to the ekpyrotic universe model [41] for example, during the process of formation, our universe had the form of a three-dimensional brane which collided with a brane from a parallel universe within a five-dimensional space ("bulk"), releasing enough energy in the two branes to explain the formation of matter and radiation.
+
+    1.1.9. Pro:
+    Multiverse hypotheses that include sequential or cyclic worlds can solve [42] the issue of why we live in such a complex world which seems surprisingly precisely fit [43] for life and consciousness – the anthropic principle. Steinhardt, Turok and other cosmologists have helped create metaphysical models proposing such [44] which may better describe reality than models with only parallel universes or only one real Universe. They could become increasingly more habitable and/or increasingly likely to exist ≥once.
+
+      1.1.9.1. Pro:
+      Not only could varying parallel universe explain why we live in a universe where life and consciousness are possible (we couldn't live in any other [45]), variations in sequential universes could also explain them.
+
+      1.1.9.2. Pro:
+      In Big Bounce [46] hypotheses, the first cosmological event was the result of the collapse of a previous universe.
+
+        1.1.9.2.1. Pro:
+        A 2023 preprint [47] outlined [48], via draft theoretical modelling using an EoS [49] partly motivated by loop quantum cosmology [50] and FLRW [51], how dark energy could also enable a Big Bounce [52] in the ultimate future [53] by being nonlinear as in evolving between a high energy effective cosmological constant [54] (ECC) and a low energy ECC "close to the observed dark energy density today", "sometimes growing the cosmos, sometimes shrinking it down until the conditions are right for a new Big Bang to occur".
+
+    1.1.10. Con:
+    People so far have not been able to explain the matter–antimatter asymmetry [55] or why there is/was more matter than antimatter. This may equate, relate or extend to asymmetry in general – see primordial fluctuations [56].
+
+  1.2. Thesis:
+  It is the first universe or one of a, possibly large, set of first universes and has causes that necessarily exist. It always existed (or never didn't exist).
+
+    1.2.1. Con:
+    There would need to be coherent reasonable hypotheses for fundamentals of processes that metaphysically outline the origin of our universe arising from only some necessary existence.
+
+      1.2.1.1. Pro:
+      -> See 1.1.1.1.1.
+
+      1.2.1.2. Pro:
+      -> See 1.1.1.1.2.
+
+    1.2.2. Pro:
+    It may be that our Universe is the only way things can be – this may mean a multiverse solution as anthropic principle [57] to the unexpected habitability of the Universe [58] wouldn't be required and that it could one of a relatively small set of first universes that are possible or the only first one.
+
+      1.2.2.1. Pro:
+      String theory landscape(s) [59] of options of parameters.
+
+    1.2.3. Con:
+    It is unclear if such hypotheses are distinct from any in which there where prior universes which immediately or quickly collapsed back into nonexistence without our Universe just being one of the first and those collapsing universes not having any or a key impact on its emergence. That may be a separate explanation thesis.
+
+    1.2.4. Pro:
+    Various types of natural states of necessary existence have been proposed.
+
+      1.2.4.1. Pro:
+      In the mathematical universe hypothesis [60], the physical universe is not "described" by mathematics, but "is" a mathematical structure which equals physical existence. According to the Max Tegmark, all structures that exist mathematically exist physically as well.
+
+        1.2.4.1.1. Pro:
+        He proposes that all possible mathematical structures exist(ed), where our universe is one of them. He states time and space exist within mathematical structures, not the other way around [61]. It is impossible for mathematical structures not to exist and they are timeless – mathematics is universal and have no choice but to exist while impossible mathematics do not start to exist and diminish or similar, but are simply impossible.
+
+      1.2.4.2. Pro:
+      Some hypotheses may suggest quantum physics or associated physics necessarily exist and spontaneously cause actual existence. In quantum cosmology [62], wave function(s) may be fundamental. Physicists Stephen Hawking [63], Lawrence Krauss [64], authors of this study [65] and others seem to support such notions.
+
+        1.2.4.2.1. Pro:
+        According to the Hartle–Hawking state [66] hypothesis, intra-Big Bang there is only space and no time and the universe, and time itself, had a beginning in the Big Bang.
+
+          1.2.4.2.1.1. Pro:
+          Hawking proposed that when modelled with so-called 'imaginary time' [67], the singularity can be removed [68] from the Big Bang model and that "well-defined" mathematical imaginary time could help explain the earliest stage. A description of it [69] is that "Imaginary time would be perpendicular to [time as in our concept of time] allowing for many things to happen at once".
+
+          1.2.4.2.1.2. Pro:
+          According to the Centre for Theoretical Cosmology [70], "Hartle and Hawking proposed that the tip be rounded off. This rounding off is only possible if the nature of spacetime changes in the vicinity of the tip. In effect, all directions must become 'horizontal' near the tip, which is to say that all directions are spacelike. This is just what we need to explain how time began. In effect the distinction between space and time is blurred and space is then rounded off."
+
+          1.2.4.2.1.3. Pro:
+          According to the proposal, the Universe smoothly expanded from a point of zero size. The so-called “wave function of the universe” encompasses the entire past, present and future at once. Hawking said "Asking what came before the Big Bang is meaningless, according to the no-boundary proposal, because there is no notion of time available to refer to." At the rounded-off beginning, time ceases to exist and is there is just a kind of space. It could be understood as there being no beginning [71].
+
+      1.2.4.3. Pro:
+      This could mean that everything that is possible exists/ed, starting all at the same time, with our Universe being one of the possible physics/worlds. It could also mean that the arisings of everything that is possible were part of a process where lots, but not all, that is possible exists/ed.
+
+        1.2.4.3.1. Pro:
+        Variation between universes could explain we live in a universe where life and consciousness is possible – we couldn't be in any other one [72].
+
+    1.2.5. Pro:
+    -> See 1.1.2.1.
+
+    1.2.6. Pro:
+    Our universe subsists [73] like an abstract object, instead of existing. Therefore it did not come into existence or begin to exist.
+
+    1.2.7. Con:
+    Given that the Universe is thought to likely either cease to exist or become something similar to nothing where nothing changes [74], it would be strange if there only is something for some time but not before or afterwards.
+
+    1.2.8. Pro:
+    If time started with the Big Bang, there was no 'before' our Universe – our Universe always existed.
+
+      1.2.8.1. Con:
+      There are large still-unsolved problems with the current Big Bang theory [75].
+
+        1.2.8.1.1. Pro:
+        There are some alternatives that solve some problems current cosmological models have.
+
+          1.2.8.1.1.1. Pro:
+          -> See 1.1.4.
+
+          1.2.8.1.1.2. Pro:
+          A model of a static rather than expanding Universe [76] presented by physicist Lucas Lombriser in 2023 may be able to solve the cosmological constant problem [77].
+
+        1.2.8.1.2. Pro:
+        The flatness problem [78] is that the current BBT can't explain the density of matter and energy in the universe [79] which determines the curvature (shape) of space-time [80] where Ω>1 would mean one could imagine the Universe as a sphere or as negatively curved / hyperbolic [81] if Ω was <1, but it appears to have the critical value of exactly 1 and to be flat. The best solution so far is cosmic inflation [82]. Ijjas, Steinhardt, Loeb and others have pointed out major [83] issues [84] with or [85] cracks [86] in it [87].
+
+        1.2.8.1.3. Pro:
+        -> See 1.1.10.
+
+      1.2.8.2. Con:
+      While the Big Bang could mean that, it could also be [88] part of greater realms of existence in the sense of cyclical universes so that there was some form of time/progression even if something always existed.
+
+      1.2.8.3. Pro:
+      According to the Big Bang theory, there was a beginning of time.
+
+        1.2.8.3.1. Pro:
+        Physicists generally believe that approximately 13.8 billion years ago, time commenced with the Big Bang [89].
+
+          1.2.8.3.1.1. Con:
+          There is no survey study or poll inquiring what subject-level scholars (i.e. cosmogony [90]-cosmologists) think is likely or how they view the conventional or standard inflationary [91] Big Bang model in relation to its alternative models or categories of hypotheses, especially Big Bounce [92] models. This claim may be false or outdated – "generally" may be an overstatement, especially since some have pointed out increasingly glaring cracks in the Big Bang theory [93] and the term "Big Bang" only is ambiguous [94].
+
+        1.2.8.3.2. Pro:
+        Our Universe always existed (no concept of time before the Universe) and was always infinite. The currently accepted hypothesis is that the observable Universe was extremely small and dense before expansion was triggered 13.7 Billion years ago [95]. But the Universe is not the observable Universe and is infinite and flat. [96] It is just that the space between matter kept on increasing in an accelerated pace. At some point matter started clumping due to gravity and formed stars, planets and black holes.
+
+        1.2.8.3.3. Pro:
+        According to the Hartle–Hawking state [97] hypothesis, intra-Big Bang there is only space and no time and the universe, and time itself, had a beginning in the Big Bang.
+
+          1.2.8.3.3.1. Pro:
+          -> See 1.1.4.6.
+
+      1.2.8.4. Pro:
+      It is a necessity that there is real, actual or physical finite past because infinity is only a potential but not a physical reality. There is the potential to count numbers for an infinite time but such can't ever be achieved in physical reality.
+
+    1.2.9. Con:
+    -> See 1.1.9.
+
+    1.2.10. Con:
+    -> See 1.1.10.
+
+  1.3. Thesis:
+  God(s).
+
+    1.3.1. Pro:
+    While these are not religious ideas, there are metaphysical-scientific hypotheses that may involve (a) being(s) that is (or are) a "creator"(s) of our world: simulated reality [98], universe-from-a-lab [99], and universe-in-a-lab [100] hypotheses.
+
+      1.3.1.1. Pro:
+      What could also be considered to be part of such hypotheses are a) creative entities that live/d in a parallel universe of a multiverse created our universe to 'grow' parallel to theirs or b) created another 'dimension' or similar which could be considered to be our world; c) creative entities that lived in previous universe set up conditions for the subsequent ones in Big Bounce [101]-type scenarios; and d) similar science-based hypotheses.
+
+        1.3.1.1.1. Con:
+        While such could be part of such hypotheses, this is not what the God(s) of religions refers to or could refer to. Religions and religious people do not debate, think about, write, or hypothesize such things. These are not religious ideas but philosophical and/or scientific ones. Due to these and other reasons, they can't be what the term "God" refers to.
+
+        1.3.1.1.2. Pro:
+        There are no hints that point to any of these things. Big Bounce scenarios, for example, would not require beings to interfere to have impacts on the future and if they are able and do have a fingerprint on the subsequent universe(s), it's unlikely to be in a way that could be accurately described as act(s) of "creation".
+
+        1.3.1.1.3. Pro:
+        None of the artificial involvements appear to be necessary or constructive in terms of explaining physics or cosmology (or open questions and issues thereof).
+
+      1.3.1.2. Con:
+      Such potential creators fail to meet the requirements of the god of classical theism, as beings' constructions of such simulations and labs cannot be qualified as omnipotent, omniscient or omnibenevolent.
+
+        1.3.1.2.1. Pro:
+        Religious texts such as the Bible have not described their Gods like that or anyhow somewhat interpretable this way. These seem to be novel ideas based on science or more on science than any religious thinking and moreover are also not part of debates and the thinking of religious people. It would be wrong to describe such potential creators as the 'God' of major religions. If it or they are God(s), then not the one(s) of religions.
+
+        1.3.1.2.2. Pro:
+        Many reports and authors have not described such hypotheses as describing a God. They have chosen terminology such as "alien scientist [102]", "advanced technological civilization [103]" or "aliens [104]", in at least one cases even more explicitly distinguishing [105] between those concepts, writing "religious people might be offended that scientists were aiming to steal the feat of universe-making out of the hands of God".
+
+        1.3.1.2.3. Con:
+        When humans run simulations such as video games or computer models, they often have substantial power over and insight into it, especially if they can change the code (e.g. have some software development capabilities, have access to the code, and run the simulation themselves).
+
+      1.3.1.3. Pro:
+      Some scientists and philosophers consider ideas of simulated reality, the holographic principle and so on as not unlikely [106] and there are ideas for experimentally [107] investigating [108] associated hypotheses. In late 2022 [109], a list of potential tests [110] may inspire further thought on potential tests.
+
+        1.3.1.3.1. Con:
+        There are remarks these experiments would be likely boring (and a waste of effort) and without any valuable results, or extremely dangerous [111]. The experiments proposed are not necessarily likely to find evidence even if a 'simulation' or something similar is an sufficiently accurate description of the universe.
+
+        1.3.1.3.2. Pro:
+        There are also hypothetical observational hints [112] but these are unlikely to not also have other explanations.
+
+          1.3.1.3.2.1. Con:
+          The phenomena of "spooky" action at a distance [113] may be one hint because [114] it seems as if effects can't travel faster than light but still things are connected in ways (quantum nonlocality [115]) that would then suggest nonrealism [116] that points toward a simulation or possibly simulation-related superdeterminism [117].
+
+            1.3.1.3.2.1.1. Con:
+            This is just an unresolved problem of current physics and an open question that confounds scientists, but is not hinting at this world being a simulation or similar in specific.
+
+      1.3.1.4. Con:
+      Extraterrestrial-origin beings such as alien AGI superintelligences with seemingly godlike powers do not match the religious term "God(s)".
+
+      1.3.1.5. Con:
+      The computer-type simulation hypotheses have a separate explanation branch [118] that is more specific, more defined, less ambiguous, more scientific, and clearer.
+
+    1.3.2. Pro:
+    Most or many varieties of religious naturalism [119] such as pantheism [120] or many of their advocates/believers often use the word "God" to refer to concepts in cosmological ideas such as [121] that it refers to an unknown "creative process within the universe", or "totality of the universe" or "monad [122]".
+
+      1.3.2.1. Con:
+      Those are not detailed cosmological hypotheses for the origin.
+
+      1.3.2.2. Con:
+      It may be better for them to use a different word such as simply "Universe in totality", "Monist universe [123]", "first substance [124]", and so on. Moreover, many people use such words for philosophical nonreligious ideas, sometimes explicitly distinguishing from "God" concepts or regarded as constituting a shift from mystical thinking to more rational-philosophical ideas as in the case of apeiron [125].
+
+      1.3.2.3. Con:
+      As originally conceived by the Pythagoreans, the Monad [126] is the Supreme Being, divinity or the totality of all things and Spinoza who shaped Monism has [127] been described as a pantheist [128] or Monism [129] as a largely pantheistic concept. The word "God" is not the right term for such concepts, hypotheses and/or models.
+
+      1.3.2.4. Con:
+      Päs argued [130] "that quantum physics revives the ancient idea of universal oneness that Christianity unjustly excluded from our culture", referring to "Monism [which] adopts that everything in the universe is part of an indivisible, seamless whole", thereby clearly not only distinguishing explicitly between monism and notions of 'God' but also suggesting religion(s) excluded such metaphysical thinking or ideas.
+
+      1.3.2.5. Con:
+      The term God is unscientific and unconstructive since it only conceals what is being discussed or referred to in debate and in theoretical ideas and cosmological models: using the terms of those concepts instead is adequate or necessary.
+
+        1.3.2.5.1. Pro:
+        The term God in religious views refers to an intelligent divine creator of the Universe and/or everything (e.g. sequential universes and/or parallel multiverses) that exists or has ever and will ever exist.
+
+    1.3.3. Con:
+    When assuming "God" is a correct explanation hypothesis of the hypotheses thought of so far, then – unlike the four other explanations – it is not a genuine hypothesis as it includes nearly no (cosmological) explanation [131]. It would have essentially nearly no explanatory power and does not outline or specify an answer to the debate question. It is a non-answer and inappropriate terminology.
+
+      1.3.3.1. Pro:
+      -> See 1.1.2.1.
+
+    1.3.4. Pro:
+    Religious cosmology [132], or at least cyclic Hindu cosmologies [133] in specific, via religious texts outlined and discussed cosmological ideas at a sub-cosmology and sub-metaphysical-philosophy level of detail and semantic depth.
+
+      1.3.4.1. Con:
+      -> See 1.1.2.1.
+
+      1.3.4.2. Con:
+      These do not include cosmological explanations and do not really use the terminology of God or use it more like a metaphor for creative processes of creation and destruction. An explanation relevant would be e.g. an explanation for why and how Hindu cosmology's cycles of the Universe started to exist or always existed.
+
+        1.3.4.2.1. Pro:
+        -> See 1.3.2.1.
+
+    1.3.5. Pro:
+    God caused the universe because matter cannot come from non-thinking matter. Genesis 1: 1 [134]
+
+      1.3.5.1. Con:
+      Matter only existed [135] after the Big Bang [136] beginning not at, before, or even immediately after it. The question is why the Universe existed, not what caused matter to exist from what was there when matter physically emerged.
+
+        1.3.5.1.1. Pro:
+        In the Big Bang theory, quark–gluon plasma [137] filled the entire Universe before [138] matter as we know it emerged.
+
+      1.3.5.2. Con:
+      The source makes the essentially disproven claim that Earth formed right at the beginning of the Universe. However, Earth and its atmosphere only formed [139] circa 9 [140] billion years after it [141]. Moreover, the source does not address "matter". the source is a story in a book written by humans thousands of years ago without citations, reasonable explanations and evidence.
+
+      1.3.5.3. Con:
+      If God is claimed to be the cause of our Universe, then the origin or cause of God remains unexplained [142]. This proposed answer has no explanatory power – in contrast, it makes the question only more complicated and unreasonable [143]. If one e.g. claims God "just is" and always existed or is beyond time, then the same could apply for our Universe or "nature" or "physics" and it still does not answer the question.
+
+        1.3.5.3.1. Pro:
+        If 'God' is a cover-term for the unexplained, this debate is about what that is, not using undefined highly ambiguous and/or meaningless terms that are not explanations. One can choose to call various elements, processes, primordial states, causes or similar "God" but doing so is unconstructive, does not match the meaning of the established use of the word, and stops short of an explanation since 'why "God" existed and caused the Universe' is at least as unexplained as 'why the Universe exists'.
+
+    1.3.6. Con:
+    God is not sufficiently defined [144]. It is unclear what it refers to and concepts of the last millennia so far turn out to be quite unreasonable.
+
+      1.3.6.1. Pro:
+      -> See 1.3.3.
+
+      1.3.6.2. Pro:
+      -> See discussion #47711: The Bible Teaches That Creation Happened in Six Literal, 24-Hour Days Under 10,000 Years Ago
+
+      1.3.6.3. Pro:
+      Freethinker Dawkins on the question [145] if God may refer to something quite simple at the origin of the Universe noted that the God who not only created the Universe but also e.g. listen to billions of prayers, care about human sexual proclivities, provide for heaven, and so on, can't possibly be simple. He concluded that either God is simple (such as equating it to energy, Planck's constant, or physical constants), then it is not worth worshiping; or God is complex in which case he doesn't exist.
+
+      1.3.6.4. Pro:
+      -> See discussion #3491: The God of classical monotheism (omniscient, omnipotent, and omnibenevolent mind) exists.
+
+      1.3.6.5. Pro:
+      -> See discussion #2629: God [146] exists.
+
+      1.3.6.6. Pro:
+      -> See discussion #31848: A divine being created the universe.
+
+    1.3.7. Con:
+    -> See 1.3.5.3.
+
+  1.4. Thesis:
+  Our world is a computer-type simulation within a universe that is more real (or – depending on definitions and levels of nesting – the only truly real world).
+
+    1.4.1. Pro:
+    -> See discussion #9858: We exist within a simulated reality [147].
+
+    1.4.2. Con:
+    Those simulation hypotheses need to be distinguished from other simulated-reality-type hypotheses – in the former the simulation argument refers to actual computers, such as digital electronic computers [148] or quantum computers [149]. The latter can involve other types of digital physics [150] or nondigital physics that we may currently best imagine or describe by using terms such as "simulation" or possibly "digital reality".
+
+    1.4.3. Pro:
+    The simulation hypothesis [151] claims this may be likely.
+
+      1.4.3.1. Con:
+      The main variant or argument seems to be the simulation argument by Bostrom which is flawed.
+
+        1.4.3.1.1. Pro:
+        The simulation argument by Bostrom makes various flawed or unsubstantiated assumptions such as that such simulations are possible, that such and high numbers of such would be feasible in practice where e.g. computing power would suffice, and so on. There has been extensive criticism of the argument [152].
+
+        1.4.3.1.2. Pro:
+        Such simulations may be impossible and we have no indications they are possible.
+
+        1.4.3.1.3. Pro:
+        If they are possible, it may be infeasible to run so many simulations to make it likely that we live in one either due to physical constraints or because of limited usefulness to the entities running the simulations.
+
+    1.4.4. Pro:
+    Some scientists and philosophers consider ideas of simulated reality or similar as not completely unlikely [153] and there are [154] ideas for experimentally [155] investigating [156] associated hypotheses. In late 2022 [157], a list of potential tests [158] may inspire further thought on potential tests.
+
+      1.4.4.1. Con:
+      There are remarks these experiments would be likely boring (and a waste of effort) and without any valuable results, or extremely dangerous [159]. The experiments proposed are not necessarily likely to find evidence even if a 'simulation' or something similar is an sufficiently accurate description of the universe.
+
+      1.4.4.2. Pro:
+      There are also hypothetical observational hints [160] but these are unlikely to not also have other explanations.
+
+        1.4.4.2.1. Con:
+        The phenomena of "spooky" action at a distance [161] may be one hint because [162] it seems as if effects can't travel faster than light but still things are connected in ways (quantum nonlocality [163]) that would then suggest nonrealism [164] that points toward a simulation or possibly simulation-related superdeterminism [165].
+
+          1.4.4.2.1.1. Con:
+          This is just an unresolved problem of current physics and an open question that confounds scientists, but is not hinting at this world being a simulation or similar in specific.
+
+    1.4.5. Con:
+    Occam’s razor [166], "which says that in the absence of other evidence, the simplest explanation is more likely to be correct" according to Kipping [167] disfavors the simulation theory or many of the simulation hypotheses as it is "such an overly complicated, elaborate model in the first place".
+
+  1.5. Thesis:
+  Our world was caused from within or due to an earlier universe (that is less, equally or more real than ours) but not a 'computer simulation'-type of world.
+
+    1.5.1. Con:
+    It is unclear how this hypothesis can be distinguished from the "Our universe is part of a chain of universes where the causes for our world are that or at least partly in that chain."-hypothesis since it would also be some sort of chain (one could imagine the process as to look like so├┘at the second generation of universes).
+
+    1.5.2. Pro:
+    It could be similar to the holographic principle [168] where the earlier universe is less complex. In holographic models, worlds or parts of it would be [169] a "hologram, an image of reality coded on a distant two-dimensional surface" where that surface is or could be imagined to be like the earlier universe.
+
+    1.5.3. Con:
+    It is unclear which natural or priornatural processes would cause such events.
+
+      1.5.3.1. Pro:
+      -> See 1.1.1.1.
+
+    1.5.4. Pro:
+    -> See 1.1.2.
+
+    1.5.5. Pro:
+    There is a hypothesis, or black hole cosmology [170], that black holes unspring in big bounces and that "We might be the product of another, older universe [171]. Call it our mother universe. The seed this mother universe forged inside a black hole may have had its big bounce 13.8 billion years ago". The Big Bang may be a white hole [172]. According to Popławski [173], every black hole may be a doorway to another universe.
+
+      1.5.5.1. Pro:
+      Black holes seem similar to what the Big Bang is thought to be like at the early/initial stage [174]. With black holes, mass collapses to a highly dense point and the Big Bang quickly-expanded out of such a condition.
+
+    1.5.6. Pro:
+    -> See 1.1.9.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Cosmogony
+[2] https://en.wikipedia.org/wiki/Why_is_there_anything_at_all?
+[3] https://en.wikipedia.org/wiki/Chronology_of_the_universe#The_very_early_universe
+[4] https://en.wikipedia.org/wiki/Grand_Unified_Theory
+[5] https://en.wikipedia.org/wiki/Timeline_of_the_evolutionary_history_of_life
+[6] https://en.wikipedia.org/wiki/Abiogenesis
+[7] https://en.wikipedia.org/wiki/Occam%27s_razor
+[8] https://en.wikipedia.org/wiki/Cosmological_natural_selection
+[9] https://en.wikipedia.org/wiki/Conformal_cyclic_cosmology
+[10] https://en.wikipedia.org/wiki/Big_Bounce
+[11] https://arxiv.org/abs/1111.4595
+[12] https://en.wikipedia.org/wiki/Einstein%E2%80%93Cartan_theory
+[13] https://arxiv.org/abs/1906.11824
+[14] https://en.wikipedia.org/wiki/Einstein%E2%80%93Cartan_theory#Avoidance_of_singularities
+[15] https://www.newhaven.edu/news/blog/2020/nikodem-poplawski-research.php
+[16] https://link.springer.com/article/10.1007/s10701-020-00357-1
+[17] https://iopscience.iop.org/article/10.1088/1475-7516/2012/08/020
+[18] https://en.wikipedia.org/wiki/Quintom_scenario
+[19] https://journals.aps.org/prd/abstract/10.1103/PhysRevD.79.021303
+[20] https://www.sciencedirect.com/science/article/pii/S0370269319304393
+[21] https://en.wikipedia.org/wiki/Imaginary_time#Application_to_cosmology
+[22] https://www.bbc.co.uk/programmes/p00bfv8x
+[23] https://owlcation.com/stem/What-Is-Imaginary-Time
+[24] https://en.wikipedia.org/wiki/Big_Bounce
+[25] https://en.wikipedia.org/wiki/Supermassive_black_holes
+[26] https://en.wikipedia.org/wiki/ULAS_J1342%2B0928
+[27] https://www.livescience.com/space/cosmology/13-billion-year-old-maisies-galaxy-is-one-of-the-oldest-objects-in-the-universe-james-webb-telescope-reveals
+[28] https://en.wikipedia.org/wiki/Quintessence_\(physics\)
+[29] https://en.wikipedia.org/w/index.php?title=Quintessence_%28physics%29&diff=1090329885&oldid=1089694284
+[30] https://en.wikipedia.org/wiki/Dark_energy
+[31] https://www.pnas.org/doi/full/10.1073/pnas.2200539119
+[32] https://en.wikipedia.org/wiki/Accelerating_expansion_of_the_universe
+[33] https://www.livescience.com/end-cosmic-expansion
+[34] https://www.livescience.com/universe-had-no-beginning-time
+[35] https://iopscience.iop.org/article/10.1088/1361-6382/ac445f/meta
+[36] https://en.wikipedia.org/wiki/Closed_timelike_curve
+[37] https://en.wikipedia.org/wiki/Cyclic_model
+[38] https://www.scientificamerican.com/article/rainbow-gravity-universe-beginning/
+[39] https://en.wikipedia.org/wiki/Interpretations_of_quantum_mechanics#Time-symmetric_theories
+[40] https://en.wikipedia.org/wiki/Retrocausality#Quantum_physics
+[41] https://en.wikipedia.org/wiki/Ekpyrotic_universe
+[42] https://en.wikipedia.org/wiki/Multiverse#Cyclic_theories
+[43] https://en.wikipedia.org/wiki/Fine-tuned_universe
+[44] https://en.wikipedia.org/wiki/Cyclic_model
+[45] https://en.wikipedia.org/wiki/Anthropic_principle
+[46] https://en.wikipedia.org/wiki/Big_Bounce
+[47] https://arxiv.org/abs/2302.03710
+[48] https://www.livescience.com/dark-energy-could-lead-to-a-second-and-third-and-fourth-big-bang-new-research-suggests
+[49] https://en.wikipedia.org/wiki/Equation_of_state_\(cosmology\)
+[50] https://en.wikipedia.org/wiki/Loop_quantum_cosmology
+[51] https://en.wikipedia.org/wiki/Friedmann-Lema%C3%AEtre-Robertson-Walker_metric
+[52] https://en.wikipedia.org/wiki/Big_Bounce
+[53] https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe
+[54] https://en.wikipedia.org/wiki/Cosmological_constant
+[55] https://en.wikipedia.org/wiki/Baryon_asymmetry
+[56] https://en.wikipedia.org/wiki/Primordial_fluctuations
+[57] https://en.wikipedia.org/wiki/Multiverse#Anthropic_principle
+[58] https://en.wikipedia.org/wiki/Fine-tuned_universe
+[59] https://en.wikipedia.org/wiki/String_theory_landscape
+[60] https://en.wikipedia.org/wiki/Mathematical_universe_hypothesis
+[61] https://www.youtube.com/watch?v=tqFREqlimWA
+[62] https://en.wikipedia.org/wiki/Quantum_cosmology
+[63] https://en.wikipedia.org/wiki/The_Grand_Design_\(book\)
+[64] https://en.wikipedia.org/wiki/A_Universe_from_Nothing
+[65] https://doi.org/10.1103%2FPhysRevD.89.083510
+[66] https://en.wikipedia.org/wiki/Hartle%E2%80%93Hawking_state
+[67] https://en.wikipedia.org/wiki/Imaginary_time#Application_to_cosmology
+[68] https://www.bbc.co.uk/programmes/p00bfv8x
+[69] https://owlcation.com/stem/What-Is-Imaginary-Time
+[70] https://www.ctc.cam.ac.uk/outreach/origins/inflation_four.php
+[71] https://www.quantamagazine.org/physicists-debate-hawkings-idea-that-the-universe-had-no-beginning-20190606/
+[72] https://en.wikipedia.org/wiki/Anthropic_principle
+[73] https://plato.stanford.edu/entries/possible-objects/#SubVsExi
+"Meinong distinguishes two ontological notions: subsistence and existence. Subsistence is a broad ontological category, encompassing both concrete objects and abstract objects. Concrete objects are said to exist and subsist. Abstract objects are said not to exist but to subsist. [...] For Meinong, the nature of an object does not depend on its being actual. This seems to give objects reality that is independent of actuality."
+[74] https://en.wikipedia.org/wiki/Ultimate_fate_of_the_universe
+[75] https://en.wikipedia.org/wiki/Big_Bang#Problems_and_related_issues_in_physics
+[76] https://www.livescience.com/physics-mathematics/dark-energy/the-expansion-of-the-universe-could-be-a-mirage-new-theoretical-study-suggests
+[77] https://en.wikipedia.org/wiki/Cosmological_constant_problem
+[78] https://en.wikipedia.org/wiki/Flatness_problem
+[79] https://en.wikipedia.org/wiki/Density_of_the_universe
+[80] https://en.wikipedia.org/wiki/Shape_of_the_universe#Global_universe_structure
+[81] https://www.quantamagazine.org/what-is-the-geometry-of-the-universe-20200316/
+[82] https://en.wikipedia.org/wiki/Cosmic_inflation
+[83] https://doi.org/10.1016%2Fj.physletb.2013.05.023
+[84] https://doi.org/10.1016%2Fj.physletb.2014.07.012
+[85] https://www.sciencedirect.com/science/article/pii/S0370269323003623
+"The results provide support for the argument that inflation does not solve the homogeneity and isotropy problem beginning from generic initial conditions following a big bang."
+[86] https://www.scientificamerican.com/article/the-inflation-summer/
+[87] https://www.scientificamerican.com/article/cosmic-inflation-theory-faces-challenges/
+"Cosmic Inflation Theory Faces Challenges
+
+The latest astrophysical measurements, combined with theoretical problems, cast doubt on the long-cherished inflationary theory of the early cosmos and suggest we need new ideas
+
+By Anna Ijjas, Paul J. Steinhardt, Abraham Loeb on February 1, 2017"
+[88] https://www.atheistalliance.org/blog/why-is-there-something-rather-than-nothing/
+"The Big Bang Theory tells us that the universe used to be very small, not that the universe started there from nothing. It could have always existed like that. Matter and energy are interchangeable, and energy could be eternal, as well could be the quantum foam. We could go through cycles of eternal expansions and collapses per a lot of Eastern mythological ideas. Or, it could have been a phase transition from another universe. Our universe could have been a quantum fluctuation birthed from another universe that’s part of an eternal multiverse."
+[89] https://www.exactlywhatistime.com/physics-of-time/time-and-the-big-bang/
+[90] https://en.wikipedia.org/wiki/Cosmogony
+[91] https://en.wikipedia.org/wiki/Inflation_\(cosmology\)
+[92] https://en.wikipedia.org/wiki/Big_Bounce
+[93] https://www.scientificamerican.com/article/cosmic-inflation-theory-faces-challenges/
+[94] https://en.wikipedia.org/wiki/Big_Bounce#Expansion_and_contraction
+"The concept of the Big Bounce envisions the Big Bang as the beginning of a period of expansion that followed a period of contraction. In this view, one could talk of a Big Crunch followed by a Big Bang, or more simply, a Big Bounce.
+
+-> Big Bounce models (for instance and especially) typically also use the term "Big Bang" when referring to the beginning of the new or our universe."
+[95] https://map.gsfc.nasa.gov/universe/bb_theory.html
+[96] https://map.gsfc.nasa.gov/universe/uni_shape.html
+[97] https://en.wikipedia.org/wiki/Hartle%E2%80%93Hawking_state
+[98] https://en.wikipedia.org/wiki/Simulation_hypothesis
+[99] https://www.kialo.com/it-is-unclear-how-this-hypothesis-can-be-distinguished-from-the-our-universe-is-part-of-a-chain-of-universes-where-the-63772.136
+[100] https://www.scientificamerican.com/article/was-our-universe-created-in-a-laboratory/
+[101] https://en.wikipedia.org/wiki/Big_Bounce
+[102] https://www.discovermagazine.com/the-sciences/creating-a-universe-in-the-lab-the-idea-is-no-joke
+[103] https://www.scientificamerican.com/article/was-our-universe-created-in-a-laboratory/
+[104] https://interestingengineering.com/science/our-universe-was-made-in-a-lab-by-aliens-harvard-professor
+[105] https://www.discovermagazine.com/the-sciences/creating-a-universe-in-the-lab-the-idea-is-no-joke
+[106] https://www.scientificamerican.com/article/are-we-living-in-a-computer-simulation/
+[107] https://phys.org/news/2022-11-simulation.html
+[108] https://ijqf.org/archives/4105
+[109] https://www.popularmechanics.com/technology/a43402092/how-to-escape-the-simulation/
+[110] https://iai.tv/articles/can-we-hack-our-way-out-of-the-universe-auid-2327
+[111] https://www.nytimes.com/2019/08/10/opinion/sunday/are-we-living-in-a-computer-simulation-lets-not-find-out.html
+[112] https://arxiv.org/abs/1210.1847
+[113] https://en.wikipedia.org/wiki/Action_at_a_distance
+[114] https://web.archive.org/web/20221226204610/https://users.cms.caltech.edu/~owhadi/index_htm_files/IJQF2017.pdf
+"Therefore Bell’s no-go theorem does not prevent a (classical) probabilistic interpretation of quantum mechanics using a “spooky action at distance” [13]. Here, the simulation theory offers a very simple explanation for the violation of the principle of locality implied by Bell’s no-go theorem [5], the EPR paradox [13], Bell’s inequalities violation experiments [1,3] and quantum entanglement [22]: notions of locality and distance defined within the simulation do not constrain the action space of the system performing the simulation (i.e. from the perspective of the system performing the simulation, changing the values of variables of spins/particles separated by 1 meter or 1 light year has the same complexity)."
+[115] https://en.wikipedia.org/wiki/Quantum_nonlocality
+[116] https://en.wikipedia.org/wiki/Bell%27s_theorem#Interpretations_of_Bell's_theorem
+[117] https://en.wikipedia.org/wiki/Superdeterminism
+[118] https://www.kialo.com/our-world-is-a-computer-type-simulation-within-a-universe-that-is-more-real-or-%E2%80%93-depending-on-definitions-and-levels-of-63772.6
+[119] https://en.wikipedia.org/wiki/Religious_naturalism
+[120] https://en.wikipedia.org/wiki/Pantheism
+[121] https://en.wikipedia.org/wiki/Religious_naturalism#Varieties
+[122] https://en.wikipedia.org/wiki/Monad_\(philosophy\)
+[123] https://www.kialo.com/monism-27131.30
+[124] https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2303.2008.00472.x
+"No room for God? History, science, metaphysics, and the study of religion [...] according to Sokolowski, the character and novelty of the traditional christian conception of God is best seen by contrast with ancient, pagan conceptions: “the pagan sense of the divine is that of the best, highest, greatest, most powerful and most necessary beings within the whole or within the world. there are bound to be many different conceptions of the highest and first substance, depending on what approach is used to come to it. . . .
+In contrast, such diversities do not occur to the christian sense of God precisely because it is defined,
+not by contrast to other beings in the world, but in contrast to the world as a whole. . . . God is not simply the greatest being in the world or the highest principle in a world-view; he is understood as distinguished from the world and from any world-view.”"
+[125] https://en.wikipedia.org/wiki/Apeiron
+[126] https://en.wikipedia.org/wiki/Monad_\(philosophy\)
+[127] https://doi.org/10.1353/qkh.2007.0011
+"The most famous pantheist of the age was Spinoza and More became one of Spinoza's harshest critics, arguing that Spinoza failed to properly distinguish matter from spirit. Even worse, pantheist ideas were associated with radical groups like the Diggers and Ranters, so they threatened social stability just as much as atheism or deism."
+[128] https://www.pantheism.net/paul/history/spinoza.htm
+[129] https://en.wikipedia.org/wiki/Monism
+[130] https://iai.tv/articles/quantum-physics-reveals-the-unity-of-the-universe-heinrich-pas-auid-2584
+[131] https://en.wikipedia.org/wiki/Explanation
+[132] https://en.wikipedia.org/wiki/Religious_cosmology
+[133] https://en.wikipedia.org/wiki/Hindu_cosmology
+[134] Genesis 1: 1
+""In the beginning, God created the heavens and the earth.""
+[135] https://en.wikipedia.org/wiki/Baryon_asymmetry
+"The Big Bang should have produced equal amounts of matter and antimatter. Since this does not seem to have been the case, it is likely some physical laws must have acted differently or did not exist for matter and antimatter. Several competing hypotheses exist to explain the imbalance of matter and antimatter that resulted in baryogenesis. However, there is as of yet no consensus theory to explain the phenomenon, which has been described as "one of the great mysteries in physics"."
+[136] https://www.bbc.com/future/article/20220105-what-existed-before-the-big-bang
+"The first matter
+But before we get to that, let's take a look at how "material" – physical matter – first came about. If we are aiming to explain the origins of stable matter made of atoms or molecules, there was certainly none of that around at the Big Bang, nor for hundreds of thousands of years afterwards. We do, in fact, have a pretty detailed understanding of how the first atoms formed out of simpler particles, once conditions cooled down enough for complex matter to be stable, and how these atoms were later fused into heavier elements inside stars. But that understanding doesn't address the question of whether something came from nothing.
+
+So let's think further back. The first long-lived matter particles of any kind were protons and neutrons, which together make up the atomic nucleus. These came into existence around one ten-thousandth of a second after the Big Bang…But physics lets us keep on tracing the timeline backwards – to physical processes which predate any stable matter"
+[137] https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma
+[138] https://cms.cern/physics/how-did-matter-form
+[139] https://en.wikipedia.org/wiki/History_of_Earth
+[140] https://www.space.com/52-the-expanding-universe-from-the-big-bang-to-today.html
+[141] https://en.wikipedia.org/wiki/Timeline_of_the_early_universe#Epochs_of_the_formation_of_the_Solar_System
+[142] https://en.wikipedia.org/wiki/Problem_of_the_creator_of_God
+[143] https://www.atheistalliance.org/blog/why-is-there-something-rather-than-nothing/
+"Where did “God” come from? […] Doesn’t it make more sense that a universe came first, and minds are things that evolve in universes? If you ask what or who created the universe and you answer “god”, there is then the problem of who or what created “god”. […] Which god? Could “god” be an unconscious force, the sum total of the universe, or just advanced alien life? Could god be mortal and dead now? Could there be an afterlife and no god and vice versa? Don’t omnipotence and omniscience conflict logically? Doesn’t god explain complexity with more complexity, a mystery with a bigger mystery? Isn’t this a non-explanation which merely shifts all the same questions from the universe to “god”?
+
+You will inevitably hear: “God always existed.” Well, why can’t the universe be the thing that’s always existed? It’s simpler than a god"
+[144] https://www.kialo.com/what-is-god-30906
+[145] https://youtu.be/WhZjUiYQ7Z0?feature=shared&t=3531
+[146] https://en.wikipedia.org/wiki/Classical_theism
+[147] https://en.wikipedia.org/wiki/Simulated_reality
+[148] https://en.wikipedia.org/wiki/Digital_electronic_computer
+[149] https://en.wikipedia.org/wiki/Quantum_computing
+[150] https://en.wikipedia.org/wiki/Digital_physics
+[151] https://en.wikipedia.org/wiki/Simulation_hypothesis
+[152] https://en.wikipedia.org/wiki/Simulation_hypothesis#The_simulation_argument
+[153] https://www.scientificamerican.com/article/are-we-living-in-a-computer-simulation/
+[154] https://en.wikipedia.org/wiki/Simulation_hypothesis#Testing_the_hypothesis_physically
+[155] https://phys.org/news/2022-11-simulation.html
+[156] https://ijqf.org/archives/4105
+[157] https://www.popularmechanics.com/technology/a43402092/how-to-escape-the-simulation/
+[158] https://iai.tv/articles/can-we-hack-our-way-out-of-the-universe-auid-2327
+[159] https://www.nytimes.com/2019/08/10/opinion/sunday/are-we-living-in-a-computer-simulation-lets-not-find-out.html
+[160] https://arxiv.org/abs/1210.1847
+[161] https://en.wikipedia.org/wiki/Action_at_a_distance
+[162] https://web.archive.org/web/20221226204610/https://users.cms.caltech.edu/~owhadi/index_htm_files/IJQF2017.pdf
+"Therefore Bell’s no-go theorem does not prevent a (classical) probabilistic interpretation of quantum mechanics using a “spooky action at distance” [13]. Here, the simulation theory offers a very simple explanation for the violation of the principle of locality implied by Bell’s no-go theorem [5], the EPR paradox [13], Bell’s inequalities violation experiments [1,3] and quantum entanglement [22]: notions of locality and distance defined within the simulation do not constrain the action space of the system performing the simulation (i.e. from the perspective of the system performing the simulation, changing the values of variables of spins/particles separated by 1 meter or 1 light year has the same complexity)."
+[163] https://en.wikipedia.org/wiki/Quantum_nonlocality
+[164] https://en.wikipedia.org/wiki/Bell%27s_theorem#Interpretations_of_Bell's_theorem
+[165] https://en.wikipedia.org/wiki/Superdeterminism
+[166] https://en.wikipedia.org/wiki/Occam%27s_razor
+[167] https://www.scientificamerican.com/article/do-we-live-in-a-simulation-chances-are-about-50-50/
+[168] https://en.wikipedia.org/wiki/Holographic_principle
+[169] https://en.wikipedia.org/wiki/Holographic_principle
+[170] https://en.wikipedia.org/wiki/Black_hole_cosmology
+[171] https://www.nationalgeographic.com/science/article/140218-black-hole-blast-explains-big-bang
+[172] https://en.wikipedia.org/wiki/White_hole#Big_Bang/Supermassive_White_Hole
+[173] https://en.wikipedia.org/wiki/Nikodem_Pop%C5%82awski
+[174] https://www.livescience.com/space/could-earth-be-inside-a-black-hole
+""A black hole looks very much like the Big Bang in reverse. … The math looks similar," Khanna said. While a black hole collapses in on a tiny, highly dense point, the Big Bang exploded out of such a point. 
+
+One theory posits that the Big Bang was first the singularity of a black hole in a larger parent universe. The dense center compressed and compressed, "until somehow it blows up and a baby universe is formed within the black hole," Khanna said."

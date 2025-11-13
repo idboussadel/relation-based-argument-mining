@@ -1,0 +1,273 @@
+Discussion Name:
+Should pharmacists' scope of practice be expanded to allow them to prescribe medications?
+
+1. Thesis:
+Pharmacists' scope of practice should be expanded to allow them to prescribe any medication.
+
+  1.1. Pro:
+  Allowing pharmacists to prescribe will improve timely access to care.
+
+    1.1.1. Pro:
+    Due to the time saved with eliminating the intermediary steps, a patient can recover faster, or even have their life saved or prevent further, irreparable damage.
+
+  1.2. Pro:
+  Allowing pharmacists to prescribe would reduce drug errors.
+
+    1.2.1. Pro:
+    This will prevent medical errors from communication issues like incorrectly reading a doctor's handwriting.
+
+      1.2.1.1. Pro:
+      Doctors, in particular, have poor handwriting [1].
+
+    1.2.2. Pro:
+    Pharmacists study how drugs act, interact with each other, and in which dosages they are safest and most effective. In many countries, such as Brasil, Canada, and the USA, pharmacists can refuse to fill prescriptions that they believe are unsafe and contact the doctor to adjust the prescription in order to protect the patient.
+
+  1.3. Con:
+  Medical clinics have private rooms, in the form of examination rooms [2], to discuss patient care, whereas most pharmacies [3] lack such private rooms.
+
+    1.3.1. Con:
+    Pharmacies could renovate to include a private area
+
+      1.3.1.1. Con:
+      That requires a large infrastructure overhaul, which is expensive and may not be feasible.
+
+      1.3.1.2. Pro:
+      Some jurisdictions are beginning torequire pharmacies to have a private room/area [4] for providing patient care
+
+    1.3.2. Con:
+    Many pharmacies already have [5] acoustically private counselling areas which would be appropriate for most prescribing-related activities
+
+    1.3.3. Con:
+    Many pharmacists work in hospitals, clinics, and other non-pharmacy organisations which have acoustically and visually private rooms and areas.
+
+  1.4. Pro:
+  There is precedent for pharmacists prescribing medication.
+
+    1.4.1. Pro:
+    Pharmacists prescribing medication took place in the past (like the Victorian era [6]), so there shouldn't be a reason to deviate from what took place before.
+
+    1.4.2. Pro:
+    Pharmacists in Alberta have been allowed to prescribe medications since 2007 [7]
+
+    1.4.3. Con:
+    Pharmacists have knowledge in compounding and dispensing drugs. In the past, some pharmacists that compounded drugs would dispense and advertise their own medicine, making a profit instead of attending to the actual needs of the customer/patient.
+
+      1.4.3.1. Pro:
+      Physicians have also made, advertised, and sold their own drugs, regardless of benefit/harm to patients. This does not mean that other members of the profession should not be allowed to prescribe.
+
+  1.5. Pro:
+  Diseases are better managed by pharmacists.
+
+    1.5.1. Pro:
+    A 6-year study from the USA [8] showed that pharmacists in primary care have the skills to manage patients with long-term conditions
+
+    1.5.2. Con:
+    Without pharmacist access to laboratory values, patient medical records, and other crucial health information, patient drug therapy is best managed by family physicians at this time, as they have the most complete picture of a patient's health state.
+
+      1.5.2.1. Con:
+      A major contributor to shortfalls in delivery of recommended health care services is lack of physician time [9].
+
+        1.5.2.1.1. Pro:
+        Pharmacists can play a vital role [10] in filling this gap, as they have more time and the appropriate expertise to provide high-quality patient-centered health care.
+
+      1.5.2.2. Con:
+      Many pharmacists work in collaborative settings such as FHT's, hospitals, and pharmacy-clinic settings where access to patient records is easily facilitated.
+
+      1.5.2.3. Pro:
+      To provide this information to the pharmacist would require significant time to collect and fax/transfer it all, thus costing more and delaying the patient's access to care.
+
+    1.5.3. Pro:
+    A pharmacist-managed heart failure titration clinic [11] increased the proportion of patients receiving appropriate pharmacotherapy.
+
+    1.5.4. Con:
+    Pharmacists are not adequately trained in assessment or diagnosis, and would be unable to reliably distinguish between a patient's response to a drug; a change in the patient's existing disease state; and the development a new, unrelated condition. This could result in increased harm to patients.
+
+      1.5.4.1. Pro:
+      The practice of clinical medicine is an art [12], and as such, requires a medical provider's judgment and expertise to determine if and when a medication is needed.
+
+        1.5.4.1.1. Con:
+        Physicians are not the only people with the judgement and expertise to determine if a medication is needed. Pharmacists share in this judgement.
+
+          1.5.4.1.1.1. Pro:
+          Pharmacists have a legal duty (see pages 5 and 6) [13] to assess whether a prescribed medication is in the best interests of the patient and must pursue modification of the prescription or refuse to dispense it if they think it does not
+
+            1.5.4.1.1.1.1. Con:
+            Pharmacists should not prescribe meds because they are not medical doctors.
+
+      1.5.4.2. Con:
+      The question is whether pharmacists should prescribe, not diagnose. The two acts do not necessarily go hand in hand. A pharmacist could prescribe based on a physician's diagnosis or assessment.
+
+    1.5.5. Pro:
+    Evidence suggests that hypertension [14] is better managed when drug therapy is guided by pharmacists.
+
+    1.5.6. Pro:
+    Pharmacists have more contact with, and are more accessible to, patients than other care providers.
+
+      1.5.6.1. Pro:
+      Since pharmacists make less money [15] than doctors, they can give patients more of the time they need during patient assessment/prescribing (as they are generally paid less per hour and therefore lose less money when they take their time).
+
+      1.5.6.2. Pro:
+      The access pharmacists have to patients significantly improves patient care, as demonstrated by various programs. It stands to reason that this pattern will be upheld when pharmacists are given the ability to prescribe medications.
+
+        1.5.6.2.1. Pro:
+        When pharmacists get involved in the engagement process, they are able to develop medication therapy management [16](MTM) plans that prioritize the patient’s individual challenges, opportunities, and needs.
+
+          1.5.6.2.1.1. Pro:
+          MTM plans have been successfully [17] implemented in the UK, where they have improved patient care. The success of MTMs demonstrates that when pharmacists are given greater responsibilities, they positively use their access to patients to improve care.
+
+      1.5.6.3. Pro:
+      Many people with chronic medical conditions are currently under treated. Since many go to pharmacists for advice [18], pharmacists should be allowed to prescribe medicine.
+
+        1.5.6.3.1. Pro:
+        Pharmacists were rated as one of of the most trusted [19] professionals in the United States in 2016.
+
+          1.5.6.3.1.1. Pro:
+          Pharmacists are trusted [20] because they are clinically trained medication experts who can answer patients’ questions and offer advice about their medications.
+
+      1.5.6.4. Pro:
+      Allowing pharmacists to prescribe would increase the oversight and management of medications for patients who cannot easily access their family physician, require frequent adjustments to their pharmacotherapy plan, or otherwise don't see their physician simply because they can't be bothered.
+
+  1.6. Pro:
+  Allowing pharmacists to prescribe medications saves healthcare costs.
+
+    1.6.1. Pro:
+    The majority of published studies [21] show that pharmacist activities are cost-effective or have a good cost:benefit ratio.
+
+    1.6.2. Pro:
+    The “9000 Points of Care” plan has estimated that allowing pharmacists to proactively treat minor ailments and administer vaccines would prevent up to 600,000 visits to the emergency department and 1500 hospital admissions and would free up 2.4 million physician hours in around 3 years. (Thériault, p.3 [22])
+
+    1.6.3. Pro:
+    In a study, US$270,000 [23] were saved annually by including a pharmacist in physician rounds in an intensive care unit.
+
+    1.6.4. Pro:
+    Pharmacists can encourage patients to regularly adhere to prescribed medicines and reduce [24] the failure of treatment therapies.
+
+      1.6.4.1. Con:
+      Pharmacists can encourage patients to adhere to their medications, even without an expanded scope of practice.
+
+      1.6.4.2. Pro:
+      Patients are likelier to have a regular interaction with their local pharmacists as compared to other healthcare professionals. This builds trust [25] among the parties, which is important for adherence to medicine and achieving optimum health outcomes.
+
+      1.6.4.3. Pro:
+      Pharmacists can introduce personalized and patient-specific goals to ensure adherence to medicine because they get to know them on a personal level.
+
+    1.6.5. Con:
+    Since pharmacists are not intensively trained to handle [26] complex diseases like cancer and congenital heart failure, any miscalculation in prescription is likely to further deteriorate their health, thereby increasing healthcare costs.
+
+  1.7. Con:
+  If pharmacists gain the authority to prescribe, pharmaceutical companies will begin to offer gifts and incentives to bias pharmacists towards prescribing the company's medication over competitors'. This will cloud pharmacists' clinical judgement
+
+    1.7.1. Con:
+    Pharmaceutical companies already do this with physicians [27], yet that is no reason to take prescribing authority away from the medical profession.
+
+    1.7.2. Pro:
+    Pharmacists need to be a bastion of safety for the patients they counsel and care for.
+
+    1.7.3. Pro:
+    Pharmaceutical companies already provide monetary and material incentives to bias physician judgement [28] towards prescribing the company's medications. There is nothing to suggest that they wouldn't do the same with pharmacists.
+
+  1.8. Pro:
+  Pharmacists receive the most education out of all healthcare professionals on medications and how to use them. Therefore, they are the best-suited to manage patient's medications.
+
+    1.8.1. Pro:
+    The Ontario College of Pharmacists, the regulating body for pharmacy professionals in Ontario, considers pharmacists to be "the healthcare professionals with the most extensive pharmacotherapy education". (Page 6, Paragraph 3) [29]
+
+    1.8.2. Pro:
+    Becoming a pharmacist involves [30] 2-4 years of pre-pharmacy study, followed by 3-4 years of pharmacy school.
+
+    1.8.3. Pro:
+    Pharmacists undergo rigorous training [31] in many fields of healthcare.
+
+      1.8.3.1. Pro:
+      The US National Institute of Health reported [32] that pharmacists are clinically trained at the doctoral level and educated in various fields of healthcare including pathophysiology, pharmacology, therapeutics, clinical problem solving, medication use, and laboratory monitoring.
+
+      1.8.3.2. Pro:
+      Pharmacists receive [33] mandatory experiential training in primary and ambulatory care and community health, which allows them to respond to emergency situations more efficiently and effectively.
+
+  1.9. Con:
+  Allowing pharmacists to prescribe drugs is a conflict of interest.
+
+    1.9.1. Pro:
+    Pharmacies are paid for each prescription that they fill, so a pharmacist with prescribing authority will be tempted to prescribed unnecessary medications in order to get paid more dispensing fees.
+
+    1.9.2. Con:
+    Pharmacists' scope of practice should not be limited because some of them will face a conflict of interest.
+
+      1.9.2.1. Pro:
+      The harms that arise from conflicts of interest will not necessarily outweigh the benefits from pharmacist-led prescribing
+
+    1.9.3. Con:
+    Not all pharmacists will have this conflict of interest.
+
+      1.9.3.1. Pro:
+      Up to 30% of pharmacists [34] in Canada work in places other than pharmacies (hospitals, family health teams, etc) which do not make money from selling or dispensing medications
+
+    1.9.4. Con:
+    Most health professionals face conflicts of interest, yet their practice is not limited by this potential conflict. Pharmacists should be no different
+
+      1.9.4.1. Pro:
+      Dentists determine whether or not a patient needs a cavity to be drilled and filled. There is a potential conflict of interest if a cavity does not need to be filled, but the dentist wants to make money by doing so.
+
+      1.9.4.2. Pro:
+      A family physician suggests when a patient should return for their next appointment. In a fee-for-service model, physicians can be tempted to tell patients to return earlier than necessary so that they get paid more often.
+
+      1.9.4.3. Con:
+      Conflict of interest is never a good thing and should be minimized whenever possible, including by limiting the scope of practice of a healthcare professional
+
+  1.10. Con:
+  Allowing additional healthcare professionals to prescribe would increase the fragmentation that already exists within the healthcare system, contributing to polypharmacy [35] and confusion for the patient and other professionals.
+
+    1.10.1. Pro:
+    The AAFP [36] wrote a letter opposing the FDA plan to create a third drug category that would allow pharmacists to dispense drugs for nonprescription use that previously would have required a physician's prescription. They believe it would disrupt the collaborative relationship that currently exists between physicians and pharmacists.
+
+    1.10.2. Con:
+    Pharmacists themselves strongly support pharmacist-initiated prescribing and feel they are ready for the additional responsibility.
+
+      1.10.2.1. Pro:
+      The 2008 Basel Statements [37], reflecting the perceptions of pharmacists from 98 countries, acknowledged the benefits of allowing hospital pharmacists to prescribe.
+
+      1.10.2.2. Pro:
+      The Position Statement [38] on Pharmacist Prescribing of the Canadian Pharmacists Association staunchly advocates for pharmacist-initiated prescribing.
+
+    1.10.3. Con:
+    With pharmacist prescribing authority, a patient's drug therapy could be centralized around the pharmacist, thus still ensuring that one practitioner is the sole manager of a patient's drug therapy.
+
+Sources:
+[1] https://www.thehealthy.com/healthcare/doctors/doctors-have-bad-handwriting/
+[2] http://medicalequipmentservice.us/news/wp-content/uploads/2012/10/doctors-exam-room.jpg
+[3] https://www.jbmprojects.com.au/wp-content/uploads/1_PharmacyMedical_ZippyPharmacy_Sydney.jpg
+[4] https://scp.in1touch.org/document/3546/Phcy_Prop-Patient-Care-Area_Gdlns_201703.pdf
+[5] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5152744/
+[6] http://www.victorianweb.org/victorian/science/addiction/addiction2.html
+[7] https://www.cbc.ca/news/canada/calgary/alberta-pharmacists-get-a-new-prescription-1.663208
+[8] https://www.ncbi.nlm.nih.gov/pubmed/18192127/
+[9] https://www.ncbi.nlm.nih.gov/pubmed/19289002/
+[10] https://www.ncbi.nlm.nih.gov/pubmed/20852164/
+[11] https://www.ncbi.nlm.nih.gov/pubmed/12774565/'
+[12] https://www.forbes.com/sites/robertglatter/2012/05/11/should-pharmacists-prescribe-prescription-medications/#2d6c4e145fcc
+[13] https://napra.ca/sites/default/files/2017-09/Model_Standards_of_Prac_for_Cdn_Pharm_March09_layout2017_Final.pdf
+[14] https://www.pharmacists.ca/cpha-ca/assets/File/cpha-on-the-issues/Benefits_of_Pharmacist_Care_in_Hypertension_EN.pdf
+[15] https://study.com/articles/pharmacist_vs_doctor.html
+[16] https://en.wikipedia.org/wiki/Medication_therapy_management
+[17] https://www.pharmacist.com/successful-mtm-practice-team-effort
+[18] https://www.forbes.com/sites/robertglatter/2012/05/11/should-pharmacists-prescribe-prescription-medications/#2d6c4e145fcc
+[19] https://www.pharmacytimes.com/news/pharmacists-remain-among-most-trusted-and-ethical-professionals
+[20] https://www.drugtopics.com/latest/why-consumers-trust-pharmacists
+[21] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5774321/
+[22] https://9000pointsofcare.ca/wp-content/uploads/The-Plan.pdf
+[23] https://www.ncbi.nlm.nih.gov/pubmed/10422996/
+[24] https://www.pharmaceutical-journal.com/acute-pain/how-pharmacists-can-encourage-patient-adherence-to-medicines/20205153.article
+[25] https://www.pharmaceutical-journal.com/acute-pain/how-pharmacists-can-encourage-patient-adherence-to-medicines/20205153.article
+[26] https://studentscholarships.org/salary/476/pharmacists.php#sthash.IGJz9pxO.dpbs
+[27] https://www.propublica.org/article/doctors-who-take-company-cash-tend-to-prescribe-more-brand-name-drugs
+[28] https://www.propublica.org/article/doctors-who-take-company-cash-tend-to-prescribe-more-brand-name-drugs
+[29] https://www.ocpinfo.com/wp-content/uploads/2019/11/Special-Council-Meeting-Materials-November-21-2019-WEBSITE-1.pdf
+[30] https://pharmacyforme.org/why-pharmacy-may-be-right-for-you/road-map-to-pharmacy/
+[31] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3058447/
+[32] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3058447/
+[33] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3058447/
+[34] https://www.pharmacists.ca/pharmacy-in-canada/pharmacists-in-canada/
+[35] https://en.wikipedia.org/wiki/Polypharmacy
+[36] https://www.aafp.org/news/government-medicine/20120502pharmprescribing.html
+[37] https://www.fip.org/basel-statements
+[38] http://www.pharmacists.ca/cpha-ca/assets/File/cpha-on-the-issues/PPPharmacistPrescribing.pdf

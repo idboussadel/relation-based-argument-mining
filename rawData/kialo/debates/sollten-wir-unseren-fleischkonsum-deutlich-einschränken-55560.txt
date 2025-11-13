@@ -1,0 +1,118 @@
+Diskussionsname:
+Sollten wir unseren Fleischkonsum deutlich einschränken?
+
+1. These:
+Wir sollten unseren Fleischkonsum deutlich einschränken.
+
+  1.1. Pro:
+  Tierfabriken sind ethisch nicht tragbar.
+
+    1.1.1. Con:
+    Fleisch kann aus artgerechter Tierhaltung bezogen werden.
+
+  1.2. Pro:
+  Es gibt gute Alternativen zu Fleisch aus lebenden Tieren.
+
+    1.2.1. Pro:
+    Man kann zum Beispiel auf Fleisch aus dem Labor [1] zurückgreifen.
+
+      1.2.1.1. Con:
+      Laborfleisch ist noch nicht marktreif.
+
+      1.2.1.2. Con:
+      Die Produktion von Laborfleisch kommt ebenfalls nicht ohne Tierleid aus.
+
+        1.2.1.2.1. Pro:
+        Um Fleisch und Fisch zu züchten, braucht es Muskelstammzellen [2]. Diese werden Tieren entnommen (welche ebenfalls gehalten werden), was mögliche Schmerzen verursachen kann.
+
+        1.2.1.2.2. Pro:
+        Als Nahrung für das Laborfleisch wird häufig fetales Kälberserum [3] verwendet, welches aus dem Blut der noch schlagenden Herzen ungeborener Kälber (Kälberföten) gewonnen wird. Das Kalb [4] stirbt bei der Entnahme.
+
+      1.2.1.3. Con:
+      Laborfleisch ist laut einer Marktanalyse [5] noch mindestens 100-mal so teuer wie konventionelles Fleisch.
+
+  1.3. Con:
+  Wir brauchen tierische Proteine für eine ausgewogene Ernährung.
+
+    1.3.1. Con:
+    Tierisches Protein kann aus anderen Quellen als traditionellen Nutztieren gewonnen werden.
+
+      1.3.1.1. Pro:
+      Tierfutter [6] mit Insektenprotein ist eine umweltfreundliche und hypoallergene Alternative zu traditionellem Futter.
+
+    1.3.2. Con:
+    Man kann auch ohne tierische Proteine gesund leben.
+
+    1.3.3. Pro:
+    Menschen und viele ihrere nahen Verwandten sind Allesesser.
+
+  1.4. Pro:
+  Fleischkonsum kann zu gesundheitlichen Problemen führen.
+
+    1.4.1. Pro:
+    Rotes Fleisch wird von der Weltgesundheitsorganisation als "wahrscheinlich krebserregend [7]" eingestuft.
+
+      1.4.1.1. Pro:
+      Das in rotem Fleisch enthaltene Häm-Eisen [8] fördert die Zellteilung, was das Erbgut schädigen und zu Darmkrebs führen kann.
+
+    1.4.2. Pro:
+    Der regelmäßige Verzehr [9] von rotem Fleisch wie Schweine- oder Rindfleisch kann zu Herz-Kreislauf-Erkrankungen und Diabetes führen.
+
+  1.5. Con:
+  Für den Großteil der Menschen ist der Verzehr von Fleisch ein Genuss.
+
+    1.5.1. Pro:
+    In Deutschland bezeichneten sich 2021 nur 7,50 Millionen [10] Menschen als Vegetarier - dies ist weniger als ein Zehntel der Gesamtbevölkerung.
+
+  1.6. Pro:
+  Weniger Fleischkonsum wirkt dem Fortschreiten des Klimawandels entgegen [11].
+
+    1.6.1. Pro:
+    Insbesondere der Verzehr von Rindfleisch trägt wesentlich zum Klimawandel bei.
+
+      1.6.1.1. Pro:
+      Alle Rinder, die weltweit gehalten werden, stoßen ca. fünf Milliarden Tonnen CO₂ [12] pro Jahr aus. Mit Gesamtemissionen von rund 36 Milliarden Tonnen pro Jahr macht dies fast ein Siebtel der Gesamtemissionen aus (Zahlen von 2017 [13]).
+
+        1.6.1.1.1. Con:
+        Es kann argumentiert werden, dass Milchkühe hier auch einen erheblichen Einfluss haben.
+
+      1.6.1.2. Pro:
+      Das von einer Kuh jährlich produzierte Methan [14] hat die gleiche Wirkung wie der CO2-Ausstoß eines Mittelklassewagens, der 18.000 Kilometer pro Jahr fährt.
+
+    1.6.2. Con:
+    Jeder große Industriezweig hat einen Einfluss auf das Klima – das ist kein Alleinstellungsmerkmal für die Fleischproduktion.
+
+    1.6.3. Con:
+    Nur die Fleischproduktion wirkt sich negativ auf das Klima aus, nicht der Konsum. Wenn ersteres verbessert werden könnte, wäre der Konsum unbedenklich.
+
+  1.7. Con:
+  Fleisch zu essen hat vielerorts Tradition.
+
+    1.7.1. Con:
+    Traditionen können sich ändern.
+
+    1.7.2. Pro:
+    Fleischkonsum ist in vielen Religionen verankert.
+
+      1.7.2.1. Pro:
+      Im Judentum und Christentum [15] gibt es zahlreiche Speisegesetze, reine und unreine Tiere oder Tage, an denen Fleisch oder kein Fleisch verzehrt werden darf.
+
+    1.7.3. Con:
+    Traditionen können auch mit deutlich reduziertem Fleischkonsum am Leben erhalten werden; Es ist nicht notwendig, mehrmals pro Woche Fleisch zu essen.
+
+Quellen:
+[1] https://www.tagesschau.de/wirtschaft/technologie/der-grosse-appetit-auf-fleisch-aus-dem-labor-101.html
+[2] https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/clean-meat-ist-laborfleisch-die-zukunft-65071
+[3] https://de.wikipedia.org/wiki/Fetales_K%C3%A4lberserum
+[4] https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/clean-meat-ist-laborfleisch-die-zukunft-65071
+[5] https://www.verbraucherzentrale.de/wissen/lebensmittel/lebensmittelproduktion/clean-meat-ist-laborfleisch-die-zukunft-65071
+[6] https://www.green-petfood.de/articles/insektenfutter
+[7] https://www.ndr.de/ratgeber/gesundheit/Darmkrebs-Rotes-Fleisch-birgt-Risiko,fleisch588.html
+[8] https://www.ndr.de/ratgeber/gesundheit/Darmkrebs-Rotes-Fleisch-birgt-Risiko,fleisch588.html
+[9] https://www.ndr.de/ratgeber/gesundheit/Darmkrebs-Rotes-Fleisch-birgt-Risiko,fleisch588.html
+[10] https://de.statista.com/statistik/daten/studie/173636/umfrage/lebenseinstellung-anzahl-vegetarier/
+[11] https://www.faz.net/aktuell/wissen/klimawandel-die-auswirkung-des-hohen-fleischkonsums-16331451.html
+[12] https://www.sueddeutsche.de/wissen/tierhaltung-wie-rindfleisch-dem-klima-schadet-1.3763891
+[13] https://de.statista.com/statistik/daten/studie/37187/umfrage/der-weltweite-co2-ausstoss-seit-1751/
+[14] https://www.geo.de/natur/oekologie/6496-rtkl-umwelt-knoblauch-fuer-kuehe
+[15] https://de.wikipedia.org/wiki/Biblische_Speisegebote#Jesus_von_Nazareth

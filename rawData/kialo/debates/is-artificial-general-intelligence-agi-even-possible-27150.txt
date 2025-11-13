@@ -1,0 +1,881 @@
+Discussion Name:
+Is Artificial General Intelligence (AGI) even possible?
+
+1. Thesis:
+Artificial General Intelligence [1] (AGI) is possible.
+
+  1.1. Pro:
+  There have been many recent important breakthroughs in AI development that suggest that AGI is achievable.
+
+    1.1.1. Pro:
+    IBM has developed AI technology that can generate arguments, deliver [2] those arguments in a structured debate, and do so in a very human manner.
+
+    1.1.2. Con:
+    While developments have been made in AI, there are still significant gaps [3] between AI and AGI that need to be bridged before AGI can be possible.
+
+    1.1.3. Pro:
+    AGI is possible because each of the components needed to create AGI are possible.
+
+      1.1.3.1. Pro:
+      One of the components of AGI is machine learning. Machine learning is possible.
+
+        1.1.3.1.1. Pro:
+        There are university courses in machine learning (p. 11), deep learning software available to buy (p. 23), and machines capable of learning [4] have been winning games and contests that humans have participated in since the 1980s (p. 38).
+
+      1.1.3.2. Pro:
+      Another component of AGI is the ability to have a broad base of knowledge and intelligence. This capacity for broad knowledge and intelligence in an artificial (non-human or machine) entity is possible.
+
+        1.1.3.2.1. Pro:
+        Many of these capabilities and requirements are also needed for voice recognition interface software, such as those developed for Siri [5], Alexa [6] and others. These are currently available and have been constantly improving.
+
+        1.1.3.2.2. Con:
+        The capacity for broad, if not universal, knowledge is certainly possible. To say that broad (or general, for that matter) intelligence is possible is to say that autonomous goal-seeking behavior in an AI is possible. We do not yet know if such autonomous goal-seeking behavior is factually possible, or how this would be measured.
+
+      1.1.3.3. Con:
+      The requisite components of AI are not defined or known with any degree of certainty.
+
+      1.1.3.4. Pro:
+      Simulated virtual environments where AI agents, and also biological brain cells [7], can learn interactively, develop, and sense are [8] possible [9].
+
+      1.1.3.5. Pro:
+      Multimodal AI [10] can integrate and learn from very different types of data and it could be a way toward or required component for AGI [11].
+
+      1.1.3.6. Con:
+      Even experts feel that the progress and new developments represent contradictory signs [12]. On the one hand, there are remarkable developments in the components needed for AGI, yet the developments seem to highlight just how much further there is to go before an AGI could be realised.
+
+    1.1.4. Con:
+    There is disagreement among experts [13] about what the necessary pre-requisites for AGI are [14], making it impossible to say if AGI is possible.
+
+      1.1.4.1. Con:
+      If it was possible, one could determine whether these conditions for feasibility have been met, making the feasibility less of a subject of debate. The debate is about likelihood and the specific potential criteria and requirements for which there doesn't need to be a consensus, especially not for a fine-grained one or full agreement.
+
+      1.1.4.2. Con:
+      For many terms, there is wide disagreement about what constitutes an example, such as 'sandwich' or 'soup'. It is nevertheless eminently possible to create soup or sandwiches in most kitchens. Thus, unclear or disputed definitions doesn't support a strong claim about the thing so defined like 'impossible to say if it's even possible'.
+
+        1.1.4.2.1. Con:
+        AGI is not like such examples where some definitions of AGI could be achieved (possibly very unreasonable ones) but others aren't while in the case of sandwiches and soups the issues is just whether the possible thing that has been achieved can be considered to be a soup or sandwich, not whether it's actually achievable.
+
+    1.1.5. Pro:
+    The development of neuromorphic [15] computing [16] could lead to a breakthrough in accommodating both neuroscience-inspired computing and computer-science-based algorithms on one piece of hardware.
+
+    1.1.6. Pro:
+    The public often receives technology long after the military has developed [17] it. With technology like ChatGPT being open to the public, it is possible that the military already has far more advanced AI technology.
+
+  1.2. Con:
+  Even if AGI is theoretically possible, it would be pragmatically impossible to develop and implement it.
+
+    1.2.1. Pro:
+    The social pushback against AGI would make it unfeasible to develop or implement at any meaningful level.
+
+      1.2.1.1. Pro:
+      The emergence of AI tools has already caused job losses [18] and instability. The creation of a sufficiently intelligent AGI could replace any job, threatening the livelihood of many.
+
+        1.2.1.1.1. Pro:
+        Whereas automation was once only a fear of blue-collar workers, AGI represents a threat to white collar [19] workers like accountants, lawyers, and software developers.
+
+        1.2.1.1.2. Con:
+        AI, like previous instances of automation, could massively increase the quality of life [20] of those in society by handling monotonous jobs, freeing humans to innovate and improve.
+
+      1.2.1.2. Pro:
+      AI and AGI are often depicted as an existential threat [21] to humanity in popular media, indicating that society is not ready to accept AGI.
+
+        1.2.1.2.1. Pro:
+        The 'Terminator' franchise revolves around Skynet [22]; an AGI system that sees humanity as a threat and seeks to exterminate it.
+
+        1.2.1.2.2. Con:
+        Humanity is "ready to accept" and willing to live with other technologies that are potentially existential threats, such as nuclear weapons. It is not clear why this would be different in the case of AI and AGI.
+
+      1.2.1.3. Con:
+      Important and beneficial technological developments like refrigeration [23] were once subject to societal opposition; AGI development is no different.
+
+      1.2.1.4. Con:
+      Advanced AGI would likely only be developed in a distant enough [24] future and/or over a long enough timespan that by the time it has major impacts and could replace a large share of jobs, the socioeconomy [25] is structured [26] differently from today and in a way that, by design, makes the replacement of human labor a welcomed positive thing, rather than largely a socioeconomic problem for workers and society.
+
+      1.2.1.5. Pro:
+      There are major concerns about AGI rights [27] and the suffering [28] and enslavement of sentient intelligent beings that may culminate in laws and policies that curtail AGI to be widely implemented in practice in the far future.
+
+        1.2.1.5.1. Con:
+        While there are serious philosophical concerns about risks of unethical treatment of AGI, this is distinct from a social pushback. Not many people are concerned about the rights and feelings of existing AI models, and the current trend would be for this to continue and the ethics to be ignored by the public much like factory farming has historically been.
+
+          1.2.1.5.1.1. Con:
+          It would be utterly mindless and unreasonable to be concerned about the rights and feelings of existing AI models considering their architectures.
+
+          1.2.1.5.1.2. Con:
+          This is not a trend but a current situation.
+
+        1.2.1.5.2. Con:
+        There haven't been laws and policies that mitigate ill-treatment and mass-killings during infancy or childhood of intelligent animals like pigs in all or nearly all countries of the world. Thus, it seems unlikely it will be different for AGI that could be or is considered to be both 'intelligent' and 'sentient' or similar.
+
+      1.2.1.6. Con:
+      The potential for profit and/or military applications and/or potential competitive economic importance would sooner or later override any social pushbacks if these were focused on outright AGI prevention.
+
+    1.2.2. Pro:
+    Even if an AGI could be developed, it would take a prohibitively large amount of data and processing power to train [29] it.
+
+      1.2.2.1. Con:
+      AGI, after reaching a certain level of development, should be autodidactic [30]. This would eliminate the burden of sourcing and feeding it data manually.
+
+      1.2.2.2. Con:
+      AGI by design would involve designed mechanisms that allow for the AI to be trained with only little data at the outset. Further data can be provided [31] through simulations [32], passed into the computational model or simulations (e.g., new Web content), and acquired through real-life experience [33] as a collective [34] embedded system and/or data provided from real-world agents (such as whole-day bodycameras attached to humans).
+
+      1.2.2.3. Pro:
+      Current computer technology is not capable of simulating the human brain [35], so it is unlikely that it would be able to process an equivalent AGI in real time.
+
+    1.2.3. Con:
+    The expected benefits of AGI would likely incentivize stakeholders to bring down the barriers that hold back its invention.
+
+      1.2.3.1. Pro:
+      The development of AGI could earn the developing organisation incredible amounts of profit [36]. As such, tech companies would likely invest [37] and lobby to clear any barriers to AGI development.
+
+      1.2.3.2. Pro:
+      The military applications of AGI would ensure that governments devote resources to developing it before other governments do.
+
+        1.2.3.2.1. Pro:
+        If an AGI could be programmed with knowledge of military tactics and history, it may be able to calculate and adapt an optimal military strategy faster than an equivalent human, saving lives [38].
+
+        1.2.3.2.2. Pro:
+        Major non-US superpowers could use AGI to disrupt US military superiority [39], potentially reshaping global geopolitics.
+
+        1.2.3.2.3. Con:
+        The military application of AGI could be so heavily regulated by international law that its development would be disincentivized (p. 62 [40]).
+
+          1.2.3.2.3.1. Pro:
+          In 2023, the first international summit on military AI led to a joint unbinding statement by the U.S., China and other nations [41], with some external calls for starting negotiations on an internationally binding law or an enforcement-mechanisms-driven law.
+
+            1.2.3.2.3.1.1. Con:
+            There is no evidence that agreements of this sort are disincentivizing the development of AI. At best, diplomacy of this kind limits the scope of AI development.
+
+          1.2.3.2.3.2. Con:
+          While application seems feasible to regulate, the development of capability and potential is difficult to regulate at all or effectively.
+
+            1.2.3.2.3.2.1. Pro:
+            To have certain capabilities would likely be a sufficient reason for some parties to sooner or later develop AGI, even when, for example, its application is prohibited in effective ways.
+
+            1.2.3.2.3.2.2. Pro:
+            Constraints on capability development are difficult to enforce. The development can be done in secret and the capability remain unused which complicates verifying compliance and enables the 'it's just the capability but it's not being used in problematic ways'-argument which has proven effective in various [42] mass surveillance [43] capability controversies.
+
+          1.2.3.2.3.3. Con:
+          Such regulation would face the challenge of essentially anarchy at the international level [44].
+
+      1.2.3.3. Con:
+      Nuclear fusion [45] has immensely valuable expected benefits, but has not been successfully developed [46], despite being theoretically possible.
+
+      1.2.3.4. Pro:
+      AGI, and its ability to comprehend and process [47] vast amounts of varying data, has significant research applications that could lead to further scientific breakthroughs.
+
+        1.2.3.4.1. Pro:
+        AGI could [48] leverage the giant amount of [49] data [50] collected via upstream mass surveillance in close-to-real-time [51] to help achieve any specified goal—no human or even a realistically large group of humans can make sense of such large amounts of data [52] as is reportedly stored, for example, in the NSA's Utah data [53] center [54] and GCHQ data storage facilities [55].
+
+          1.2.3.4.1.1. Pro:
+          It could alter at scale: software behavior, which ads are shown, connect identified people, affect news feeds and so on. How the data is leveraged depends on which targeted actions are possible and the list of possible actions can be continuously extended and deepened.
+
+            1.2.3.4.1.1.1. Con:
+            AGI likely wouldn't be able to do many things and to have large effects.
+
+              1.2.3.4.1.1.1.1. Pro:
+              Companies would not make their existing or new APIs available to, for example, intelligence agencies or well-paying customers [56] so that their feeds could be deliberately altered.
+
+          1.2.3.4.1.2. Con:
+          AGI is not required for that [57] since more narrow AI could do these things [58] too, if not better.
+
+        1.2.3.4.2. Pro:
+        There is already work on AI for [59] supporting [60], improving [61] and [62] accelerating [63], [64] science [65]. More general AI, or AGI, could lead to further scientific breakthroughs and other advances.
+
+        1.2.3.4.3. Con:
+        AGI would be limited by the available data, meaning humans would still be required to explore and collect data, meaning humans would still be burdened with sparking the engine of discovery.
+
+          1.2.3.4.3.1. Con:
+          If AGI is as general and intelligent as scientists and other researchers, it could actively autonomously contribute entirely novel ideas that are not only based on human data.
+
+          1.2.3.4.3.2. Con:
+          Humans are largely also limited by the available data such as abstract ideas, existing works, and so on. They merely essentially combine them in novel ways to "stand on the shoulder of giants" [66] to contribute to progress. AGI may be able to do the same.
+
+      1.2.3.5. Con:
+      Some barriers, such as social stigma [67], cannot be easily and rapidly broken down [68].
+
+  1.3. Pro:
+  The human brain is a biological machine [69] and can therefore be understood and emulated like any machine in brain-emulation and analogue approaches to building AGI.
+
+    1.3.1. Pro:
+    Computational neuroscientists have already created avatar simulations [70] that provide potential findings regarding real humans' brains. They adjusted and tuned towards personalization so that functional connectivity became "almost indistinguishable from their empirical counterparts."
+
+      1.3.1.1. Con:
+      The "brain network models" produced here to test correlations are far removed from any emulation of a human brain.
+
+    1.3.2. Con:
+    Humanity still does not fully understand a fundamental characteristic of the human brain: consciousness. It is impossible to emulate what we do not understand.
+
+      1.3.2.1. Con:
+      Humans may not need to fully understand [71] the [72] human brain to emulate it sufficiently successfully for it to be a functional AGI. Only sufficient knowledge in regards to the operating principles, building blocks, and so on is required to the degree needed to replicate it.
+
+        1.3.2.1.1. Pro:
+        Humans have long been able to create and use fire without understanding it – what was needed is how to create and sustain it, not how it works, although that would be the optimum.
+
+      1.3.2.2. Con:
+      Having consciousness is not a requirement for AGIs.
+
+        1.3.2.2.1. Pro:
+        The creation of AGI does not necessarily have to resemble the workings of the human brain.
+
+          1.3.2.2.1.1. Con:
+          Developing an AGI with the human brain as a model is seen as a promising and potentially the most viable [73] way forward as the alternatives generally face severe limitations.
+
+          1.3.2.2.1.2. Pro:
+          Researchers have argued [74] that we tend to be overtly quick to think of human qualities in our thinking about AI. But there are "many different possible types of (general) intelligence conceivable of which human-like intelligence is just one of those".
+
+          1.3.2.2.1.3. Con:
+          This debate is about possibility. Birds represented a possibility proof for heavier than air flight, without forcing airplane design to always resemble birds, and the same goes for the human brain and AGI.
+
+        1.3.2.2.2. Pro:
+        Consciousness is not a requirement for intelligence. Intelligence [75] is generally defined as an agent expressing goal-seeking behavior, whether or not this involves consciousness is a different debate.
+
+      1.3.2.3. Pro:
+      Human beings are more than meets the eye. There are dimensions to human consciousness [76] that are not physical in the way we understand physics today.
+
+        1.3.2.3.1. Con:
+        There is nothing that substantiates that, how, or why humans would be "not physical in the way we understand physics today". Human beings can be much more than meets the eye but that doesn't imply there is something supernatural to them.
+
+      1.3.2.4. Pro:
+      Just because a computer can calculate faster doesn't mean it knows what it must calculate. Only human beings have the human experience. Human thought cannot be replicated without human experience.
+
+        1.3.2.4.1. Con:
+        If an AI becomes sufficiently intelligent and capable of learning, it may be able to record and create its own experiences and values.
+
+          1.3.2.4.1.1. Pro:
+          These experiences may be fundamentally different from human experience, but they could still form the basis for the development of consciousness or morality if the AI is capable of deep enough thinking.
+
+        1.3.2.4.2. Con:
+        While a human-like conscious experience may be necessary to replicate human-level performance in certain narrow domains, an AGI without subjective experience can still be superior to humans in everything outside of that sector.
+
+          1.3.2.4.2.1. Pro:
+          Current AIs are able to learn and beat humans in complex and intuitive games like Go without having subjective experience.
+
+        1.3.2.4.3. Con:
+        It is possible that human experience can be programmed into artificial intelligence.
+
+          1.3.2.4.3.1. Pro:
+          If an AI was programmed to believe itself to be human, then it may seek out and create human experiences.
+
+          1.3.2.4.3.2. Con:
+          The human experience is defined by consciousness. Therefore, since consciousness is all humans know, they cannot say whether it is possible to program human experience into AI.
+
+        1.3.2.4.4. Pro:
+        Qualia [77] is not understood and is called the hard problem of consciousness [78] even when neural correlates [79] are [80] being [81] explored and some hypotheses and approaches [82] have been developed.
+
+        1.3.2.4.5. Con:
+        While it may be impossible for machines to have subjective experience, they can still learn from real- and virtual-world experience, where they can apply and get feedback on what they learned from more training data and machine learning algorithms.
+
+        1.3.2.4.6. Con:
+        A pocket calculator "knows what it must calculate" sufficient to its purpose; there is no reason to think qualia have anything to do with getting a computer to perform its assigned tasks.
+
+    1.3.3. Con:
+    The human brain relies on hormones [83] and chemicals that are not compatible with computer systems, nor could they be easily emulated by technological systems.
+
+      1.3.3.1. Con:
+      Researchers have [84] for example, created artificial neurons that swap dopamine [85] like real neurons.
+
+    1.3.4. Pro:
+    If humanity succeeds in simulating a real brain, either animal or human, an AGI will have been created. Then it is only a matter of improvement and time.
+
+      1.3.4.1. Pro:
+      Partial simulations of rat's brains [86] have been developed and successfully run. The simulation of more complex brains would be a natural development of this technology.
+
+        1.3.4.1.1. Con:
+        They have not been successfully run. It may have seemed like that, but nothing was validated [87] in any way; it is too simplistic [88] and things like epigenetics [89] of the brain [90], neuropeptides [91], or physics aspects of biological brains have not been emulated.
+
+      1.3.4.2. Con:
+      It is possible that unforeseen and insurmountable obstacles may be encountered in simulating a complex animal's brain that were not present in a smaller-brained animal, like a rat [92] or chicken.
+
+      1.3.4.3. Con:
+      It could already be considered "success" if it generates plausible neuronal firing at a realistic scale. However, brains also include many brain cells other than neurons, such as astrocytes [93]. Additionally, the firing may only appear to be plausible but would not actually make sense if it occurred in an actual animal [94].
+
+      1.3.4.4. Con:
+      A worm or mouse AI would not be an AGI as AGI is a term relating to human-type/-level cognition where general intelligence of humans would not suffice to meet its requirements. It wouldn't AGI except possibly if it was a non-human ape brain or similar.
+
+    1.3.5. Con:
+    Biological hardware will always be more efficient than mechanical, as biology has been refined over millennia of Darwinist evolution.
+
+      1.3.5.1. Con:
+      While biology has been refined over long timescales through natural laws, these processes did not [95] have intelligence as a goal [96] or any goal at all and were undirected, with no intentionality. This process, therefore, does not lead to better cognitive efficiency.
+
+      1.3.5.2. Con:
+      It is unclear whether AGI can also refer to artificial physical systems that replicate [97], incorporate, or represent [98] biological systems, such as "organoid intelligence [99]".
+
+      1.3.5.3. Con:
+      Synthetic soft- [100] and hardware [101] evolution can be engineered deliberately to bring out certain traits, such as intelligence or adaptability, making it a more efficient and guided process.
+
+        1.3.5.3.1. Pro:
+        While evolution in the natural world occurs over millions [102] of years, AI would be able to develop at a much faster rate.
+
+          1.3.5.3.1.1. Con:
+          In several contexts, biological development, such as, artificial life [103], gene [104]-modifications – especially [105] pre-natal [106] AI- or computational-model-supported [107] modifications, experimental evolution [108], and selective breeding [109] can be much faster than that.
+
+          1.3.5.3.1.2. Pro:
+          Natural evolution is massively outpaced by human culture and society [110]. The speed of AGI evolution could be managed to keep pace with human development.
+
+          1.3.5.3.1.3. Pro:
+          AI could be useful to humans, contributing to the development of AGI. This could lead to an accelerating pace of AI development, ultimately up to and beyond AGI.
+
+            1.3.5.3.1.3.1. Pro:
+            There are speculations that AI could at some point nearly autonomously develop more advanced AIs or 'improve itself'. Recursive self-improvemen [111]t by AI is the basis of the intelligence explosion idea [112].
+
+              1.3.5.3.1.3.1.1. Con:
+              For AI to be able to improve AI so far as to achieve general artificial intelligence, it would need not only to be able to develop software but also to make major breakthroughs in AI research [113]. This may already require general intelligence or not be feasible.
+
+        1.3.5.3.2. Con:
+        Humans may have control over initial designs, but they won't necessarily retain intentional control over them because that control is subject to social pressures, needs, and issues.
+
+          1.3.5.3.2.1. Pro:
+          Humans often have pressures to create things that yield large profits or as large profits as possible, this could for example mean that often things are created without full control or that full control does always reflect in it becoming efficient and refined. Economic mechanisms and principles autonomously steer AI development [114] in ways beyond humans' control.
+
+          1.3.5.3.2.2. Pro:
+          Creating initial designs does not mean that control is retained as the technology, or AGI, develops and proliferates. For example, trajectories and developments can develop momentum of their own or become autonomous and less controllable [115].
+
+            1.3.5.3.2.2.1. Pro:
+            Economic geopolitical competition can be a major pressure in AI development [116] that may be in tension with extensive human control over technology.
+
+        1.3.5.3.3. Pro:
+        AGI, being functionally immortal [117], would be subject to a different evolutionary paradigm than the natural world. A human-guided evolution could lead to a more empathetic and peaceful form of intelligence.
+
+          1.3.5.3.3.1. Con:
+          Such a different evolutionary paradigm is not necessarily human-guided or only human-guided. The concept of 'necroevolution' [118] hypothesizes the possibility a parallel type of evolution of embedded AI systems, not mere so-called "artificial evolution" [119], without any guidance.
+
+          1.3.5.3.3.2. Con:
+          While it seems likely that they are functionally immortal, they may not be in practice or intrinsically require hardware that degrades over time and can't be replaced.
+
+            1.3.5.3.3.2.1. Pro:
+            The AI hardware [120] that may be required for AGI, even if it does not include any biological components, may naturally degrade even without any radiation damage [121] and its contents may not be transferable and/or its components may not be replaceable.
+
+          1.3.5.3.3.3. Con:
+          Whether "copying" mind-equivalents or parts of it [122] match contemporary definitions of 'functional immortality [123]' is debatable [124].
+
+        1.3.5.3.4. Pro:
+        For many tasks and applications, synthetic intelligence has already proven to be superior to human counterparts (from chess [125] to drone racing [126] and high-speed image annotation [127]).
+
+      1.3.5.4. Con:
+      Efficiency does not equal plausibility. Wetware [128] may be more efficient in some ways, but the question is whether or not it is possible.
+
+      1.3.5.5. Pro:
+      Biology is so complex humans overall and especially as individuals barely [129] know [130] how or can't grasp how it works while lots of systems it evolved are used as technology such as for CRISPR gene editors [131].
+
+      1.3.5.6. Pro:
+      Biological brains are very power-efficient [132], needing just 30 watts, even when you're thinking.
+
+        1.3.5.6.1. Con:
+        Power efficiency makes sense when relying on digestion [133] and respiration [134] to generate power. AGIs, relying on modern power grids, can afford to be less power efficient.
+
+        1.3.5.6.2. Con:
+        The Apple M2 Pro computer processor has an average power usage when fully loaded of around 36W [135]. That's comparable to a human brain, yet a computer processor exceeds human capabilities by far in some areas of thinking.
+
+          1.3.5.6.2.1. Con:
+          This comparison is flawed. Researchers have pointed out [136] that "a supercomputer with comparable computational performance [to the human brain] uses enough electricity to power quite a village" - whereas the human brain uses as much energy as a light bulb.
+
+            1.3.5.6.2.1.1. Pro:
+            Additionally, it is questionable whether computational performance of the human brain has been evaluated well by the author of the Scientific American article cited by Bostrom. A supercomputer does not have comparable computational performance [137] except if one compares speed and efficacy of solving complex problems where autonomous abstract thinking is required.
+
+          1.3.5.6.2.2. Con:
+          These few areas are very narrow and neither general intelligence nor do they have an anticipatable trajectory toward eventually reaching such.
+
+        1.3.5.6.3. Con:
+        Neuromorphic computing devices or components may reduce power consumption [138] to reduce [139] the efficiency gap.
+
+        1.3.5.6.4. Con:
+        Performance per watt [140] is one of the features of computer chips that has been improving exponentially along with Moore's law; if silicon keeps getting more efficient (even if not at the same exponential pace as historically) and human brains stay the same, then there will be a point where the same computation can be performed with less energy on synthetic hardware than in meat.
+
+      1.3.5.7. Pro:
+      Biological organisms in natural ecosystems are self-sustaining [141], whereas machines are often made of and rely on non-renewable components or power.
+
+      1.3.5.8. Pro:
+      Organisms undergo constant evolution [142], spontaneously adapting to the needs and conditions of their environment through complex mechanisms that AI may never be able to replicate.
+
+        1.3.5.8.1. Con:
+        Evolution can move backward from various criteria of progress, usually called devolution [143] or losing useful functions, for which there are many known examples [144], and lead to [145] useless or even burdensome complexity [146].
+
+      1.3.5.9. Con:
+      Biology is not more efficient than mechanical hardware in other realms; wheeled vehicles are more efficient than the locomotion of legged animals, for example. Such examples show that we cannot assume that millions of years of evolution provide an unbeatable advantage over a human engineer.
+
+      1.3.5.10. Con:
+      Nearly all biological organisms known are very unintelligent and intelligent animals like humans and elephants have lots of mental or neurological flaws such as limitations in memory or mental diseases.
+
+    1.3.6. Con:
+    While it may be possible that it will be understood, it may still be the case that biology is the only way human-level AGI can be implemented in practice since other ways could be too inefficient and/or would need to incorporate physical elements that in practice can only be implemented via biological ways [147].
+
+      1.3.6.1. Pro:
+      The process of complex human thought and the brain development required to enable such are not reducible to only electrical signals between neurons.
+
+        1.3.6.1.1. Pro:
+        They also include continuous epigenetic changes, other brain cells, neuropeptides, apoptosis factors [148], sensory systems, embedded bodies, and other elements.
+
+    1.3.7. Pro:
+    Many fields within science view human brains [149] and cognitive functions as comparable to machines [150], where individual parts have functions such as movement, language, and emotion.
+
+      1.3.7.1. Pro:
+      A notable set of examples [151] are the extremely fast [152], tiny [153], numerous [154], and dynamically [155] complex [156] molecules performing molecular functions in cells, which are often called "molecular machines" [157]. These include proteins [158], the [159] ribosomes [160], and phages [161].
+
+    1.3.8. Pro:
+    The open source software The Virtual Brain [162] (TVB) simulates brains [163] to level sufficient for useful medical and biological insights by reducing complexity on the micro level for models of a patient's brain that "generates sufficiently accurate EEG, MEG, BOLD and SEEG signals".
+
+    1.3.9. Pro:
+    There are multiple projects that work on and have released [164] high-detail brain emulation software for conventional computing architectures such as Neurokernel [165], an open-source fruit fly brain simulation.
+
+    1.3.10. Pro:
+    A preprint [166] claims a digital brain model "can reproduce blood-oxygen-level-dependent signals of the resting-state of the human brain with a high correlation coefficient, as well as interact with its perceptual input, as demonstrated in a visual task".
+
+  1.4. Con:
+  There is no general agreement that AGI is possible outside of fringe individuals and groups.
+
+    1.4.1. Con:
+    Consensus is not required for the determination of truth. Relying on the majority opinion amounts to argumentum ad populum [167].
+
+      1.4.1.1. Con:
+      There is a difference between "is evidence for" and "logically entails". Real human reasoning involves evidence, not logical syllogism, and expert consensus in a field is strong evidence about facts in the field. If it were true that AI experts generally agreed AGI was impossible, that would not be an unimportant fact just because it would not logically follow that AGI is therefore impossible.
+
+    1.4.2. Pro:
+    Tech alarmists [168] overstate the possibility of AGI emergence in order to create fears about technological development.
+
+      1.4.2.1. Con:
+      Alarmists are right to be concerned, as there are very real dangers [169] to AI that must be dealt with before even considering developing more complex AGI systems.
+
+        1.4.2.1.1. Con:
+        Alarmists distract from these real dangers [170] of the present and near future by putting the spotlight on hypothetical far-future issues.
+
+      1.4.2.2. Pro:
+      The media and cinema often exaggerate AI developments in pursuit of commercial objectives.
+
+        1.4.2.2.1. Pro:
+        Stories about AGI developments can be easily sensationalised [171] and skewed to drive up fears, which increases media viewership.
+
+        1.4.2.2.2. Pro:
+        Movies such as Terminator [172] have used the concept of AGI to make highly successful franchises while creating a fear of the possibility of AGI in the public consciousness.
+
+      1.4.2.3. Con:
+      The idea that AI-safetyism is prompted by a general fear of technology is nothing more a canard by e/accs, who would prefer not to fight on the ground of pro- or anti- human extinction, which is where they really are [173].
+
+    1.4.3. Pro:
+    Transhumanist [174] proponents engage in wishful thinking [175] regarding the development of AGI.
+
+      1.4.3.1. Pro:
+      Popular movies like Blade Runner [176] and 2001: A Space Odyssey [177] have normalized AGI and introduced them to pop culture, making them seem more technologically possible than they actually are.
+
+        1.4.3.1.1. Con:
+        People are able to suspend their disbelief [178]; it is likely that most moviegoers can determine that depictions of AI in sci-fi movies are fantastical and not based in reality.
+
+        1.4.3.1.2. Pro:
+        Popular science fiction has inspired and guided technological innovation [179] in the past. It is possible that the very popularity of media depicting AGIs could help their development.
+
+      1.4.3.2. Con:
+      Transhumanism is inherently aggressive [180] and forward-thinking [181] in its thinking. It is important for society to have technological and developmental aspirations, no matter how impossible.
+
+        1.4.3.2.1. Con:
+        It is more important to have scientific and well-being aspirations that are currently neglected [182] by transhumanism which [183] focuses on [184] technological fixes [185] – largely in the form of optimist techno-solutionism—but not societal changes and policy.
+
+          1.4.3.2.1.1. Pro:
+          Transhumanist rather than being "forward-thinking" often rather fall for or engage in techno-hype [186] and/or underestimate the complexity of human society's relationship with technology [187], in some cases to extents that have been described as [188] techno-theology [189], a faith [190], or [191] quasi-religious [192].
+
+          1.4.3.2.1.2. Pro:
+          Transhumanist politics [193] activities are a minor aspect of transhumanism with a small impact and focus on rather irrelevant subjects while neglecting others such as life extension accessibility [194], open source, or health and food politics.
+
+          1.4.3.2.1.3. Con:
+          Ideation and aspiration do not exist in a zero-sum market. As such, it is possible to have both idealistic and pragmatic approaches to thinking about AI.
+
+      1.4.3.3. Pro:
+      Many people, including transhumanists, fail to recognize that technological progress is neither evolutionary [195] nor inevitable [196], and may never come.
+
+      1.4.3.4. Con:
+      While transhumanists are a fringe group, this does not attempt to argue that they're the only believers that AGI is feasible.
+
+    1.4.4. Con:
+    Companies and investment funds have invested billions [197] in developing this technology because they expect it to be possible and highly valuable.
+
+      1.4.4.1. Con:
+      The source does not support they invest in AGI but only in companies that developed AI and claim to be working toward AGI. When AI companies make such claims, that is likely [198] mainly marketing and PR [199] such as hyping [200] and for attracting developers, but not genuine information about what they actually do.
+
+        1.4.4.1.1. Con:
+        If a company is claiming they're working towards something which is literally impossible, that sort of lie is a bad sign about how good of an investment the company is. Thus, insofar as we may take investor confidence as evidence (e.g. via the efficient market hypothesis [201]), large investments in these AI companies does imply a belief that AGI is possible.
+
+          1.4.4.1.1.1. Con:
+          Investors don't just invest in a company for some goal the company has publicly communicated – it could be for what the company is currently doing, some other goal(s), and/or what they or others believe the company could soon achieve. This doesn't mean they believe each and every claimed goal of the company.
+
+      1.4.4.2. Pro:
+      OpenAI, which is focused on the development [202] of AGI, has received billions [203] in investments from companies such as Microsoft.
+
+    1.4.5. Con:
+    There is general agreement [204] among experts in AI that AGI is not only possible, but could even occur before the end of this century.
+
+      1.4.5.1. Pro:
+      A survey of AI experts [205] found the median prediction for when machine intelligence outperforms humans to be around 30 years from 2023.
+
+      1.4.5.2. Con:
+      Accurately predicting [206] the path of AI development is difficult, given the number of setbacks and persistent problems [207] in the world of AI.
+
+        1.4.5.2.1. Pro:
+        Researchers clarified that [208] for example, apparent assumptions such as that the broad "deep learning" approach would be or contribute to the path that leads to AGI or "superintelligence" may be wrong.
+
+Sources:
+[1] https://www.investopedia.com/artificial-general-intelligence-7563858
+"Artificial general intelligence (AGI) is a branch of theoretical artificial intelligence (AI) research working to develop AI with a human level of cognitive function, including the ability to self-teach. However, not all AI researchers believe that it is even possible to develop an AGI system, and the field is divided on what factors constitute and can accurately measure “intelligence.”"
+[2] https://www.insurancejournal.com/news/national/2019/02/13/517573.htm
+"In 1996, IBM created a computer system that beat a chess grandmaster for the first time. In 2011, its Watson supercomputer defeated two record-winning Jeopardy! contestants. And Alphabet Inc.’s AlphaGo famously proved AI can master the ancient and intricate game of Go. But debating — which requires creativity and emotive elocution — has proven more elusive.
+
+IBM’s machine — known formally as Project Debater — kicked off Monday’s match-up with a cheeky greeting. “I have heard you hold the world record in debate competition wins against humans, but I suspect you have never debated a machine. Welcome to the future.”"
+[3] https://fastercapital.com/content/Human-Level-AGI--Closing-the-Gap-between-Artificial-and-Human-Intelligence.html
+[4] https://aiindex.org/2017-report.pdf
+[5] https://www.pocket-lint.com/apps/news/apple/112346-what-is-siri-apple-s-personal-voice-assistant-explained
+[6] https://www.theatlantic.com/magazine/archive/2018/11/alexa-how-will-you-change-us/570844/
+[7] https://www.cell.com/neuron/fulltext/S0896-6273\(22\)00806-6
+[8] https://doi.org/10.3389%2Ffrobt.2022.799893
+[9] https://arxiv.org/abs/2306.00923
+[10] https://en.wikipedia.org/wiki/Multimodal_learning
+[11] https://www.nature.com/articles/s41467-022-30761-2
+"Towards artificial general intelligence via a multimodal foundation model
+[…]
+Although the mechanism of cross-modal alignment in our brain is unknown, this still suggests that human brain neurons are able to process multimodal information and encode concepts into invariant representations. Overall, we believe that pre-training a large-scale multimodal foundation model is indeed a potential approach to achieving AGI."
+[12] https://hackernoon.com/frontier-ai-how-far-are-we-from-artificial-general-intelligence-really-5b13b1ebcd4e
+[13] http://www-formal.stanford.edu/jmc/whatisai/node1.html
+[14] https://www.technologyreview.com/2023/11/16/1083498/google-deepmind-what-is-artificial-general-intelligence-agi/
+"AGI, or artificial general intelligence, is one of the hottest topics in tech today. It’s also one of the most controversial. A big part of the problem is that few people agree on what the term even means. Now a team of Google DeepMind researchers has put out a paper that cuts through the cross talk with not just one new definition for AGI but a whole taxonomy of them.
+
+In broad terms, AGI typically means artificial intelligence that matches (or outmatches) humans on a range of tasks. But specifics about what counts as human-like, what tasks, and how many all tend to get waved away: AGI is AI, but better."
+[15] https://www.techtarget.com/searchenterpriseai/definition/neuromorphic-computing
+"Neuromorphic computing is a method of computer engineering in which elements of a computer are modeled after systems in the human brain and nervous system. The term refers to the design of both hardware and software computing elements. Neuromorphic computing is sometimes referred to as neuromorphic engineering."
+[16] https://syncedreview.com/2019/07/31/nature-cover-story-chinese-teams-tianjic-chip-bridges-machine-learning-and-neuroscience-in-pursuit-of-agi/
+"With an eye on closing that gap, researchers from Tsinghua University, Beijing Lynxi Technology, Beijing Normal University, Singapore University of Technology and Design (SUTD) and University of California Santa Barbara have introduced the Tianjic chip. The revolutionary chip can adopt various core architectures, reconfigurable building blocks and so on, to accommodate both computer-science-based machine-learning algorithms and neuroscience-oriented schemes such as brain-inspired circuits."
+[17] https://www.nato.int/cps/fr/natohq/declassified_215371.htm?msg_pos=1
+"NATO has supported science and innovation for more than 70 years. The Alliance not only provides direct funding to researchers, but also maintains networks that bring together thousands of scientists from around the world to collaborate and build on each other's work.
+
+Military innovation in science and technology has helped to create some of the most iconic and essential items in our streets, offices and homes."
+[18] https://www.cbsnews.com/news/ai-job-losses-artificial-intelligence-challenger-report/
+"For those wondering when AI will start replacing human jobs, the answer is it already has.
+
+Artificial intelligence contributed to nearly 4,000 job losses last month, according to data from Challenger, Gray & Christmas, as interest in the rapidly evolving technology's ability to perform advanced organizational tasks and lighten workloads has intensified."
+[19] https://www.cbsnews.com/news/what-is-generative-ai-job-exposure/
+[20] https://www.forbes.com/sites/forbestechcouncil/2021/08/20/how-modern-ai-enabled-automation-unlocks-full-human-potential/
+"The purpose of automation — whether on farms, in factories or in offices — is to accelerate operations. The more companies can automate their processes, the more agilely they can operate. After all, humans can only execute tasks so quickly.
+
+By freeing employees from repetitive tasks, companies can refocus them on innovation and improvements. It’s the reason so many companies are making it a priority to digitally transform: Automated processes are the key to digital transformation."
+[21] https://www.businessinsider.com/scariest-ai-robots-movie-history?r=US&IR=T
+"Artificial intelligence has seemingly been on everyone's mind lately, from the rise of ChatGPT to the writers' and actors' strikes that have made AI one of the marquee issues.
+
+It's also the main villain of the latest "Mission: Impossible" film, "Mission: Impossible — Dead Reckoning Part One," which was released earlier this month.
+
+But AI, as a concept, has been plaguing screenwriters for decades, going all the way back to 1968's "2001: A Space Odyssey" and the creepy AI only known as HAL 9000."
+[22] https://www.linkedin.com/pulse/from-fiction-fact-real-world-skynet-rise-ai-joshua-crumbaugh/
+"In the dystopian world of the Terminator, 'Skynet' was an AI system that achieved self-awareness, saw humanity as a threat, and sought to annihilate it. This dark vision, once confined to the realm of celluloid fantasy, is slowly becoming an unnerving reality in the field of cybersecurity. Not in the form of sentient machines rising against humanity, but through the increasing use of AI and machine learning in orchestrating sophisticated, relentless, and damaging cyber attacks."
+[23] https://www.washingtonpost.com/news/innovations/wp/2016/07/21/humans-once-opposed-coffee-and-refrigeration-heres-why-we-often-hate-new-stuff/
+"Humans have a habit of stalling their own progress. From coffee to mechanical refrigeration to genetically altered food, history is littered with innovations that sparked resistance before becoming fixtures in everyday life."
+[24] https://www.wired.com/story/what-is-artificial-general-intelligence-agi-explained/
+[25] https://en.wikipedia.org/wiki/Sociocultural_evolution#Modern_theories
+[26] https://en.wikipedia.org/wiki/Civilization#Future
+[27] https://www.kialo.com/should-general-ai-have-fundamental-rights-6295/settings?back=%2Fshould-general-ai-have-fundamental-rights-6295
+[28] https://en.wikipedia.org/wiki/Suffering_risks
+[29] https://www.openphilanthropy.org/research/new-report-on-how-much-computational-power-it-takes-to-match-the-human-brain/
+"In the context of machine learning, we can offer a more specific version of this objection: the hardware required to run an AI system isn’t enough; you also need the hardware required to train it (along with other resources, like data).7 And training a system requires running it a lot. DeepMind’s AlphaGo Zero, for example, trained on ~5 million games of Go."
+[30] https://www.tomorrow.bio/post/agi-autodidactic-systems-self-learning-mechanisms-in-artificial-general-intelligence-2023-11-5454428535-ai
+"Autodidactic systems are essentially self-learning mechanisms embedded within AGI. They allow machines to acquire knowledge, adapt to new situations, and improve their performance over time, without requiring explicit programming or human intervention. In other words, these systems enable machines to learn from data and experiences, much like humans do."
+[31] https://doi.org/10.3389%2Ffrobt.2022.799893
+[32] https://arxiv.org/abs/2306.00923
+[33] https://doi.org/10.1126%2Fsciadv.abl5068
+[34] https://en.wikipedia.org/wiki/Robotic_sensing#Collective_sensing_and_sensemaking
+[35] https://www.humanbrainproject.eu/en/brain-simulation/
+"... the challenge is a complex one, as the human brain contains 86 billion brain cells (known as neurons) each with an average of 7,000 connections to other neurons (known as synapses). Current computer power is insufficient to model a entire human brain at this level of interconnectedness."
+[36] https://money.usnews.com/investing/articles/is-ai-investing-winner-take-all
+[37] https://www.theverge.com/2019/7/22/20703578/microsoft-openai-investment-partnership-1-billion-azure-artificial-general-intelligence-agi
+[38] https://thebulletin.org/2018/04/the-promise-and-peril-of-military-applications-of-artificial-intelligence/
+"For the US military, AI offers a new avenue to sustain its military superiority while potentially reducing costs and risk to US soldiers."
+[39] https://thebulletin.org/2018/04/the-promise-and-peril-of-military-applications-of-artificial-intelligence/
+"For others, especially Russia and China, AI offers something potentially even more valuable—the ability to disrupt US military superiority."
+[40] https://www.jstor.org/stable/pdf/resrep19966.12.pdf
+"The aim of this chapter is to raise awareness and contribute to a shared understanding of the legal challenges raised by AI-enabled technology, particularly in the context of the international law applicable to collective defence. A primary assumption of this paper is
+that existing international law provides the appropriate legal framework, but that greater clarity is needed to determine some of the legal questions on how this existing legal framework applies to such new and evolving technologies, especially on the question of accountability"
+[41] https://www.reuters.com/business/aerospace-defense/us-china-other-nations-urge-responsible-use-military-ai-2023-02-16/
+[42] https://www.nytimes.com/2022/08/19/technology/tiktok-browser-tracking.html
+[43] https://en.wikipedia.org/wiki/2010s_global_surveillance_disclosures
+[44] https://en.wikipedia.org/wiki/Anarchy_\(international_relations\)
+[45] https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions
+"Fusion can involve many different elements in the periodic table. However, researchers working on fusion energy applications are especially interested in the deuterium-tritium (DT) fusion reaction. DT fusion produces a neutron and a helium nucleus. In the process, it also releases much more energy than most fusion reactions. In a potential future fusion power plant such as a tokamak or stellarator, neutrons from DT reactions would generate power for our use."
+[46] https://www.theverge.com/23508872/nuclear-fusion-power-clean-energy-breakthrough-explained
+"This also takes extraordinary amounts of money and highly specialized technology. With all that in mind, it’s amazing that we’ve managed to make any scientific progress at all. Actually commercializing it? That’s got another mountain of issues that we’ll talk about in just a little bit."
+[47] https://archit3ct.io/the-risks-and-benefits-of-an-artificial-general-intelligence/
+"One of the most significant benefits of AGI lies in its potential to revolutionise scientific research and complex problem-solving. AGI, with its ability to process and analyse vast amounts of data rapidly, could lead to breakthroughs in fields such as quantum computing, climate science, and biomedical research. The capacity of AGI to identify patterns and generate insights from large datasets could accelerate the pace of discovery, enabling scientists to tackle questions that are currently beyond the reach of human cognitive abilities."
+[48] https://books.google.ch/books?hl=de&lr=&id=pF9dDwAAQBAJ&oi=fnd&pg=PP1
+[49] https://link.springer.com/article/10.1631/FITEE.1601883
+"Artificial intelligence for big data […] The rise of deep learning makes it possible to extract more information from a large scale of raw data."
+[50] https://www.sciencedirect.com/science/article/abs/pii/S0268401219300581
+"On the other hand, AI makes Big Data
+meaningful through cognitive computing because analysis of Big Data by humans can be extremely time-consuming and thus the utilisation of AI techniques help to make sense of Big Data (Gupta et al., 2018)."
+[51] https://link.springer.com/article/10.1007/s11432-018-9834-8
+[52] https://www.sciencedirect.com/science/article/pii/S1389128618300239
+[53] https://www.economist.com/united-states/2015/05/23/reviewing-the-surveillance-state
+"DEEP in the desert in Utah, the National Security Agency (NSA), America’s signals intelligence branch, has built a $1.5 billion centre to scoop up and analyse data from the internet. The building includes its own water-treatment facility, electric substation and 60 back-up diesel generators. It will use over a million gallons of water a day. Its data-storage capacity would be enough, according to one estimate, to store a year of footage of round-the-clock video-recording of over a million people. At this centre, communications from across the globe are tapped directly from the fibre-optic backbone of the internet. […] For all that information to be instantly available to officials staring at screens in Utah is worrying. Americans must be able to trust the law that determines when it can be seen."
+[54] https://www.dailydot.com/unclick/nsa-utah-data-center-capacity-surveillance-storage/
+[55] https://www.theguardian.com/uk/2013/jun/21/gchq-cables-secret-world-communications-nsa
+[56] https://en.wikipedia.org/wiki/Surveillance_capitalism
+[57] https://online.wlv.ac.uk/narrow-artificial-intelligence-advantages-disadvantages-and-the-future-of-ai/
+"The benefits of narrow AI […] Informed decision-making. AI algorithms can process vast amounts of data inputs, even big data, in short periods of time – sometimes almost instantly. For example, AI systems can quickly identify patterns or correlations in datasets that may have been missed during human analysis."
+[58] https://www.techradar.com/news/world-of-tech/how-artificial-intelligence-is-the-key-to-unlocking-big-data-1265333
+"Narrow AI can instantly produce insights from vast chunks of data
+
+Big data and how best to utilise it has become a perennial subject, and the endless debates around it rarely come to a satisfactory conclusion. However, it is technology that will unlock the benefits, and narrow AI (artificial intelligence) in particular that will bring together big data and other sources of information to create large and informative data pictures."
+[59] https://doi.org/10.1038%2Fs41467-023-37236-y
+[60] https://doi.org/10.1038%2Fs41591-023-02361-0
+[61] https://arxiv.org/abs/2310.01783
+[62] https://doi.org/10.1038%2Fs42256-023-00735-0
+[63] https://cs.stanford.edu/~jure/pubs/discovery-nature23.pdf
+[64] https://techxplore.com/news/2023-10-scientists-ai-scientific-discovery-tech.html
+[65] https://doi.org/10.1038%2Fs41562-023-01648-z
+[66] https://en.wikipedia.org/wiki/Standing_on_the_shoulders_of_giants
+[67] https://unu.edu/article/worried-about-ai-you-might-have-ai-nxiety-heres-how-cope
+[68] https://www.nat.org.uk/blog/why-tackling-stigma-so-difficult
+"Much of the problem relates to the nature of stigma itself. It is a complex beast, constructed from many elements. It’s dependent on a range of social and economic factors. These can include the economic status of affected groups, existing prejudices such, as racism and homophobia, and stereotypes. Stigma is also self-perpetuating; the things which help create it in the first place are often then made worse by it."
+[69] https://mindmatters.ai/2018/10/yes-your-brain-is-a-machine-if-you-choose-to-see-it-that-way/
+[70] https://doi.org/10.1038%2Fs41467-023-38626-y
+[71] https://www.aleph.se/bew/archives/Brain%20emulation%20review%20draft%201.pdf
+"[Brain emulation] would not require or
+necessarily imply a total understanding of the brain and its functions, only that the details and components are well understood. A functional understanding is logically separate from detail knowledge; it may be a possible result or it may help gather only the information truly needed, but it is entirely possible that we could acquire full knowledge of the component parts and interactions of the brain without gaining an insight
+in how these produce (say) consciousness."
+[72] https://link.springer.com/chapter/10.1007/978-3-642-31674-6_19
+"Whole brain emulation (WBE) is the possible future one-to-one modeling of the function of the entire (human) brain. […] by copying biological intelligence (without necessarily understanding it)."
+[73] https://www.sciencedirect.com/science/article/pii/S0893608021003543
+[74] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8108480/
+[75] https://ifilosofia.up.pt/files/Activities/PPS/PPS%20Talks/Possati_2.pdf\).
+[76] https://www.researchgate.net/figure/A-human-being-exists-in-three-dimensions-and-all-of-them-must-be-in-their-natural_fig1_8893032
+[77] https://en.wikipedia.org/wiki/Qualia
+[78] https://en.wikipedia.org/wiki/Hard_problem_of_consciousness
+[79] https://en.wikipedia.org/wiki/Neural_correlates_of_consciousness
+[80] https://www.frontiersin.org/articles/10.3389/fnsys.2022.945722/full
+[81] https://link.springer.com/article/10.1007/s10670-017-9952-9
+"In this paper, we describe four broad ‘meta-methods’ (as we shall call them) employed in scientific and philosophical research of qualia. […] Broadly speaking, the theory-centred meta-method is interested in the role of qualia as some theoretical entities picked out by our folk psychological theories; the property-centred meta-method is interested in some metaphysical properties of qualia that we immediately observe through introspection (e.g., intrinsic, non-causal, ineffable); the argument-centred meta-method is interested in the role of qualia in some arguments for non-physicalism; the event-centred metamethod is interested in the role of qualia as some natural events whose nature is hidden and must be uncovered empirically. We will argue that the event-centred metamethod is the most promising route to a comprehensive scientific conception of qualia because of the flexibility of ontological and methodological assumptions it can provide."
+[82] https://plato.stanford.edu/entries/qualia/
+[83] https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2012/hormones-communication-between-the-brain-and-the-body#:~:text=In%20this%20way%2C%20the%20brain,the%20brain's%20capacity%20to%20learn.
+[84] https://doi.org/10.1038%2Fs41928-022-00803-0
+[85] https://www.newscientist.com/article/2332554-artificial-neuron-swaps-dopamine-with-rat-brain-cells-like-a-real-one/
+[86] https://www.theguardian.com/science/2015/oct/08/complex-living-brain-simulation-replicates-sensory-rat-behaviour
+"A piece of living brain has been reconstructed in a supercomputer in what amounts to one of the most sophisticated neural simulations ever created.
+
+The digital lump of rat brain, made from ones and zeroes, mimics the behaviour of about 30,000 neurons connected to one another by 40m synapses.
+
+Researchers who created the simulation said its digital neurons flicker with activity seen in real rat brains and replicate patterns of electrical behaviour that are triggered, for example, when a rodent’s whiskers are touched."
+[87] https://www.science.org/doi/10.1126/science.350.6258.263
+[88] https://www.scientificamerican.com/article/supercomputer-simulates-rat-brain-fragment/
+"But critics are sceptical that the simulation has provided fresh insights. “They try to stretch their model to say something interesting about actual biological function, but it falls far short on that front. The complexity of the model far outstrips the simplicity of what is being captured,” says theoretical neuroscientist Chris Eliasmith of the University of Waterloo in Canada. Eliasmith leads a group that, in 2012, reported a large-scale simulation of the brain called Spaun, with 2.5 million virtual neurons, but which uses much-simpler mathematical representations of brain cells than does the Blue Brain Project. The latest paper, he feels, won't change the minds of scientists who are already opposed to Markram's vision.
+
+But Markram is undeterred. The model is a first, imperfect draft, he points out, which will improve as details from further biological experiments are added to its workings."
+[89] https://doi.org/10.1016/j.neuron.2023.09.043
+"However, chemical synapses represent only one type of functionally important neuronal connection; in particular, extrasynaptic, “wireless” signaling by neuropeptides is widespread and plays essential roles in all nervous systems. […] We anticipate that the C. elegans neuropeptidergic connectome will serve as a prototype to understand how networks of neuromodulatory signaling are organized."
+[90] https://en.wikipedia.org/wiki/Neuroepigenetics
+[91] https://www.cell.com/neuron/fulltext/S0896-6273\(23\)00756-0
+"Efforts are ongoing to map synaptic wiring diagrams, or connectomes, to understand the neural basis of brain function. However, chemical synapses represent only one type of functionally important neuronal connection; in particular, extrasynaptic, “wireless” signaling by neuropeptides is widespread and plays essential roles in all nervous systems."
+[92] https://www.nature.com/articles/nature.2015.18536
+[93] https://en.wikipedia.org/wiki/Astrocyte
+[94] #
+"For example, if the simulated firing occurred in an actual worm it may instantly die or just move around in circles or not react to anything even when not considering individualized firing patterns that are different for each individual of a species"
+[95] https://en.wikipedia.org/wiki/List_of_common_misconceptions#Evolution_and_paleontology
+"see sources at this summarized major misconception and its correction: "Evolution is not a progression from inferior to superior organisms, and it also does not necessarily result in an increase in complexity. Evolution through natural selection only causes organisms to become more fit for their environment. A population can evolve to become simpler or to have a smaller genome, and atavistic ancestral genetic traits can reappear after having been lost through evolutionary change in previous generations. Biological devolution or de-evolution is a misnomer, not only because it implies that organisms can only evolve backward or forward, but also because it implies that evolution may cause organisms to evolve in the "wrong" direction.""
+[96] https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Concepts_in_Biology_\(OpenStax\)/11%3A_Evolution_and_Its_Processes/11.05%3A_Common_Misconceptions_about_Evolution
+"However, a second misunderstanding may arise by interpreting the statement to mean that the evolution is somehow intentional. A changed environment results in some individuals in the population, those with particular phenotypes, benefiting and, therefore, producing proportionately more offspring than other phenotypes. This results in change in the population if the characters are genetically determined. […] In a larger sense, evolution is also not goal directed. Species do not become “better” over time; they simply track their changing environment with adaptations that maximize their reproduction in a particular environment at a particular time. Evolution has no goal of making faster, bigger, more complex, or even smarter species."
+[97] https://en.wikipedia.org/wiki/Neuromorphic_engineering
+[98] https://en.wikipedia.org/wiki/Wetware_computer
+[99] https://www.nature.com/articles/s41928-023-01069-w
+[100] https://en.wikipedia.org/wiki/Artificial_intelligence
+[101] https://en.wikipedia.org/wiki/Hardware_for_artificial_intelligence
+[102] https://www.newscientist.com/article/dn17453-timeline-the-evolution-of-life/
+"The story of evolution spans over 3 billion years and shows how microscopic single-celled organisms transformed Earth and gave rise to complex organisms like animals"
+[103] https://doi.org/10.1038%2Fs41586-023-06288-x
+[104] https://en.wikipedia.org/wiki/Human_genetic_enhancement
+[105] https://www.nature.com/articles/s41467-018-04894-2
+[106] https://doi.org/10.1097/grf.0000000000000655
+[107] https://doi.org/10.1038%2Fs41586-023-06139-9
+[108] https://doi.org/10.1038%2Fs41586-023-06288-x
+[109] https://en.wikipedia.org/wiki/Selective_breeding
+[110] https://www.insidescience.org/news/which-evolves-faster-culture-or-biology
+"Modern human culture seems to evolve at a dizzying rate. Changes in the media we consume and technology we use often far outstrip our ability to keep up. But there have been few attempts to actually measure this phenomenon.
+
+“All we have is this sense that culture evolves really quickly, but relative to what?” said Armand Leroi, an evolutionary biologist at Imperial College London.
+
+Leroi and his colleagues believe that cultural traits evolve much like biological ones, in that they are formed via descent by modification. “When making something new, people start with something that someone else has done,” he said."
+[111] https://en.wikipedia.org/wiki/Recursive_self-improvement
+[112] https://en.wikipedia.org/wiki/Intelligence_explosion
+[113] https://www.newyorker.com/culture/annals-of-inquiry/why-computers-wont-make-themselves-smarter
+"But, even if that were true, we still don’t have good reason to believe that endless recursive self-improvement is likely. For example, it’s entirely possible that the best that a person with an I.Q. of 300 can do is increase another person’s I.Q. to 200. That would allow one person with an I.Q. of 300 to grant everyone around them an I.Q. of 200, which frankly would be an amazing accomplishment. But that would still leave us at a plateau; there would be no recursive self-improvement and no intelligence explosion.
+[…]
+So now we’ve got a human-equivalent A.I. that is spending a hundred person-years on a single task. What kind of results can we expect it to achieve? […] Creating a smarter A.I. requires more than the ability to write good code; it would require a major breakthrough in A.I. research, and that’s not something an average computer programmer is guaranteed to achieve, no matter how much time you give them."
+[114] https://www.youtube.com/watch?v=KCSsKV5F4xc&t=3482s
+[115] https://en.wikipedia.org/wiki/AI_capability_control
+[116] https://www.cnet.com/tech/services-and-software/the-us-china-and-the-ai-arms-race-cutting-through-the-hype/
+[117] https://dotneteers.net/does-ai-bring-immortality/
+[118] https://doi.org/10.5621/sciefictstud.40.3.0451
+"We find in it many of the ideas that Lem would later work up in farcical or space-operatic form—[…] the cybernetic “necro-evolution” of The Invincible (1964)"
+[119] https://link.springer.com/chapter/10.1007/978-3-030-66494-7_2
+[120] https://en.wikipedia.org/wiki/Hardware_for_artificial_intelligence
+[121] https://en.wikipedia.org/wiki/Radiation_hardening
+[122] https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+"Digital intelligences, by contrast, have an enormous advantage: it’s trivial to share information between multiple copies. “You pay an enormous cost in terms of energy, but when one of them learns something, all of them know it, and you can easily store more copies. So the good news is, we’ve discovered the secret of immortality. The bad news is, it’s not for us.”"
+[123] https://en.wikipedia.org/wiki/Biological_immortality
+[124] https://en.wikipedia.org/wiki/Mind_uploading#Philosophical_issues
+"A considerable portion of transhumanists and singularitarians place great hope into the belief that they may become immortal, by creating one or many non-biological functional copies of their brains, thereby leaving their "biological shell". However, the philosopher and transhumanist Susan Schneider claims that at best, uploading would create a copy of the original person's mind. Schneider agrees that consciousness has a computational basis, but this does not mean we can upload and survive. [http://opinionator.blogs.nytimes.com/2014/03/02/the-philosophy-of-her/]
+
+Some have also asserted that consciousness is a part of an extra-biological system that is yet to be discovered; therefore it cannot be fully understood under the present constraints of neurobiology. Without the transference of consciousness, true mind-upload or perpetual immortality cannot be practically achieved. [https://medium.com/@anthrobot/on-achieving-immortality-3ed1d567f7a2]"
+[125] https://www.theguardian.com/technology/2017/dec/07/alphazero-google-deepmind-ai-beats-champion-program-teaching-itself-to-play-four-hours
+[126] https://www.nature.com/articles/s41586-023-06419-4
+[127] https://en.wikipedia.org/wiki/Automatic_image_annotation
+[128] https://www.merriam-webster.com/dictionary/wetware
+"Wetware: the human brain or a human being considered especially with respect to human logical and computational capabilities"
+[129] https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-023-01794-w
+"The last two decades have seen impressive advances in functional genomics, but we are still a long way from understanding the complexity of gene function. Here, we pose questions on how much is currently known about the function of mammalian genes and the strategies currently in use to address this issue"
+[130] https://www.bbc.com/future/article/20220727-the-ambitious-quest-to-map-every-cell-in-our-body
+"The average body contains about 37 trillion cells – and we are in the midst of a revolutionary quest to understand what they all do. Unravelling this requires the expertise of scientists from all different backgrounds
+[…]
+The immune system is especially complex. It comprises many types of cells categorised by their core function – T cells, B cells and so on. But there are also countless subtle variations of these T cells and B cells. We don't even really know how many variants there are – but if we could understand what they all do, we would better understand the immune system."
+[131] https://phys.org/news/2022-11-thousands-phages-crispr-gene.html
+[132] https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+"A “biological intelligence” such as ours, he says, has advantages. It runs at low power, “just 30 watts, even when you’re thinking”, and “every brain is a bit different”. That means we learn by mimicking others. But that approach is “very inefficient” in terms of information transfer."
+[133] https://www.metabolics.com/blog/how-does-the-body-produce-energy
+"Energy is delivered to the body through the foods we eat and liquids we drink. Foods contain a lot of stored chemical energy; when you eat, your body breaks down these foods into smaller components and absorbs them to use as fuel. Energy comes from the three main nutrients carbohydrates, protein, and fats, with carbohydrates being the most important energy source. In cases where carbohydrates have been depleted, the body can utilise protein and fats for energy. Your metabolism is the chemical reactions in the body’s cells that change this food into energy."
+[134] https://www.osmosis.org/answers/cellular-respiration
+"Cellular respiration is used to generate usable ATP energy in order to support many other reactions in the body. ATP is particularly important for energetically unfavorable reactions that would otherwise not occur without an energy input."
+[135] https://arstechnica.com/gadgets/2023/01/m2-pro-mac-mini-review-apples-goldilocks-desktop-for-semi-professionals/3/
+[136] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8108480/
+[137] https://doi.org/10.3389%2Ffncel.2023.1220030
+"From that it may be concluded that the human CNS has developed ways of computation that cannot be reduced to the workings of a [turing machine], because complex brain activities, like abstraction and mentation, require more “elastic” forms of computation far above any of today’s machine learning techniques."
+[138] https://www.nature.com/articles/s41928-022-00838-3
+"Here we report a fully analogue reservoir computing system that uses dynamic memristors for the reservoir layer and non-volatile memristors for the readout layer. The system can efficiently process spatiotemporal signals in real time with three orders of magnitude lower power consumption than digital hardware. We illustrate the capabilities of the system using temporal arrhythmia detection and spatiotemporal dynamic gesture recognition tasks, achieving accuracies of 96.6% and 97.9%, respectively. Our memristor-based fully analogue reservoir computing system could be of use in edge computing applications that require extremely low power and hardware cost."
+[139] https://www.nature.com/articles/s41467-020-15759-y
+"Power consumption typically scales quadratically with signal amplitude, and thus functional emulation with memristors has yet to attain the extraordinary low power requirements of biosystems. A field-driven mechanism in many filamentary memristors means that device scaling may not necessarily reduce the switching voltage, and hence the power demands for high-density applications. On the other hand, the functional similarity of memristors to biological systems may facilitate electronic-biological interfaces. However, the functional similarity without parameter matching still requires additional circuitry for interfacing, adding costs to the vision of a seamless integration. Therefore, neuromorphic devices functioning at biological voltages (bio-voltage, e.g., ≤100 mV) are expected to not only lower the power requirements, but also enable communicative electronic-biological interfaces."
+[140] https://en.wikipedia.org/wiki/Performance_per_watt#FLOPS_per_watt
+[141] https://brainly.in/question/10104490
+[142] https://education.nationalgeographic.org/resource/evolution-changing-species-over-time
+[143] https://en.wikipedia.org/wiki/Devolution_\(biology\)
+[144] https://www.nytimes.com/2020/02/28/science/parasite-oxygen-mitochondria.html
+"The missing mitochondrial genome has opened up many questions for the group, Dr. Huchon said. It’s a reminder that though we tend to think of creatures gaining new functions rather than abandoning old ones, that is far from the reality.
+
+“Evolution can go in strange directions,” she said."
+[145] https://www.nature.com/scitable/topicpage/the-complexity-of-gene-expression-protein-interaction-34575/
+"Does more cellular complexity require more genes? Experimental lessons on varying gene expression during development tell us "no." You might think more genes are needed to make more complex organisms, but that is not the case. For example, we humans are thought to have between 25,000 and 30,000 genes that encode the proteins for all the parts of our bodies. On the other hand, the tiny roundworm Caenorhabditis elegans has nearly as many genes as we do—approximately 20,000—but far fewer body parts.
+
+Given this situation and others like it, the variety of cell types in a given organism may be a better barometer for complexity in life than a strict count of the number of genes."
+[146] https://www.uchicagomedicine.org/forefront/biological-sciences-articles/evolution-of-useless-complexity
+"A simple rule drives the evolution of useless complexity
+
+A new study at the University of Chicago has shown that elaborate protein structures accumulate over deep time even when they serve no purpose, because a universal biochemical property and the genetic code force natural selection to preserve them."
+[147] https://www.technologyreview.com/2013/02/18/180012/the-brain-is-not-computable/
+"But Nicolelis is in a camp that thinks that human consciousness (and if you believe in it, the soul) simply can’t be replicated in silicon. That’s because its most important features are the result of unpredictable, nonlinear interactions among billions of cells, Nicolelis says.
+
+“You can’t predict whether the stock market will go up or down because you can’t compute it,” he says. “You could have all the computer chips ever in the world and you won’t create a consciousness.”"
+[148] https://www.nature.com/articles/cddis2015309
+[149] https://www.edge.org/response-detail/26187
+[150] https://becominghuman.ai/brains-vs-computers-f769548010f1
+[151] https://doi.org/10.1021%2Facs.chemrev.5b00146
+"Perhaps the best way to appreciate the technological potential of controlled molecular-level motion is to recognize that nanomotors and molecular-level machines lie at the heart of every significant biological process. Over billions of years of evolution, nature has not repeatedly chosen this solution for performing complex tasks without good reason."
+[152] https://www.ncbi.nlm.nih.gov/books/NBK26911/
+"This maximum rate divided by the enzyme concentration is called the turnover number. The turnover number is often about 1000 substrate molecules processed per second per enzyme molecule, although turnover numbers between 1 and 10,000 are known."
+[153] https://nanosense.sri.com/activities/sizematters/sizeandscale/SM_Lesson2Student.pdf
+"A typical atom is anywhere from 0.1 to 0.5 nanometers in diameter. DNA molecules are about 2.5 nanometers wide. Most proteins are about 10 nanometers wide, and a typical virus is about 100 nanometers wide. A bacterium is about 1000 nanometers. Human cells, such as red blood cells, are about 10,000 nanometers across."
+[154] https://www.mdpi.com/journal/cells/special_issues/JS2E8OPVM4
+"Billions of biological molecular machines operate in every living cell. These macromolecular complexes perform critical tasks, such as protein folding, DNA replication, transcription, and transportation of various cargos. Intercellular communication machinery is represented by extracellular vesicles. These metabolic nano-machines transfer nucleic acids and active enzymes between cells. The best studied examples of natural biological machines include ribosomes, plasma membrane pumps, mitotic spindles, and motor proteins: myosin, kinesin, and dynein."
+[155] https://en.wikipedia.org/wiki/Protein_folding
+[156] https://www.nature.com/scitable/topicpage/the-complexity-of-gene-expression-protein-interaction-34575/
+[157] https://en.wikipedia.org/wiki/Molecular_machine
+[158] https://doi.org/10.1098%2Frsif.2019.0244
+"While belonging to the nanoscale, protein machines are so complex that tracing even a small fraction of their cycle requires weeks of calculations on supercomputers […] To a large extent, the living cell is a population of interacting molecular machines. These protein machines, acting as motors and pumps or performing operations with other biomolecules, such as DNA, underlie basic functions of the cell. Understanding of their mechanisms is essential for molecular biology and for prospective biotechnology applications. Single-molecule experiments could provide much information on the dynamics of protein machines"
+[159] https://en.wikipedia.org/wiki/Ribosome
+[160] https://sitn.hms.harvard.edu/flash/2020/an-introduction-to-ribosomes-natures-busiest-molecular-machines/
+"The biological machine that reads mRNA and pieces together amino acids is called a ribosome, and every cell has thousands (bacteria) to millions (some mammalian cells) of them. 
+Ribosomes are universal, and essential for life 
+
+Ribosomes churn out every single protein a cell needs to survive and are incredibly complicated machines. In fact, it took decades of research to figure out exactly how they work"
+[161] https://doi.org/10.1371/journal.ppat.1008193
+"Tailed bacteriophages (phages) are one of the most abundant life forms on Earth. They encode highly efficient molecular machines to infect bacteria, but the initial interactions between a phage and a bacterium that then lead to irreversible virus attachment and infection are poorly understood. This information is critically needed to engineer machines with novel host specificities in order to combat antibiotic resistance, a major threat to global health today."
+[162] https://www.thevirtualbrain.org/tvb/zwei/home
+[163] https://www.ebrains.eu/tools/the-virtual-brain
+[164] https://en.wikipedia.org/wiki/Brain_simulation#Examples
+[165] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0146581
+[166] https://arxiv.org/abs/2211.15963
+[167] https://www.scribbr.com/fallacies/ad-populum-fallacy/
+[168] https://itif.org/publications/2023/06/15/little-evidence-for-ai-alarmism/
+"Today’s alarmists have yet to provide compelling evidence to justify their cataclysmic fears."
+[169] https://www.tableau.com/data-insights/ai/risks
+"There are a myriad of risks to do with AI that we deal with in our lives today. Not every AI risk is as big and worrisome as killer robots or sentient AI. Some of the biggest risks today include things like consumer privacy, biased programming, danger to humans, and unclear legal regulation."
+[170] https://www.newscientist.com/article/mg25834352-800-how-this-moment-for-ai-will-change-society-forever-and-how-it-wont
+"Many tech bubbles involve both hype and what Vinsel describes as “criti-hype” – criticism that amplifies technology hype by taking the most sensational claims of companies at face value and flipping them to talk about the hypothetical risks.
+[…]
+Experts interviewed by New Scientist warned that both hype and criti-hype can distract from the urgent task of managing actual risks from generative AIs.
+[…]
+For instance, GPT-4 can automate many tasks, create misinformation on a massive scale, lock in the dominance of a few tech companies"
+[171] https://www.theguardian.com/technology/2018/jul/25/ai-artificial-intelligence-social-media-bots-wrong
+[172] https://news.sky.com/story/terminator-and-other-sci-fi-films-blamed-for-publics-concerns-about-ai-12895427
+[173] https://www.businessinsider.com/effective-accelerationism-humans-replaced-by-ai-2023-12?r=US&IR=T
+[174] https://www.theguardian.com/technology/2018/may/06/no-death-and-an-enhanced-life-is-the-future-transhuman
+"Kurzweil and his followers believe this turning point will be reached around the year 2030, when biotechnology will enable a union between humans and genuinely intelligent computers and AI systems. The resulting human-machine mind will become free to roam a universe of its own creation, uploading itself at will on to a “suitably powerful computational substrate”. We will become gods, or more likely “star children” similar to the one at the end of 2001: A Space Odyssey."
+[175] https://www.lesswrong.com/posts/9Y4hFjjd22AH4Zm4q/agi-in-our-lifetimes-is-wishful-thinking
+"My core thesis is that the people on this site are collectively falling victim to wishful thinking. Most of them really want to experience transformative AGI for themselves, and this is causing them to make unreasonably aggressive predictions.
+
+The first clue that wishful thinking might be at play is that everyone's forecasts seem to put AGI smack in the middle of their lifetimes. It's very common to see predictions of AGI in 20 years, but I don't think I've ever seen a prediction in the 200-500 year range. This is strange, because in the broader context of human progress, AGI in 2040 and AGI in 2240 are not significantly different. Those years are side-by-side in a zoomed-out view of human history."
+[176] https://pursuit.unimelb.edu.au/articles/technodystopia-are-we-heading-towards-a-real-world-blade-runner
+"First and foremost, this sci-fi noir film explores the dangers, uncertainties and moral and ethical ambiguities surrounding the creation of advanced Artificial Intelligence (AI).
+
+The interactions between humans and the advanced androids, known as Replicants, portray a world in which the line between ‘real’ and ‘fake’ people is inextricably blurred."
+[177] https://airandspace.si.edu/stories/editorial/2001-space-odyssey-hal-and-future-ai
+[178] https://www.oxfordreference.com/display/10.1093/oi/authority.20110803100544310
+"The concept that to become emotionally involved in a narrative, audiences must react as if the characters are real and the events are happening now, even though they know it is ‘only a story’."
+[179] https://www.smithsonianmag.com/science-nature/ten-inventions-inspired-by-science-fiction-128080674/
+[180] https://www.britannica.com/topic/transhumanism
+"Advocates of transhumanism argue that emerging technologies can be used to eliminate disease and otherwise improve human life as well as to provide solutions for urgent global problems. For example, brain chips and “mind uploading”—initially the fanciful dreams of those seeking a form of infinite intelligence or immortality through the computerized extension of consciousness—might be used to cure or overcome neurological disorders such as dementia, Alzheimer disease, and paralysis. Likewise, the likely catastrophic effects of climate change have spurred some transhumanists to promote space colonization."
+[181] https://www.telefonica.com/en/communication-room/blog/transhumanism-what-is-what-consist/
+"This thinking is only concerned with the future, leaving aside the past and the present. It also attempts to overcome cognitive aspects such as social skills, memory, concentration and intelligence, and physical aspects such as death."
+[182] https://www.smith.edu/news-events/news/debate-over-transhumanism
+"How do your philosophical and scientific arguments against transhumanism relate to each other?
+
+Even if science and technology could do exactly what transhumanists say, we should have serious qualms about signing on. For they largely presume the veracity of their own, highly contentious and constrictive answers to longstanding questions in Western philosophy about human nature and a flourishing life. Why should we accept their extreme version of rational essentialism, which excludes a necessary role for emotion in a life well lived? Or a view of flourishing that tethers it to maximal capacitation, absent a defense of ends that such abilities might serve, and foregrounds the rational self-sufficiency of posthuman individuals?"
+[183] https://www.wired.com/story/what-inspector-gadget-can-teach-us-about-transhumanism/
+[184] https://slate.com/technology/2022/03/silicon-valley-transhumanism-eugenics-information.html
+[185] https://en.wikipedia.org/wiki/Technological_fix
+[186] https://commons.wikimedia.org/wiki/File:Problematic_features_of_the_contemporary_transhumanism.jpg
+[187] https://theconversation.com/super-intelligence-and-eternal-life-transhumanisms-faithful-follow-it-blindly-into-a-future-for-the-elite-78538
+"In this way, transhumanism becomes a kind of “techno-anthropocentrism”, in which transhumanists often underestimate the complexity of our relationship with technology. They see it as a controllable, malleable tool that, with the correct logic and scientific rigour, can be turned to any end. In fact, just as technological developments are dependent on and reflective of the environment in which they arise, they in turn feed back into the culture and create new dynamics – often imperceptibly.
+
+Situating transhumanism, then, within the broader social, cultural, political, and economic contexts within which it emerges is vital to understanding how ethical it is."
+[188] https://www.vox.com/the-highlight/23779413/silicon-valleys-ai-religion-transhumanism-longtermism-ea
+[189] https://www.theguardian.com/technology/2017/apr/18/god-in-the-machine-my-strange-journey-into-transhumanism
+[190] https://www.popsci.com/blog-network/zero-moment/end-ai-singularity-sci-fis-faith-based-initiative/
+[191] https://www.wired.com/story/anthony-levandowski-artificial-intelligence-religion/
+[192] https://en.wikipedia.org/wiki/Singularitarianism#Reception
+[193] https://en.wikipedia.org/wiki/Transhumanist_politics
+[194] https://en.wikipedia.org/wiki/Life_extension#Societal_strategies
+[195] https://www.vox.com/the-highlight/2019/10/1/20887003/tech-technology-evolution-natural-inevitable-ethics
+"To claim that these devices are the result of some kind of ever-improving natural process not only misunderstands how evolution works, but it also suggests that everything from biological weapons to fraudulent startups like Theranos to Juicero (the $400 machine that squeezed juice out of packets) are necessary and natural.
+
+While these “innovations” range from the dangerous to the silly, they share a common thread: Nothing about them is “natural.” No natural process is creating a “smart” hairbrush or a “smart” flip flop or a “smart” condom. Or a Bluetooth-enabled toaster, a cryptocurrency from a photography company, or an internet-connected air freshener."
+[196] https://theconvivialsociety.substack.com/p/resistance-is-futile-the-myth-of
+"The truth, of course, is more complicated. As historians of technology have demonstrated, historical contingencies abound and there are always choices to be made. The appearance of inevitability is a trick played by our tendency to make a neat story out of the past and project it onto the future. And this tendency is one that tech companies are clearly prepared to exploit.
+
+So, to sum up, beware narratives of technological inevitability. Resistance, if it be necessary, is not necessarily futile, and, as Heffernan reminds us, “Anyone claiming to know the future is just trying to own it.”"
+[197] https://www.techtarget.com/searchenterpriseai/feature/Is-artificial-general-intelligence-possible-in-our-lifetime
+"DeepMind isn't alone in pursuing artificial general intelligence. Microsoft recently announced a $1 billion investment in OpenAI, a company focused on the research and development of AGI. This money will be used to create machine learning models that will hopefully realize the long-term goals of AGI."
+[198] https://www.techopedia.com/openais-agi-ambitions-beyond-the-hype-and-headlines
+"But, the existing models’ inability to reason and develop new ideas instead of merely parroting information from their training data is emerging as a significant limitation.
+
+This raises the question: Is the hype more about attracting investment? Could it be a mere publicity stunt to reassure investors after recent events?
+
+If we dare to step back from the sensationalist headlines and bold claims, it becomes clear that there’s a lack of published research papers substantiating these “rumors.”
+
+This absence of solid academic backing casts doubt on the progress towards Artificial General Intelligence (AGI). Even if OpenAI is edging closer to AGI, the evident gap in AI’s capacity to adapt and learn as humans do suggests we should moderate our expectations for the imminent realization of AGI despite its aspirational status in the realm of AI development."
+[199] https://www.latimes.com/business/technology/story/2023-03-31/column-afraid-of-ai-the-startups-selling-it-want-you-to-be
+"But the hand-wringing over an all-powerful “artificial general intelligence” and the incendiary hype tend to obscure those nearer-term types of concerns. AI ethicists and researchers such as Timnit Gebru and Meredith Whittaker have been shouting into the void that an abstract fear of an imminent SkyNet misses the forest for the trees.
+
+“One of the biggest harms of large language models is caused by claiming that LLMs have ‘human-competitive intelligence,’” Gebru said."
+[200] https://venturebeat.com/ai/why-the-agi-discussion-is-getting-heated-again/
+"Every once in a while, arguments resurface about artificial general intelligence (AGI) being right around the corner. And right now, we are in the midst of one of those cycles. Tech entrepreneurs are warning about the alien invasion of AGI. The media is awash with reports of AI systems that are mastering language and moving toward generalization. And social media is filled with heated discussions about deep neural networks and consciousness. […] But as has happened multiple times during the decades-long history of AI, part of the current rhetoric around AI advances might be unjustified hype."
+[201] https://en.wikipedia.org/wiki/Efficient-market_hypothesis
+[202] https://www.techtarget.com/searchenterpriseai/definition/OpenAI
+[203] https://www.cnbc.com/2024/01/09/microsoft-investment-in-openai-may-face-eu-merger-probe.html
+[204] https://ourworldindata.org/ai-timelines
+[205] https://ourworldindata.org/ai-timelines
+[206] https://singularityhub.com/2018/01/01/when-will-we-finally-achieve-true-artificial-intelligence/
+[207] https://www.bairesdev.com/blog/problems-with-ai-that-remain-unsolved/
+"But AI isn’t perfect. Some of the issues have to do with how the technology is used, rather than the technology itself. For example, the phrase “garbage in, garbage out” applies when faulty data is entered into an AI, producing inaccurate results. Other challenges have to do with practical considerations like costs in time and money to make AI work the way companies need it to and the limited number of qualified operators available.
+
+AI is still highly useful in a wide variety of business situations. However, there remain several AI problems that have yet to be resolved..."
+[208] https://www.tandfonline.com/doi/full/10.1080/10438599.2020.1839173
+"It is concluded that despite the media hype neither massive jobs losses nor a ‘Singularity’ is imminent. In part, this is because current AI, based on deep learning, is expensive and difficult for most businesses to adopt, not only displaces but in fact also create jobs, and may not be the route to a super-intelligence. Thus AI is unlikely to have either Utopian or apocalyptic impacts soon.
+[…]
+this paper has concluded that a Singularity is out of reach and moreover unlikely in near future. Current research into deep learning, which is dominating research on AI, is probably not the method for inventing an AGI. A blissful Singularity and a Robocalypse thus presently belong to the realms of science fiction."

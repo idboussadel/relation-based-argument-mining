@@ -1,0 +1,657 @@
+Discussion Name:
+Should social media platforms be regulated by the government?
+
+1. Thesis:
+Social media platforms should not be regulated by the government.
+
+  1.1. Con:
+  Government regulation could prevent or limit the spread of misinformation online, which often causes significant harm.
+
+    1.1.1. Con:
+    Regulation takes the focus off of the actual perpetrators of fake news, and places disproportionate responsibility on social media platforms.
+
+      1.1.1.1. Pro:
+      Investigation into the 2016 US elections, the focus has been on Facebook [1] and its safeguards, more so than Russia and their intentional distribution of fake news.
+
+      1.1.1.2. Pro:
+      Regulation would shift focus onto social media sites, and disregard the rampant polarization and poor behaviour online.
+
+      1.1.1.3. Con:
+      Social media sites currently operate with little to no oversight on user behaviour, allowing harmful behaviour to freely unfold. Increasing oversight would likely have a trickle-down effect on users.
+
+    1.1.2. Pro:
+    Government regulations would ensure information posted on social media platforms could be verified through fact-checking [2] processes, in line with verified sources.
+
+      1.1.2.1. Pro:
+      Determining what is fact and what is 'fake news' may be subjective. Thus, government regulation may function to prevent certain perspectives from having a platform.
+
+        1.1.2.1.1. Con:
+        The same fine line exists irrespective of the body enforcing regulation. However, governments are best positioned to over see this due to their representative nature.
+
+      1.1.2.2. Con:
+      Platforms should highlight potentially false claims and encourage users to undertake their own fact checking, rather than spoon-feeding them government condoned sources.
+
+        1.1.2.2.1. Con:
+        Government condoned sources are commonly well researched and reviewed, and as such are reliable sources of information.
+
+          1.1.2.2.1.1. Con:
+          Assumptions such as these make individuals highly vulnerable to government control, coercion and overreach.
+
+        1.1.2.2.2. Pro:
+        People should be responsible and ensure that the content they consume is credible.
+
+          1.1.2.2.2.1. Pro:
+          Google's search ranking algorithm [3] prioritises more authoritative pages and demotes low-quality content, making it a quick and reliable fact-checker.
+
+            1.1.2.2.2.1.1. Con:
+            It cannot be assumed that Google will always be reliable. Google may modify their algorithm to rank searches based on popularity, rather than accuracy.
+
+          1.1.2.2.2.2. Con:
+          While people should be responsible, it does not follow that they are. Regulation of social media platforms ought to be based on realistic assessments of behaviour.
+
+        1.1.2.2.3. Pro:
+        Twitter has introduced a fact-checking label [4] to warn users of claims that may be untrue.
+
+      1.1.2.3. Con:
+      Platforms can easily implement fact checking processes without government intervention.
+
+      1.1.2.4. Pro:
+      People often turn to social media [5] in times of crisis for advice and warnings. The dissemination of false information can exacerbate the harms from such events.
+
+        1.1.2.4.1. Pro:
+        Fake news [6] regarding Hurricane Florence created unnecessary fear and endangered people.
+
+        1.1.2.4.2. Pro:
+        When Hurricane Irma struck, posts [7] about shooting at the hurricane were so widespread that an official warning had to be released.
+
+        1.1.2.4.3. Pro:
+        In the case of the COVID-19 epidemic, fake news encouraged people to ignore social distancing [8] advice, thus increasing the risk of contracting the virus.
+
+        1.1.2.4.4. Con:
+        Governments can and often do have social media accounts through which they can share credible news sources and information, without regulations or restrictions.
+
+    1.1.3. Con:
+    Engaging users in flagging and reporting fake news may be more effective and less costly.
+
+      1.1.3.1. Con:
+      User flags often go ignored by site moderators who arbitrarily decide what does and doesn't constitute acceptable content.
+
+      1.1.3.2. Pro:
+      Enabling users to flag claims as false or unsupported, in a similar fashion to reactions, would make misleading or false claims easily identifiable.
+
+      1.1.3.3. Con:
+      User flags may be used disproportionately to discredit dissenting opinions.
+
+    1.1.4. Con:
+    There are many [9] methods [10] to counter online misinformation that don't require government regulation of social media companies, such as media literacy education, facilitating a routine anti-misinformation sector, and community-flagging of posts. [11]
+
+    1.1.5. Pro:
+    Bots that automatically correct detected likely misinformation in the form of replies shown at the top or notes on the post likely require government regulation to be allowed or enabled and could be effective at stopping the spread of misinformation online at its source.
+
+      1.1.5.1. Pro:
+      Nearly nobody reads lengthy Twitter/X or YouTube comment sections to find the replies that point out the falsehoods and misleading information in posts.
+
+      1.1.5.2. Pro:
+      It could be based on a continuously collaboratively updated dataset on misinfo beliefs, similar or including this [12], where each falsehood needs some robust verification and everything is transparent. Likewise, it could flag misinfo-sounding claims for which no good verification could be found similar to this genAI+WIkipedia-based Citation Needed addon [13].
+
+    1.1.6. Pro:
+    -> See discussion #35818: Fake news should be illegal.
+
+    1.1.7. Pro:
+    Mandating that technical misinformation countermeasures be integrated into widely-used major Web search engines and browsers once available could be effective if the mechanisms to identify and correct fake-news are of sufficient quality. These could show a warning notification with a correction on fake news pages.
+
+    1.1.8. Pro:
+    The verification [14] of users' and organizations' identities, through national records, can help cut down on fake news.
+
+      1.1.8.1. Con:
+      Fake news is often spread by bots. Regulation will be futile as bots will quickly learn and adapt to avoid being shut down.
+
+        1.1.8.1.1. Pro:
+        There was a 27% [15] increase in bots spreading fake news in February 2020 in response to the onset of the COVID-19 crisis.
+
+        1.1.8.1.2. Pro:
+        In 2017 estimate [16] it was reported that there were 23 million bots on Twitter, 140 million bots on Facebook and around 27 million bots on Instagram. This constituted approximately 5-10% of users.
+
+        1.1.8.1.3. Con:
+        Regulations will likely succeed in combatting at least some of of the bots, making such action worthwhile.
+
+        1.1.8.1.4. Con:
+        Bots can be used to detect and track bots [17], thereby enabling them to combat bots as they evolve, levelling the playing field.
+
+      1.1.8.2. Pro:
+      The majority of fake news is spread [18] by people. Increasing the perceived threat of being caught may reduce dissemination of fake news.
+
+      1.1.8.3. Pro:
+      Provided governments follow best practice when accessing user's personal information, it could preserve individual privacy while enhancing the quality of information online.
+
+      1.1.8.4. Con:
+      People using their real name online doesn't stop them from posting and spreading [19] misinformation.
+
+      1.1.8.5. Con:
+      This seems to imply abolition of pseudonymity/anonymity online which would be very problematic for many reasons.
+
+  1.2. Con:
+  Governmental regulations are necessary to ensure that social media platforms do not abuse their position.
+
+    1.2.1. Pro:
+    Social media companies are not properly structured to self-regulate.
+
+      1.2.1.1. Con:
+      By choosing their content themselves social media platforms are better able to provide users with the community and experience expected.
+
+        1.2.1.1.1. Con:
+        Private entities regulating social media platforms may lead to deletion based on subjective opinions, rather than a verified regulation breach.
+
+          1.2.1.1.1.1. Pro:
+          Social media sites commonly shadow ban [20] those who espouse values that contradict social media norms, though not harmful or problematic otherwise.
+
+          1.2.1.1.1.2. Con:
+          Governments are unlikely to be more objective, as they too are geared by subjective assessments of right and wrong.
+
+        1.2.1.1.2. Pro:
+        Social pressure can change and inform the company agenda, as previously seen with Facebook [21], creating a positive feedback loop between users and companies.
+
+      1.2.1.2. Pro:
+      Social media sites are private entities and therefore lack transparency. Governments have the transparency and legitimacy to compensate for this.
+
+      1.2.1.3. Pro:
+      The main source of revenue for Facebook [22], Instagram [23] and Twitter [24] is ad sales. Therefore, platforms may be biased in their regulation in order to maintain earnings.
+
+    1.2.2. Pro:
+    Social media platforms should be regulated in the same manner that television, newspapers and radio are.
+
+      1.2.2.1. Con:
+      Social media differs significantly from television, news, or radio because they are a public forum, entitling users to First Amendment rights [25] under the U.S. Constitution.
+
+        1.2.2.1.1. Pro:
+        Social media is a peer-to-peer platform where communication is bidirectional. Unlike television, newspapers or radio - which is unidirectional.
+
+        1.2.2.1.2. Con:
+        Given that social media often acts as a news source it requires regulation to prevent the spread of fake news and misinformation, regardless of its other functions.
+
+      1.2.2.2. Pro:
+      Social media platforms exist in the public domain in the same manner as television, newspaper, and radio content, and thus should be subject to the same rules.
+
+    1.2.3. Con:
+    Regulation of social media platforms would have to adhere to a singular global standard, which is a practical impossibility.
+
+      1.2.3.1. Pro:
+      Large social media platforms are used by people from all over the world. It's not right to enforce regulations of any single government on them.
+
+        1.2.3.1.1. Pro:
+        Facebook action against racial abuse has resulted in a ban on 'Zwarte Piet' in the Netherlands [26]. As such, an American company now has significant control over self expression in a European country.
+
+        1.2.3.1.2. Pro:
+        Social media sites can provide access [27] to content restricted by a government. Governments would likely interfere with this action.
+
+        1.2.3.1.3. Con:
+        An approach to social media regulation orientated in commonly accepted human rights may be universally acceptable.
+
+      1.2.3.2. Con:
+      Social media platforms can distinguish readers and posters by geographic location. Governments can use this information to moderate according to the applicable laws within that jurisdiction.
+
+        1.2.3.2.1. Con:
+        Platforms have been exposed to significant legal and financial liability when hiring moderators. Governments should not have to absorb these costs.
+
+          1.2.3.2.1.1. Pro:
+          Moderators have been known to sue platforms when they are exposed to disturbing content, which is likely on a platform like Facebook.
+
+            1.2.3.2.1.1.1. Pro:
+            Moderators sued [28] Microsoft over disturbing content they were exposed to during their work.
+
+            1.2.3.2.1.1.2. Pro:
+            Facebook paid moderators $52 million [29] in settlement in May 2020 due to PTSD following content moderation.
+
+          1.2.3.2.1.2. Con:
+          Though costly, the relationship between a platform and its moderators would benefit from moderators operating under a separate legal entity.
+
+        1.2.3.2.2. Pro:
+        Many governments restrict social media presence in their countries by limiting user access [30] to the site if it does not align with their national laws.
+
+      1.2.3.3. Con:
+      There are a number of international laws which are globally recognised [31] and consistently upheld.
+
+    1.2.4. Pro:
+    Social media platforms have significant monopolies [32], that require government supervision and restriction.
+
+      1.2.4.1. Pro:
+      Meta, Facebook's parent company, has recently bought WhatsApp and Instagram, leading to them holding a monopoly [33] over social media sites.
+
+      1.2.4.2. Pro:
+      Social media platforms should only be subject to free market processes because their purpose is to provide information and entertainment for the people.
+
+      1.2.4.3. Con:
+      Given the diverse landscape of social media platforms [34], it is a near impossibility for any one company to have a monopoly.
+
+      1.2.4.4. Con:
+      Breaking up social media markets, which would be necessary to combat monopolies, may harm the economy. As such, the government may be dis-incentivised from actively pursuing this goal.
+
+    1.2.5. Con:
+    Social media platforms have a range of terms and conditions, which ensure checks on their behaviour.
+
+      1.2.5.1. Con:
+      Social media companies are invested in user retention and as such require external regulation and enforcement of terms and conditions.
+
+        1.2.5.1.1. Con:
+        Many people don't read [35] the terms and conditions. As such, it would be unfair to enforce harsh regulations on users.
+
+        1.2.5.1.2. Pro:
+        Terms and conditions would effectively become meaningless if compliance is not monitored and followed up with by appropriate action.
+
+          1.2.5.1.2.1. Pro:
+          Governments are best positioned to ensure compliance, as they are empowered to deliver appropriate punishment.
+
+      1.2.5.2. Con:
+      Social media platforms need to be government regulated as their terms and conditions are insufficient and often unenforced.
+
+      1.2.5.3. Pro:
+      Social media platforms should be regulated by and for their users to limit government overreach.
+
+        1.2.5.3.1. Con:
+        By shifting the burden of regulating content onto people, social media platforms deflect a responsibility that is rightfully theirs.
+
+        1.2.5.3.2. Pro:
+        Users of social media platforms could engage in a membership program [36] which allows them to be involved in the regulation of the site.
+
+          1.2.5.3.2.1. Con:
+          Affording only those who can pay for a social media platform privileges some users of the platform over others.
+
+            1.2.5.3.2.1.1. Con:
+            The buy in could be a necessary part of signing up to the platform so as to ensure no imbalances occur.
+
+          1.2.5.3.2.2. Pro:
+          Establishing regulation through collaboration with users would be inherently democratic.
+
+            1.2.5.3.2.2.1. Pro:
+            Utilising a membership model would halt services from selling user data to third parties in order to generate income.
+
+  1.3. Pro:
+  Government regulation of social media would be harmful to democracy.
+
+    1.3.1. Con:
+    Government regulation may prevent political parties from continuing to use social media to influence voters.
+
+      1.3.1.1. Pro:
+      Due to lack of regulation, Russia were able to manipulate the news [37], largely through social media, to influence the 2016 election.
+
+      1.3.1.2. Con:
+      With the government in control of what is considered fake news, social media regulation may be abused to silence the political opposition.
+
+      1.3.1.3. Pro:
+      Regulation could restrict [38] the surveillance economy prevent the targetting of voters with political messaging.
+
+    1.3.2. Con:
+    Government regulation would ensure that political campaigns and elections are not impacted by fake news, thus increasing the quality of democracy.
+
+      1.3.2.1. Pro:
+      Removing fake news from political discourse will ensure candidates are judged on policies and beliefs, increasing the accuracy of votes.
+
+      1.3.2.2. Pro:
+      19% [39] of the American electorate believe that fake news may have influenced their vote.
+
+      1.3.2.3. Con:
+      Government regulations may restrict fake news that harms the party in power, while disseminating false information about the opposition.
+
+    1.3.3. Pro:
+    Governments being involved in regulation of social media could enhance their surveillance capabilities, and as such harm democracy.
+
+      1.3.3.1. Pro:
+      Government surveillance of social media may compromise individual privacy [40] and consequently alter voting patterns [41].
+
+      1.3.3.2. Pro:
+      Governments can accrue significant personal information [42] through social media, which they may use to influence users.
+
+      1.3.3.3. Con:
+      There are multiple laws and checks on government surveillance, making this an unlikely event.
+
+        1.3.3.3.1. Con:
+        Laws regarding surveillance are insignificant [43] when it comes to protecting privacy.
+
+        1.3.3.3.2. Con:
+        The NSA has previously spied on citizen's private lives with little government oversight [44], and few changes have occurred since this behaviour was made public.
+
+      1.3.3.4. Con:
+      Governments already utilise social media [45] to track citizens both at home and abroad without regulation. Regulation may demand greater transparency about these acts.
+
+    1.3.4. Pro:
+    Regulation may be biased in favour of government perspectives and interests.
+
+      1.3.4.1. Con:
+      Many social media sites, such as Twitter and Facebook, have a liberal bias [46] and disproportionately moderate [47] conservative content. Government regulation may be able to combat this bias.
+
+        1.3.4.1.1. Pro:
+        Several of Donald Trump's Twitter posts have been either flagged for misinformation or hidden [48] due to a violations of Twitter's terms and conditions.
+
+        1.3.4.1.2. Con:
+        Proponents of right-wing ideologies more often espouse racist hate speech and conspiracy theories [49] that would likely also be restricted by government.
+
+        1.3.4.1.3. Pro:
+        Republican congressional leaders have suggested that social media companies often "shadow-ban" [50] or de-list conservative content and speakers.
+
+          1.3.4.1.3.1. Pro:
+          Several prominent conservatives' Twitter profiles failed to appear in Twitter's searches [51] when users typed in their names.
+
+          1.3.4.1.3.2. Con:
+          Shadow banning has also been used on influencers [52] who espouse values that social media sites deem to be divergent opinions.
+
+        1.3.4.1.4. Con:
+        There is little evidence that there is a widespread bias against conservatives [53], as many vocal conservatives are not affected, negating the need for government intervention.
+
+          1.3.4.1.4.1. Pro:
+          The conservative movement in the U.S. has a long history [54] of labelling media platforms as biased against conservative views.
+
+      1.3.4.2. Pro:
+      Governments may seek to remove content detrimental to their own campaigns and promote content beneficial to their campaigns.
+
+      1.3.4.3. Pro:
+      Due to the increasing reliance on social media for the spread of ideas and information, governments could easily use regulation to bend public opinion in their favor.
+
+  1.4. Pro:
+  Government regulation could 'silo' or slow social media's ever-evolving nature and presence, which could be harmful to its positive contributions.
+
+    1.4.1. Pro:
+    The significant costs associated with regulatory compliance could force smaller social media platforms to shut down, thereby reducing diversity in the sector.
+
+      1.4.1.1. Pro:
+      The costs of compliance can be substantial, as evidenced in the banking sector [55].
+
+      1.4.1.2. Con:
+      Smaller firms are likely to incur lower compliance costs due to managing fewer users and less data.
+
+    1.4.2. Con:
+    Regulation could enforce stricter data privacy standards, protecting users' information from misuse and fostering trust, potentially drawing more users to the sector and fueling its growth.
+
+      1.4.2.1. Pro:
+      Technology companies have been able to use enhanced data privacy measures as a differentiation tool [56] to attract customers.
+
+      1.4.2.2. Con:
+      There is a consumer-driven push to improve privacy and other areas of technology; thus, government regulation is not necessary to prompt companies to enhance the consumer experience.
+
+    1.4.3. Con:
+    Government regulation could facilitate that large social media platforms are structured not just for profit [57] but also with other considerations such as good design for rational constructive deliberations and facilitation of low levels of misinformation.
+
+  1.5. Con:
+  Social media spaces are the new public forum and, like any public forum, they will require regulation both to make sure everyone can speak and that they can be heard.
+
+    1.5.1. Con:
+    The internet itself is better seen as the public forum which already gives everyone a platform from which to speak and be heard, thus individual social media companies do not need to be regulated.
+
+    1.5.2. Pro:
+    In the digital space, "attention" is a scarce commodity. While it may be true that anyone can speak on the internet, it is not true that they will be heard. If a given social media platform has outsized control over "attention", then this is where the public forum is, and regulation will be necessary to make sure there is equitable access to this "attention".
+
+      1.5.2.1. Pro:
+      Enshittification [58] is a recent concept for feeds incorporating as much low-quality content as possible without repelling users, such as paid content (e.g. financially boosted posts) and low-quality high-interaction controversial posts.
+
+      1.5.2.2. Con:
+      While digital spaces can often be considered as de-facto public forums to discuss societal issues such as current political topics, as commercial entities they are only designed and structured for generating profit and not for being good at this de-facto use of them. If, for example, inaccurate, offensive and unscrutinized posts get more views and interactions than structured exploration of policy options, then the former is what the site will continue to be designed for.
+
+      1.5.2.3. Con:
+      With enough money anyone can buy ads on a given platform to broadcast their message. In this way there is equitable access to "attention".
+
+        1.5.2.3.1. Con:
+        It's not true that anyone can buy ads on these platforms and they will be seen. These private firms have the final say over whether they want to permit an advertisement to placed on their platform. A public forum in contrast is a place that allocates time to each speakers message whether it seen as desirable speech or not.
+
+        1.5.2.3.2. Con:
+        Access to "attention" for those who can pay does not achieve the kind of equitable access expected of a public form. A public park is traditionally subsidized by the government so that everyone (regardless of wealth status) has an equal "inclusive right" to enter the park and to speak in that space.
+
+        1.5.2.3.3. Pro:
+        The market is a useful way to help individuals decide how important they believe their message is and how important it is that it be heard. When resources are scarce, the market is useful way to incentivize speakers to choose the most efficient and effective way to deliver their message. A world where placing an ad had no cost would de-incentivize careful and purposeful speech. It would incentivize the mass proliferation of low-quality speech which would be an inefficient use of a scare resource
+
+        1.5.2.3.4. Con:
+        Not all communication is corporate communication or otherwise tied to commodities that are to be marketed. Such shouldn't be forced upon volunteers, activists, science communicators, and so on.
+
+    1.5.3. Pro:
+    Government regulation could also require social media companies to not inappropriately censor or 'deboost' certain individuals, such as opponents of paying users, or critics of the company or to never censor without specifying the reason for it. Some oversight or appeal [59] mechanisms could also be required by regulations.
+
+      1.5.3.1. Pro:
+      As of 2024, anybody can be semi-censored on X/Twitter [60] for no reason without even knowing that they are getting deboosted, hidden, or censored, which is incompatible with free speech principles.
+
+    1.5.4. Pro:
+    Social media platforms shouldn't be allowed to selectively and unreasonably exclude specific users or groups of users, such as activists who voiced concern about a paying customer company.
+
+    1.5.5. Con:
+    If this also requires websites to early and extensively be accessible to disabled people, this can lead to very high costs and make it more difficult for smaller spaces to establish themselves or grow.
+
+    1.5.6. Pro:
+    Developments in AI and algorithms give governments and tech companies [61] the ability to censor expression with increasing ease, and at great scale and speed and could hide a lot of content that is inappropriate to censor.
+
+  1.6. Con:
+  The government should prevent the spread of potentially harmful content to its citizens.
+
+    1.6.1. Con:
+    There is lots of content for which it could be argued that it's harmful. The harm depends on the media consumers and may not be large or nonexistent. Governments can't decide well which content is harmful and which isn't.
+
+  1.7. Pro:
+  Government regulation may limit the degree to which social media platforms allow free speech.
+
+    1.7.1. Pro:
+    Regulation of social media could increase the legal liability [62] of users online, which would be an unfair burden.
+
+      1.7.1.1. Pro:
+      Very few social media users [63] read terms and conditions, thus exposing them to unfair risk of liability.
+
+      1.7.1.2. Pro:
+      Should the government take a case against a social media user for improper behaviour, many may be unable to afford ensuing legal fees.
+
+        1.7.1.2.1. Con:
+        The promise of such a threat may encourage social media users to be more mindful of the impact of their online behaviour, and thus encourage better behaviour.
+
+        1.7.1.2.2. Pro:
+        Hate crimes commonly come with strict sentences and lengthy legal battles [64], which would be incredibly costly to users.
+
+      1.7.1.3. Con:
+      Imposing legal liability on social media users could improve online behaviour by holding individuals accountable.
+
+      1.7.1.4. Con:
+      People already shoulder legal liability in numerous other domains without issue. Thus, adjusting to social media regulations will likely be a natural progression.
+
+        1.7.1.4.1. Pro:
+        Drivers are legally liable [65] for servicing their vehicle, having valid insurance, paying relevant taxes, and for any accidents that were their fault.
+
+        1.7.1.4.2. Con:
+        Intention is a core component [66] of establishing liability. Given intent in online activity may be misconstrued, indiviuals may struggle with understanding the ramifications of their online behaviour.
+
+    1.7.2. Pro:
+    Freedom of speech is a fundamental human right, and should be preserved online.
+
+      1.7.2.1. Con:
+      Government regulation could reduce spamming, hacking and scams, which inhibit other online freedoms.
+
+      1.7.2.2. Con:
+      The right to free speech is not absolute. Restrictions are warranted when speech causes harm to others.
+
+        1.7.2.2.1. Pro:
+        It is illegal, in many states, to post copyrighted material on social media, as it is seen as infringement. (p.2 [67]).
+
+        1.7.2.2.2. Pro:
+        Restrictions to free speech are warranted when it constitutes hate speech or threat. (p.1 [68])
+
+        1.7.2.2.3. Con:
+        Assessing the validity or impact of 'harmful' speech online is a practical impossibility and thus is not legitimate grounds for restriction of speech.
+
+      1.7.2.3. Pro:
+      If social media platforms were government regulated, individuals may have to restrict their speech to avoid punishment.
+
+        1.7.2.3.1. Pro:
+        People generate a majority of online content and should be able to do so without any interference.
+
+        1.7.2.3.2. Pro:
+        Social media users are commonly excluded [69] from sites if they have breached community standards. Users may limit their speech to avoid this treatment.
+
+        1.7.2.3.3. Con:
+        Government intervention in social media policing may limit the degree to which social media sites [70] can punish users, thus enhancing freedom of speech.
+
+      1.7.2.4. Pro:
+      Freedom of opinion and expression is recognised as a human right under Article 19 [71] of the Universal Declaration of Human Rights.
+
+        1.7.2.4.1. Con:
+        Social media sites notably restrict user's activities and speech [72]. As such, government intervention is necessary to ensure adequate protection of free speech.
+
+        1.7.2.4.2. Pro:
+        The First Ammendment protects an individual from government interference [73] in their speech. Government regulation of social media would breach this guaranteed right.
+
+      1.7.2.5. Con:
+      Government regulation could limit social media sites from moderating online content, thus bolstering free speech.
+
+    1.7.3. Con:
+    Government regulation on social media platforms may enhance free speech by limiting the ways social media sites censor and monitor [74] users.
+
+      1.7.3.1. Pro:
+      Social media platforms often use biased algorithms [75] to track user behaviour and unfairly restrict their visibility [76]. Government regulations could combat this.
+
+      1.7.3.2. Pro:
+      Government regulation could curb companies from manipulating user behaviour through use of marketing and social influence tactics.
+
+        1.7.3.2.1. Con:
+        There are already some data privacy laws [77] that restrict companies from selling personal data to third-party payors.
+
+        1.7.3.2.2. Pro:
+        Google and Facebook are considered "behavior modification empires [78]."
+
+        1.7.3.2.3. Pro:
+        A regulatory model for social media could create a global framework to limit the tactics used to track users and keep them engaged.
+
+      1.7.3.3. Con:
+      Governments globally have engaged in censorship [79], and therefore are not reliable guardians of free speech.
+
+    1.7.4. Con:
+    Social media platforms are not liable [80] for what their users post. Therefore, government regulation is necessary to motivate platforms to address problematic content.
+
+      1.7.4.1. Pro:
+      Social media platforms seek to foster niche community interests with direct & private messaging that might influence or take advantage of participants, especially younger users that aren't aware of reporting, privacy, and moderation tools.
+
+      1.7.4.2. Pro:
+      Research suggests that 90% of misinformation [81] reported to Twitter and Facebook remains online. Government oversight may increase vigilance.
+
+      1.7.4.3. Con:
+      The legal liability [82] of social media platforms for their contend is beginning to shift, thus negating the need for government involvement.
+
+      1.7.4.4. Con:
+      Social media sites make huge amounts of money [83] and have endless resources. Governments are likely not sufficiently powerful to restrain their actions.
+
+      1.7.4.5. Con:
+      What is deemed “problematic” to the government may differ from what is deemed “problematic” to society
+
+    1.7.5. Con:
+    -> See 1.5.3.
+
+  1.8. Con:
+  Social media companies are already regulated in lots of ways, thus regulation designed to address new emerging problems would not be a new or unprecedented burden, but simply an adjustment of existing regulatory pressure to meet the challenges of a changing world.
+
+Sources:
+[1] https://www.vox.com/2018/4/2/17185052/mark-zuckerberg-facebook-interview-fake-news-bots-cambridge
+[2] https://www.facebook.com/journalismproject/programs/third-party-fact-checking
+[3] https://fortune.com/2017/04/25/google-search-algorithm-fake-news/
+[4] https://www.reuters.com/article/us-twitter-factcheck/with-fact-checks-twitter-takes-on-a-new-kind-of-task-idUSKBN2360U0
+[5] https://government.economictimes.indiatimes.com/news/digital-india/rumors-vs-fake-news-how-to-address-misinformation-in-crisis/76421449
+[6] https://observer.com/2018/09/hurricane-florence-fake-news-all-over-social-media/
+[7] https://www.abc.net.au/news/2017-09-11/hurricane-irma-sheriff-advised-people-not-to-fire-into-storm/8890872
+[8] https://www.bbc.co.uk/news/technology-52245992
+[9] https://en.wikipedia.org/wiki/Misinformation#Other_interventions
+[10] https://royalsociety.org/-/media/policy/projects/online-information-environment/the-online-information-environment.pdf
+[11] https://en.wikipedia.org/wiki/Community_Notes
+[12] https://en.wikipedia.org/wiki/List_of_common_misconceptions
+[13] https://meta.wikimedia.org/wiki/Future_Audiences/Experiment:Citation_Needed
+[14] https://carter-ruck.com/insights/article/fake-news-authentic-views/responding-to-fake-news-through-regulation-and-automation
+[15] https://www.bbc.co.uk/bitesize/articles/zjhg47h
+[16] https://www.cits.ucsb.edu/fake-news/spread
+[17] https://www.technologyreview.com/2020/01/08/130983/were-fighting-fake-news-ai-bots-by-using-more-ai-thats-a-mistake/
+[18] https://www.imperial.ac.uk/stories/fake-news/
+[19] https://www.nature.com/articles/s41467-022-34769-6
+[20] https://www.yahoo.com/lifestyle/plus-size-model-says-shes-shadow-banned-instagram-mean-232300803.html
+[21] https://edition.cnn.com/2013/05/29/tech/social-media/facebook-hate-speech-women/index.html
+[22] https://www.investopedia.com/ask/answers/120114/how-does-facebook-fb-make-money.asp#:~:text=Facebook%20sells%20ads%20on%20social,AI\)%2C%20and%20augmented%20reality.
+[23] https://medium.com/most-2414/how-instagram-makes-money-10e677f1d48e#:~:text=Advertising%20on%20Instagram,to%20the%20company's%20annual%20reports.
+[24] https://www.fool.com/investing/2017/08/15/how-twitter-inc-makes-most-of-its-money.aspx
+[25] https://www.americanbar.org/groups/crsj/publications/human_rights_magazine_home/the-ongoing-challenge-to-define-free-speech/public-forum-social-media/
+[26] https://www.euronews.com/2020/08/12/facebook-bans-zwarte-piet-blackface-images-and-racist-depictions-of-jews
+[27] https://www.business-standard.com/article/current-affairs/how-borderless-nature-of-internet-makes-social-media-regulation-complicated-118100400133_1.html
+"But of course internet users can access content created and hosted from all over the world, and it is not always possible to tell where it has come from or where it is hosted. This limits the territorial principle, and makes establishing the existence of a territorial connection with “un-territorial data” a key requirement. Unfortunately, there is no international agreement on how to do so."
+[28] https://www.theguardian.com/technology/2017/jan/11/microsoft-employees-child-abuse-lawsuit-ptsd
+[29] https://www.theverge.com/2020/5/12/21255870/facebook-content-moderator-settlement-scola-ptsd-mental-health
+[30] https://www.eff.org/issues/content-blocking
+[31] https://www.un.org/en/global-issues/international-law-and-justice
+[32] https://www.teenvogue.com/story/facebook-monopoly-communications
+[33] https://www.vox.com/recode/22933851/meta-facebook-metaverse-antitrust-regulation
+"Meta’s critics are especially skeptical about the company buying up metaverse companies because of its contentious acquisitions in the past, particularly Instagram and WhatsApp. The FTC and 48 states and territories sued Facebook over these purchases at the end of 2020, drawing on internal emails showing how Facebook executives allegedly strategized to get rid of the company’s competitors, including Zuckerberg saying that it’s “better to buy than compete.” The states’ case was dismissed (a decision the states are appealing), but the FTC’s is still going. Meta now argues that the government is backtracking and going after deals that it approved years ago."
+[34] https://onezero.medium.com/facebook-still-isnt-a-monopoly-2b28c2d8f468
+[35] https://www.businessinsider.com/deloitte-study-91-percent-agree-terms-of-service-without-reading-2017-11?r=DE&IR=T
+[36] https://www.socialmediatoday.com/news/would-people-pay-to-use-social-media-platforms-to-avoid-data-sharing-info/575956/
+[37] https://time.com/5565991/russia-influence-2016-election/
+[38] https://carter-ruck.com/insights/article/fake-news-authentic-views/responding-to-fake-news-through-regulation-and-automation
+[39] https://www.brookings.edu/blog/techtank/2018/10/23/brookings-survey-finds-57-percent-say-they-have-seen-fake-news-during-2018-elections-and-19-percent-believe-it-has-influenced-their-vote/
+[40] https://www.gnu.org/philosophy/surveillance-vs-democracy.en.html
+[41] https://epic.org/issues/democracy-free-speech/voter-privacy/
+[42] https://www.gnu.org/philosophy/surveillance-vs-democracy.en.html
+[43] https://theconversation.com/surveillance-laws-are-failing-to-protect-privacy-rights-what-we-found-in-six-african-countries-170373
+[44] https://www.nytimes.com/2017/11/12/us/nsa-shadow-brokers.html
+[45] https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiR1Nnetqb4AhWbgVwKHf8uBpYQFnoECA4QAw&url=https%3A%2F%2Fwww.brennancenter.org%2Four-work%2Fresearch-reports%2Ffederal-government-social-media-surveillance-explained&usg=AOvVaw16C9V3EAiROPDfb5dUsoT6
+[46] https://www.azcentral.com/story/opinion/op-ed/robertrobb/2020/06/14/how-solve-social-media-bias-against-conservatives-competition-not-regulation/5328903002/
+[47] https://mashable.com/article/anti-conservative-bias-facebook/
+[48] https://www.azcentral.com/story/opinion/op-ed/robertrobb/2020/06/14/how-solve-social-media-bias-against-conservatives-competition-not-regulation/5328903002/
+[49] https://www.salon.com/2017/10/06/right-wing-clickbait-websites-are-making-a-killing-on-facebook/
+[50] https://thehill.com/homenews/house/398932-republican-feels-victimized-by-twitter-shadow-banning
+[51] https://thehill.com/homenews/house/398932-republican-feels-victimized-by-twitter-shadow-banning
+[52] https://www.businessinsider.in/tech/news/social-media-platforms-deny-but-content-creators-and-tracking-websites-confirm-that-shadowbanning-or-silent-censorship-is-real/articleshow/91589975.cms
+[53] https://www.vice.com/en_us/article/43paqq/twitter-is-shadow-banning-prominent-republicans-like-the-rnc-chair-and-trump-jrs-spokesman
+[54] https://www.theatlantic.com/politics/archive/2014/01/the-conservative-war-on-liberal-media-has-a-long-history/283149/
+[55] https://www.forbes.com/sites/servicenow/2021/10/21/the-creeping-cost-of-compliance/?sh=a6754756ccac
+"inancial services have been hit especially hard. Rice University’s Baker Institute for Public Policy found that when put together, U.S. banks’ total non-interest expenses have increased by an average of more than $50 billion per year since the passage of the Dodd-Frank Act. 
+
+According to the Competitive Enterprise Institute, large firms are now reporting the average cost to maintain compliance can total up to $10,000 per employee. And overall, when you compare compliance spending to pre-financial crisis levels, Deloitte estimates banks’ costs have increased by more than 60%."
+[56] https://hbr.org/2022/02/the-new-rules-of-data-privacy
+"Apple has made privacy protection a market differentiator: device manufacturers and app developers now use privacy features to draw new users."
+[57] #
+"e.g. by maximizing time-on-site, number-of-engagements, and number-of-paid-content-shown"
+[58] https://en.wikipedia.org/wiki/Enshittification
+[59] https://www.osce.org/files/f/documents/8/f/510332.pdf
+"[a key recommendation of this report] Make certain that robust remedy mechanisms against censorship and surveillance power are in place, including through human review and independent appeal mechanisms"
+[60] https://en.wikipedia.org/wiki/Censorship_of_Twitter#Censorship_on_Twitter
+[61] https://techxplore.com/news/2024-01-ai-threatens-free-speech.html
+"In particular, the way that AI gives governments and tech companies the ability to censor expression with increasing ease, and at great scale and speed. This is a serious issue that I explore in my new book, The Future of Language.
+[…]
+The consequences of this are that AI-driven filters can often lean towards censoring content which is neither illegal or offensive."
+[62] https://www.lawcomm.co.uk/blog/could-carelessness-on-social-media-land-you-in-court
+[63] https://www.digitaljournal.com/business/report-finds-only-1-percent-reads-terms-conditions/article/566127
+[64] https://justice.ie/en/JELR/Pages/PR21000084
+[65] https://www.gov.ie/en/policy-information/666f59-motor-insurance/
+[66] https://www.criminaldefenselawyer.com/resources/criminal-liability.htm
+[67] https://sls.gmu.edu/cpip/wp-content/uploads/sites/31/2013/08/The-Internet-Does-Not-Reset-the-Copyright-Free-Speech-Balance.pdf
+"It is problematic enough that some individual Internet users
+mistakenly believe that free speech rights trump all other
+legal rights, but a number of companies are leveraging this
+erroneous meme into a business model. Websites and apps
+that profit from widespread copyright infringement are
+exhorting users to “express yourself ” through a set of tools
+aimed at collecting and reusing materials from around the
+web. These services admittedly serve a fun and valuable
+function by allowing those who do not create their own
+content to be “curators” of others’ content. However, the
+enjoyment and “self-expression” enabled by these sites
+does not excuse copyright infringement any more than the
+expressive value of more traditional creative works excuses
+their authors from claims of copyright infringement."
+[68] https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1011&context=ureca
+[69] https://www.tandfonline.com/doi/full/10.1080/13600869.2021.1885106
+[70] https://www.hrw.org/news/2022/01/07/eu-put-fundamental-rights-top-digital-regulation
+[71] https://www.un.org/en/about-us/universal-declaration-of-human-rights
+"Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers."
+[72] https://www.wired.com/story/on-social-media-american-style-free-speech-is-dead/
+[73] https://www.talksonlaw.com/briefs/does-the-first-amendment-require-social-media-platforms-to-grant-access-to-all-users
+[74] https://www.hrw.org/news/2022/01/07/eu-put-fundamental-rights-top-digital-regulation
+[75] https://blog.hootsuite.com/shadowban/
+[76] https://blog.hootsuite.com/shadowban/
+[77] https://ec.europa.eu/info/law/law-topic/data-protection/data-protection-eu_en
+[78] https://www.technowize.com/how-google-facebook-turned-into-behavior-modification-empires/
+[79] http://www.beaconforfreedom.org/liste.html?tid=415&art_id=475
+[80] https://nexus.jefferson.edu/business/can-social-media-sites-be-held-accountable-for-users-posts/
+"n legalese, the regulation holds that “no provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider.”
+
+[...]
+
+ However, social media sites such as Facebook and Instagram do not sell content; rather, they are a place for others to provide content.
+
+Under Section 230, these sites take no responsibility for what they put out."
+[81] https://www.bbc.co.uk/news/technology-52903680
+[82] https://nakedsecurity.sophos.com/2019/04/05/new-law-will-punish-social-media-companies-for-users-violent-content/
+[83] https://www.investopedia.com/stock-analysis/032114/how-facebook-twitter-social-media-make-money-you-twtr-lnkd-fb-goog.aspx

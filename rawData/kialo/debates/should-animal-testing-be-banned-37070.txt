@@ -1,0 +1,746 @@
+Discussion Name:
+Should animal testing be banned?
+
+1. Thesis:
+Animal testing should be banned.
+
+  1.1. Con:
+  Animal testing benefits humans.
+
+    1.1.1. Con:
+    Animal testing can cause harm [1] to humans.
+
+      1.1.1.1. Pro:
+      Animals can harm researchers if they are subjected to stressful situations that cause them to lash out.
+
+      1.1.1.2. Pro:
+      Researchers can become distressed at having to both harm and euthanize animals on a consistent basis.
+
+        1.1.1.2.1. Con:
+        Researchers know that this is part of the job. If they can't or don't want to do this, they can find another job.
+
+      1.1.1.3. Con:
+      Any harms caused to humans is offset by the benefits animal testing has provided.
+
+        1.1.1.3.1. Pro:
+        In addition to the medical benefits, animal testing allowed scientists to more rapidly develop space programs [2] by using animals to understand the effects of space on living creatures.
+
+    1.1.2. Pro:
+    Animal testing is necessary for the advancement of medical science.
+
+      1.1.2.1. Pro:
+      Animals are susceptible to many of the same health problems [3] as humans. This gives humans a chance to observe and determine the cures for many diseases, reducing death rates.
+
+        1.1.2.1.1. Pro:
+        Some animals, such as mice [4], are genetically similar to humans. Testing mice thus gives researchers a more accurate analysis of how some pharmaceuticals affect humans.
+
+        1.1.2.1.2. Pro:
+        Animals get some of the same diseases as humans, such as diabetes mellitus [5].
+
+        1.1.2.1.3. Con:
+        The harms of animal testing outweigh [6] the benefits to humans.
+
+          1.1.2.1.3.1. Con:
+          The invention of vaccines have saved and will continue to save countless lives [7]. These vaccines were not possible to develop [8] without animal testing and their benefits are incalculable.
+
+        1.1.2.1.4. Con:
+        Testing products on animals does not necessarily make the product safe for humans. [9] As different species respond differently when exposed to the same chemicals, results from animal tests may not be relevant to humans.
+
+          1.1.2.1.4.1. Pro:
+          One study found that one-third of drugs [10] approved by the FDA were later found to have harmful effects.
+
+          1.1.2.1.4.2. Pro:
+          On average, 4500 drugs and devices [11] are recalled by the FDA each year, indicating that current testing methods are inaccurate.
+
+          1.1.2.1.4.3. Pro:
+          Just as we don't use human test subjects for animal medicine, we shouldn't use animal subjects for human medicine.
+
+          1.1.2.1.4.4. Con:
+          Just because testing regimes are not 100 percent accurate doesn't mean that they have no merit or should be abandoned.
+
+      1.1.2.2. Pro:
+      Many medical treatments [12] have been made possible by animal testing, including cancer and HIV drugs, insulin, antibiotics, vaccines and many more [13].
+
+        1.1.2.2.1. Pro:
+        Animal testing is critical for toxicology [14] research that benefits humans and animals.
+
+          1.1.2.2.1.1. Con:
+          The two most popular toxicity tests [15] subject animals to intense pain and suffering.
+
+          1.1.2.2.1.2. Pro:
+          There are no other alternatives [16] to animal testing for toxicity because it must be tested on a living system.
+
+          1.1.2.2.1.3. Con:
+          Animal testing for toxicology research is not the best way to test because it can overestimate risk [17].
+
+            1.1.2.2.1.3.1. Pro:
+            Animal testing in toxicology often leads to false-positive [18] results.
+
+      1.1.2.3. Con:
+      Many animals are involved in tests that fail [19]. These failures indicate that not all animal tests are necessary.
+
+        1.1.2.3.1. Con:
+        Failed tests are an important part of scientific discovery as they help eliminate false hypotheses and ultimately find solutions.
+
+      1.1.2.4. Con:
+      The results aren’t always transferable to human anatomy and bodily functions.
+
+    1.1.3. Con:
+    Many animal tests are conducted for spurious reasons like cosmetic testing [20] that provide few benefits to humanity.
+
+      1.1.3.1. Con:
+      Using animals to test cosmetics is being restricted in many countries and it is likely that a global ban [21] will eventually occur. This does not mean that all animal testing will or should be banned.
+
+      1.1.3.2. Pro:
+      Cosmetic testing can be extremely painful and dangerous [22] for test animals, with few meaningful results to show for this suffering.
+
+    1.1.4. Con:
+    This logic is problematic since it could also be used to legitimize things that are generally seen as illegitimate.
+
+      1.1.4.1. Pro:
+      Various medical advances were made possible [23] as a result of experiments on humans, many of whom never agreed to participate or were not even aware of their participation. This ultimately benefited humans yet is seen as wrong.
+
+    1.1.5. Pro:
+    It is better to risk the life of an animal than the life of a human when testing potentially dangerous new products.
+
+      1.1.5.1. Con:
+      Ethical dilemmas [24] can often be solved by putting ourselves in the shoes of the other. If the roles were reversed, we would not want to be put through the procedures through which experimental animals are subjected.
+
+        1.1.5.1.1. Con:
+        It can be argued that those who support animal testing are empathizing with those who benefit tremendously from the products yielded by animal experimentation.
+
+          1.1.5.1.1.1. Con:
+          There is a difference between empathizing with experimental animals and human beneficiaries. With animal testing, human beings directly inflict pain and suffering upon animals, which is not the case when a lack of intervention fails to benefit humans.
+
+            1.1.5.1.1.1.1. Con:
+            A lack of intervention could be seen as a form of criminal negligence [25] if a life saving treatment could have been given to a suffering person.
+
+          1.1.5.1.1.2. Pro:
+          It is valid to empathize with humans who are saved from debilitating and deadly illnesses [26] spread by animals like mosquitoes, a species that has been extensively tested on [27].
+
+        1.1.5.1.2. Pro:
+        Empathic concern is associated with a welfare-orientation [28] toward animals.
+
+          1.1.5.1.2.1. Pro:
+          Conversely, animal cruelty is a risk factor for psychopathy [29], which is characterized by a lack of empathy.
+
+      1.1.5.2. Pro:
+      If not for animals, many people would have been unnecessarily sacrificed while testing new medicines.
+
+      1.1.5.3. Con:
+      This prioritizes the human's life over the life of the animal, which is wrong.
+
+        1.1.5.3.1. Con:
+        There is no objective law of nature that states this is wrong; it is merely an opinion held by a minority [30] of people.
+
+        1.1.5.3.2. Pro:
+        Human life is not superior to animal life, therefore putting animals at risk is just as wrong as putting humans at risk.
+
+      1.1.5.4. Pro:
+      It would be morally wrong for human researchers to experiment on humans when there is a risk of death or permanent injury.
+
+      1.1.5.5. Con:
+      The affirmation of what is 'better' in that situation has no rational basis.
+
+        1.1.5.5.1. Pro:
+        It is unfair for humans to assert what is better for them without animals having the ability to dispute this.
+
+          1.1.5.5.1.1. Pro:
+          It is unfair to risk the life of an animal over the one of a human; we should find a way to find cures to our medical problems in another way that is not dangerous for those animals.
+
+          1.1.5.5.1.2. Con:
+          Virtually everything about human life is unfair when compared to animals. Fairness has nothing to do with human-animal relations.
+
+            1.1.5.5.1.2.1. Pro:
+            It is unfair that most humans live in ideally constructed shelters, free from predators, with consistent access to food, water, and medicine. No wild animal has any of this.
+
+        1.1.5.5.2. Con:
+        It is rational for humans to take measures to ensure the survival and success of their species. This is a fundamental characteristic [31] of life itself.
+
+        1.1.5.5.3. Pro:
+        There exists no authority that can diminish the life of an animal for that of a human.
+
+          1.1.5.5.3.1. Con:
+          According to the Bible [32], humans have dominion over all living creatures.
+
+            1.1.5.5.3.1.1. Con:
+            The Bible is a poor authority on matters pertaining to ethics [33] or science [34] and should not be used to justify any human policymaking.
+
+          1.1.5.5.3.2. Pro:
+          Humans did not create animals; therefore, they cannot establish human lives as being more important than animal lives.
+
+  1.2. Pro:
+  Animal testing is no longer necessary, as there are better alternatives available.
+
+    1.2.1. Con:
+    There are no alternatives that accurately model all biological systems [35] of a living creature.
+
+      1.2.1.1. Pro:
+      In vitro and in silico testing are unable to replicate the complexity of a living organism.
+
+        1.2.1.1.1. Pro:
+        In vitro and in silico testing cannot be trusted as they do not correspond to the circumstances occurring around a living organism.
+
+        1.2.1.1.2. Pro:
+        In vitro and in silico testing can not replicate the effects of multi-generational studies [36] of lab animals.
+
+        1.2.1.1.3. Con:
+        These systems are becoming more reliable with the use of 3D modelling [37]. It is likely that this technology will continue to improve.
+
+      1.2.1.2. Con:
+      Tests can be conducted on human volunteers instead of animals.
+
+        1.2.1.2.1. Pro:
+        Human test subjects can earn money [38] through the process, which can help people with lower incomes.
+
+          1.2.1.2.1.1. Con:
+          Low income individuals should not be forced to undergo experimental scientific tests in order to make a living.
+
+            1.2.1.2.1.1.1. Con:
+            No one is forcing them. Becoming a test subject is voluntary and highly selective [39], similar to being a blood [40] or sperm [41] donor.
+
+        1.2.1.2.2. Pro:
+        Humans are more appropriate test subjects to test products that will be used on humans.
+
+        1.2.1.2.3. Con:
+        If no human volunteers, then scientists will be forced to use animals or abandon their work.
+
+        1.2.1.2.4. Con:
+        If a test results in harmful side effects, a person could be subjected to great pain or even death.
+
+      1.2.1.3. Pro:
+      Popular alternatives like organs-on-chips [42] cannot mimic complex biological systems like the nervous system, making pain management impossible to study.
+
+    1.2.2. Con:
+    Many of these alternatives require advanced technological capabilities [43] that might not be available in developing countries. Banning animal testing in these places would exacerbate scientific research inequalities in favor of wealthier countries.
+
+      1.2.2.1. Pro:
+      Basic scientific research in developing countries is often underfunded or completely ignored [44]. Animal testing is one way for scientists in these countries to participate in novel research.
+
+        1.2.2.1.1. Pro:
+        Many lower-income countries [45] do not allocate any funding for scientific research, nor do they have PhD programs in science that can cultivate a domestic scientific community. Any barriers to alleviating this disparity should be removed.
+
+      1.2.2.2. Con:
+      Wealthier countries could subsidize poorer countries' scientific research via technology transfers [46] and capacity building rather than making them experiment on animals.
+
+    1.2.3. Pro:
+    In vitro [47] and in silico [48] techniques are viable alternatives for animal testing.
+
+      1.2.3.1. Con:
+      In vitro and in silico testing can possibly reduce the need for animal testing in some circumstances but they are not yet viable replacements for animal testing.
+
+      1.2.3.2. Pro:
+      In vitro cell cultures are effective [49] at some scientific experiments currently using animal test subjects.
+
+        1.2.3.2.1. Con:
+        Cell cultures cannot mimic a drug's effect on multiple organ systems like the digestive system [50].
+
+      1.2.3.3. Pro:
+      In silico techniques [51] are preferable to animal testing in many ways.
+
+        1.2.3.3.1. Pro:
+        In silico testing is often cheaper [52] than using animal test subjects.
+
+          1.2.3.3.1.1. Con:
+          When conducting tests involving products with potentially life threatening side effects [53], accuracy should be paramount over costs.
+
+          1.2.3.3.1.2. Pro:
+          It is cost prohibitive to test on animals like chimpanzees [54], which can cost thousands of dollars per animal.
+
+        1.2.3.3.2. Pro:
+        Artificial intelligence [55] may become more capable of testing new products than animal test subjects in the near future.
+
+          1.2.3.3.2.1. Con:
+          For the pharmaceutical industry, it is likely that artificial intelligence will only be useful in developing new drugs [56]. They will still need to be tested on living creatures before going to market.
+
+          1.2.3.3.2.2. Pro:
+          Artificial intelligence has the the potential to reduce the need for animal tests by creating [57] new kinds of medical testing procedures.
+
+        1.2.3.3.3. Con:
+        There are significant limitations [58] about in silico testing that prevent its use in all applications.
+
+    1.2.4. Pro:
+    According to the the Humane Society of America, there are over 50 alternatives [59] to animal testing that can be safely implemented.
+
+      1.2.4.1. Con:
+      These alternatives would be more suitable as supplements to animal testing, rather than replacements.
+
+        1.2.4.1.1. Pro:
+        Scientists overwhelmingly support [60] the use of animal testing, implying that alternatives cannot be used as replacements on a practical level.
+
+      1.2.4.2. Pro:
+      Labs can use the eyes of animals already slaughtered for meat to test corneal irritability [61] instead of living animals.
+
+        1.2.4.2.1. Con:
+        Many animal rights activists argue [62] that animals should not be slaughtered for meat; thus, this would still be an immoral practice.
+
+      1.2.4.3. Pro:
+      The Fish Threshold Method [63] can substantially reduce the number of fish used for testing, thereby saving certain fish populations.
+
+  1.3. Pro:
+  Animal testing is unethical.
+
+    1.3.1. Con:
+    Animal testing is highly regulated [64]. This implies that the costs and benefits of animal testing were considered by those best suited to make this decision and that the practice was not deemed to necessitate an outright ban.
+
+      1.3.1.1. Pro:
+      Opposition to animal testing stems largely from emotion rather than an examination of the facts, as evidenced by findings that greater scientific knowledge [65] is associated with endorsement of animal use in research.
+
+        1.3.1.1.1. Con:
+        Emotion, particularly empathy, is essential to humane policymaking [66] and protecting basic rights, including those of animals.
+
+          1.3.1.1.1.1. Pro:
+          This is supported by the finding that pet ownership is associated with less-positive attitudes toward animal use [67], including in scientific research.
+
+            1.3.1.1.1.1.1. Con:
+            The association may not be causal. Indeed, positive attitudes toward animals may causally influence individuals to become pet owners.
+
+          1.3.1.1.1.2. Con:
+          While humane policymaking is important for social issues, scientific studies should not be based on emotions, but on the facts.
+
+        1.3.1.1.2. Pro:
+        Opposition to animal testing is more strongly directed toward animals that are perceived positively [68] than toward their less-attractive counterparts.
+
+          1.3.1.1.2.1. Pro:
+          Because of speciesism [69], replacing beloved species with less-popular, albeit scientifically interchangeable, species mitigates public outcry against animal testing.
+
+      1.3.1.2. Con:
+      Laws and regulations are created by humans and may, therefore, reflect anthropocentric biases that render them blind to the suffering inflicted on animals.
+
+      1.3.1.3. Pro:
+      There are extensive regulations on animal testing designed to protect animal welfare as far as possible.
+
+        1.3.1.3.1. Pro:
+        In the UK, those who test on animals require three different licenses [70].
+
+        1.3.1.3.2. Pro:
+        The Animal Welfare Act (AWA) [71] in the US sets out high animal welfare standards for lab animals.
+
+          1.3.1.3.2.1. Con:
+          Originally, laws put in place decades ago [72] made it compulsory for cosmetics and drugs to be tested on animals before these products were declared fit for human use. These laws were drafted to protect humans, regardless of their impact on the test animals.
+
+        1.3.1.3.3. Con:
+        These regulations may not be sufficiently enforced in many jurisdictions.
+
+          1.3.1.3.3.1. Pro:
+          Many developing countries do not have [73] sufficient regulations to protect against animal cruelty or do not properly enforce existing laws.
+
+      1.3.1.4. Con:
+      High regulation does not make animal testing acceptable, as animals are still under the control of humans.
+
+      1.3.1.5. Pro:
+      The Research Defence Society believes that animal testing is 'morally and ethically justified [74].'
+
+        1.3.1.5.1. Pro:
+        Without animal research, there would be "severe consequences for public health and medical research [75]."
+
+    1.3.2. Pro:
+    Animal testing violates animal rights [76].
+
+      1.3.2.1. Pro:
+      Growing recognition of animal rights [77] explains the emergence of movements such as veganism and lab-grown meat. Banning animal testing would be a step in a similar direction.
+
+        1.3.2.1.1. Con:
+        It must first be established that animal rights are valid and worthwhile to pursue before continuing to move in that direction.
+
+      1.3.2.2. Pro:
+      When humans decide the fate of animals in research environments, the animals' rights are taken away without any thought of their well-being or the quality of their lives.
+
+        1.3.2.2.1. Con:
+        Researchers and scientists put great thought and effort [78] into minimizing the harm done to animals.
+
+      1.3.2.3. Con:
+      The concept of animal rights is a legal construct invented by humans, and so they can be amended or removed if the need so requires. In the case of animal testing, sometimes it does.
+
+        1.3.2.3.1. Pro:
+        Animals do not have 'rights' in the wild. For example, a mouse does not have a right not to be eaten by a bird of prey.
+
+          1.3.2.3.1.1. Pro:
+          The majority of animal suffering [79] occurs in the wild. Humans have no moral or legal obligation to reduce this, as this suffering is a natural consequence of evolution.
+
+          1.3.2.3.1.2. Pro:
+          There are no laws that protect animals from animal violence the way there are laws that protect humans from human violence.
+
+      1.3.2.4. Pro:
+      As animals are sentient beings, humans have a moral imperative not to cause them pain.
+
+    1.3.3. Con:
+    According to utilitarianism [80], it is unethical not to test on animals if doing so will produce net positives for society.
+
+      1.3.3.1. Pro:
+      Utilitarianism is commonly used [81] in the field of public health to help the greatest number of people.
+
+      1.3.3.2. Con:
+      Utilitarianism has limits [82], as it could be used to justify the torture or sacrifice of a small number of individuals to save more individuals overall.
+
+    1.3.4. Pro:
+    Animal testing can negatively affect animals in severe ways. Many animals that are tested on die during the experiment or are euthanized after.
+
+      1.3.4.1. Con:
+      Since it is acceptable to kill billions [83] of animals for meat, it is acceptable to use them for animal testing.
+
+        1.3.4.1.1. Con:
+        The quality of life of animals used in animal agriculture is often much higher than those used for animal testing.
+
+          1.3.4.1.1.1. Pro:
+          Many farmed animals can roam relatively freely outdoors [84], in contrast to animals used in animal testing, who spend most of their life caged [85].
+
+          1.3.4.1.1.2. Con:
+          Many animals in factory farms live in cramped, horrible conditions [86] for their entire lives.
+
+      1.3.4.2. Con:
+      Most animals experience only minimal pain or brief discomfort when they are used in research.
+
+        1.3.4.2.1. Pro:
+        Research [87] shows that about 94% of all laboratory animals reported are not exposed to painful procedures or are given drugs to relieve any pain caused by a procedure.
+
+      1.3.4.3. Pro:
+      A large proportion of animal experiments cause the animals to suffer [88].
+
+      1.3.4.4. Pro:
+      Testing animals treats their lives as if they are dispensible.
+
+        1.3.4.4.1. Con:
+        Animal lives are dispensable in nature. This is a natural outcome of evolution.
+
+          1.3.4.4.1.1. Pro:
+          It is natural for baby sharks to eat their siblings [89] in the womb in order to ensure the survival of the fittest offspring.
+
+          1.3.4.4.1.2. Pro:
+          Animal parents frequently practice infanticide [90] for a variety of reasons. This renders these baby animal lives dispensable.
+
+          1.3.4.4.1.3. Con:
+          Just because animals are dispensable in nature doesn't mean that we should follow this practice. Humans should rise above nature.
+
+    1.3.5. Pro:
+    Animals are unable to consent to being tested.
+
+      1.3.5.1. Con:
+      Animals possess the ability to provide consent [91] through actions like play and cooperation.
+
+        1.3.5.1.1. Con:
+        What humans interpret as consent may be based on other motives, as animals are incapable of understanding the full consequence of any situation.
+
+      1.3.5.2. Pro:
+      Animals should not be harmed for human interest. They can't choose it, and it's evident that they probably don't want to be used in experiments. We should let them live in peace.
+
+      1.3.5.3. Con:
+      Consent does not apply to animals in the same way it applies to humans.
+
+        1.3.5.3.1. Pro:
+        Animals cannot consent to being put to sleep [92], yet this is regularly done and considered a humane option by most people.
+
+          1.3.5.3.1.1. Pro:
+          The vast majority of people would not agree to euthanize a suffering human without their consent, but they would also not agree to let a suffering animal continue to live in agony just because it can't consent to dying.
+
+        1.3.5.3.2. Pro:
+        Animals do not consent to being owned as pets, yet this is a widely accepted [93] practice.
+
+      1.3.5.4. Pro:
+      Humans are able to comprehend and agree to the potential harms of being tested on. Animals are unaware of the harms that may befall them as a result. This is unfair.
+
+        1.3.5.4.1. Con:
+        There are many examples of humans being unable to consent to medical procedures, and yet this is uncontroversial to most members of society.
+
+          1.3.5.4.1.1. Pro:
+          Babies are unable to consent to receiving a number of vaccines [94], but they are given them because it is beneficial for both them and society.
+
+          1.3.5.4.1.2. Pro:
+          Male babies are unable to consent to being circumcised [95], yet this is a common practice in many cultures.
+
+    1.3.6. Con:
+    Ethics should only be applied to relations between humans, not nature.
+
+      1.3.6.1. Pro:
+      If we had to apply ethics to animals and nature, we would be obliged to prevent animals from fighting amongst themselves for survival.
+
+        1.3.6.1.1. Pro:
+        -> See 1.3.2.3.1.
+
+        1.3.6.1.2. Con:
+        Animals do not choose to fight amongst themselves, as they do so through biological urges rather than free will [96]. Thus, the same ethical system does not apply.
+
+      1.3.6.2. Con:
+      This argument is a result of human's anthropocentric [97] view of the world, which is subject to much criticism.
+
+  1.4. Con:
+  Animal testing helps the field of veterinary medicine.
+
+    1.4.1. Pro:
+    Animal testing has been effective [98] in helping save endangered species.
+
+      1.4.1.1. Con:
+      Most of these species are endangered because of human activities [99]. Subjecting them to testing or order to save them from our own actions is not an appropriate solution.
+
+        1.4.1.1.1. Con:
+        Subjecting a few animals to testing in order to save a species as a whole is a worthy endeavor, regardless of the reason for their endangered status.
+
+      1.4.1.2. Pro:
+      Without animal testing, scientists would be unable to design methods that help endangered species reproduce [100] in captivity and the wild.
+
+    1.4.2. Con:
+    Animals do not need humanity's help to survive. They have been on the planet long before us [101] and will most likely outlast us [102].
+
+      1.4.2.1. Con:
+      Veterinary medicine is important in that it reduces individual animals' suffering [103], irrespective of a species' wider survival.
+
+      1.4.2.2. Pro:
+      Interfering with animals' health can disrupt the process of natural selection [104] that has led to the success of all species alive today.
+
+      1.4.2.3. Con:
+      Animals that are bred by us can live better by having their living conditions [105] improved, thanks to animal testing.
+
+        1.4.2.3.1. Con:
+        Some activists believe that the idea of breeding animals is itself an unethical practice [106].
+
+    1.4.3. Con:
+    Animal testing could be limited to the few cases where it would benefit the production of veterinary medicine, but eliminated elsewhere.
+
+      1.4.3.1. Con:
+      Testing on animals to help animals does not address some of the fundamental ethical concerns [107] of the practice, and therefore it should be stopped.
+
+      1.4.3.2. Pro:
+      Animal testing would be significantly reduced [108] if non-animal related tests were ended.
+
+        1.4.3.2.1. Con:
+        This would suggest that the outcomes [109] of animal testing would also be significantly reduced, which would have implications for human health.
+
+    1.4.4. Pro:
+    A significant number of vaccines and treatments [110] for animals have been developed through animal testing.
+
+      1.4.4.1. Pro:
+      Animals that live in captivity with access to medicine and food produced from animal research tend to live longer [111] than their wild counterparts.
+
+        1.4.4.1.1. Con:
+        Living longer is not necessarily better if an animal is kept in captivity their whole life.
+
+      1.4.4.2. Con:
+      If these vaccines and treatments were developed by subjecting test animals to abuse, then the ends do not justify the means.
+
+        1.4.4.2.1. Pro:
+        Scientists often do not use the results of inhumane experiments [112] on humans to further their research. The same standard should apply to animals.
+
+        1.4.4.2.2. Con:
+        Virtually every aspect of scientific research was based on some kind of unethical experimentation [113] or practice in the past. It is both impossible and immoral to ignore all scientific results that disagree with our modern conception of morality.
+
+      1.4.4.3. Pro:
+      Similar to humans, animals often need blood during surgeries, which is why animal blood banks [114] have been established after testing this procedure on animals.
+
+    1.4.5. Pro:
+    Testing on animals is necessary to advance treatment for the same species.
+
+      1.4.5.1. Con:
+      If this argument is true, then human products should be tested on humans instead of animals.
+
+        1.4.5.1.1. Con:
+        Human products are tested [115] on humans. They are just tested on animals first to ensure there are no obviously harmful side effects.
+
+        1.4.5.1.2. Pro:
+        Testing human products on humans would save millions of animal lives each year.
+
+          1.4.5.1.2.1. Con:
+          This would obviously result in many human lives being lost to testing instead of animals. Most people would consider this a much worse option.
+
+      1.4.5.2. Con:
+      Most animals have the same or similar organ systems [116]. It is possible to get an idea of how these systems will react by testing on simpler species like mice rather than more complex species like dogs or chimps.
+
+        1.4.5.2.1. Con:
+        There is an entire field of science called comparative anatomy [117] that is dedicated to studying the anatomical differences between animal species.
+
+      1.4.5.3. Pro:
+      In order to understand how certain pharmaceuticals affect species differently, testing on these species is necessary.
+
+        1.4.5.3.1. Pro:
+        Carprofen (Rimadyl) [118], for example, is approved for dogs but can have more adverse effects on cats. Without testing on both cats and dogs, more cats could suffer.
+
+Sources:
+[1] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4594046/
+[2] https://www.rmg.co.uk/stories/topics/what-was-first-animal-space
+[3] https://med.stanford.edu/animalresearch/why-animal-research.html
+"Animals are susceptible to many of the same health problems as humans – cancer, diabetes, heart disease, etc."
+[4] https://med.stanford.edu/animalresearch/why-animal-research.html
+[5] http://www.diabetesandenvironment.org/home/mice
+[6] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4594046/
+"The resulting evidence suggests that the collective harms and costs to humans from animal experimentation outweigh potential benefits and that resources would be better invested in developing human-based testing methods."
+[7] https://consumer.healthday.com/b-2-4-vaccine-saved-49-million-lives-mostly-children-over-past-two-decades-2650232743.html
+"They're medical miracles: A new report finds that vaccines against 10 major diseases prevented 37 million deaths between 2000 and 2019 in low- and middle-income countries worldwide, with young children benefiting most."
+[8] https://fbresearch.org/medical-advances/animal-research-achievements/
+"The smallpox vaccine was the first ever vaccination and began live, attenuated vaccines with living microbes as a possible cure for other diseases like measles and chickenpox. Vaccines like these are so widespread now that they are easy to take for granted, but without the use of animals in research they would not be a possibility. Without animal research, smallpox would still be a disease affecting masses of people rather than a not-so-distant memory."
+[9] https://www.psychologytoday.com/us/blog/animal-emotions/201212/fact-testing-drugs-animals-does-not-work-help-humans
+[10] https://www.npr.org/sections/health-shots/2017/05/09/527575055/one-third-of-new-drugs-had-safety-problems-after-fda-approval
+"The Food and Drug Administration is under pressure from the Trump administration to approve drugs faster, but researchers at the Yale School of Medicine found that nearly a third of those approved from 2001 through 2010 had major safety issues years after the medications were made widely available to patients."
+[11] https://www.drugwatch.com/fda/recalls/
+"On average, about 4,500 drugs and devices are pulled from U.S. shelves each year. The recalled products have U.S. Food and Drug Administration (FDA) approval and in many cases, are widely ingested, injected or implanted before being recalled."
+[12] https://www.ncbi.nlm.nih.gov/books/NBK218267/
+"Animal experimentation is an essential component of biomedical and behavioral research, a critical part of efforts to prevent, cure, and treat a vast range of ailments. As in the past, investigators are using animals to learn about the most widespread diseases of the age, including heart disease and cancer, as well as to gain basic knowledge in genetics, physiology, and other life sciences. Animals are also needed to combat new diseases, of which acquired immune deficiency syndrome (AIDS) is currently the most prominent example. At the same time, behavioral researchers are drawing on animal studies to learn more about such major causes of human suffering as mental illness, drug addiction, and senility."
+[13] https://fbresearch.org/medical-advances/animal-research-achievements/
+[14] https://en.wikipedia.org/wiki/Toxicology_testing
+[15] https://www.lonestar.edu/stopanimaltesting.htm
+"Two of the most commonly used toxicity tests are the Draize test and the LD50 test, both of which are infamous for the intense pain and suffering they inflect upon experimental animals. In the Draize test the substance or product being tested is placed in the eyes of an animal (generally a rabbit is used for this test); then the animal is monitored for damage to the cornea and other tissues in and near the eye. This test is intensely painful for the animal, and blindness, scarring, and death are generally the end results. The Draize test has been criticized for being unreliable and a needless waste of animal life. The LD50 test is used to test the dosage of a substance that is necessary to cause death in fifty percent of the animal subjects within a certain amount of time."
+[16] https://www.toxicology.org/pubs/docs/air/AIR_Final.pdf
+"Using animals in experiments is critical because such complexity cannot be duplicated in cell culture or in nonliving systems. For example, toxicity can be influenced by the speed with which the substance enters the system, how the liver and other organs change it and how it is taken up by and interacts with various
+body tissues. Some of the response is influenced by the tissue characteristics (e.g., liver is different
+than kidney tissue). [...] 
+In many cases, laboratory tools simply cannot duplicate these complicated phenomena. Ultimately, animal testing is the best method to detect effects such as cancer and birth defects."
+[17] https://web.archive.org/web/20080227041442/http://ethics.ucsd.edu/journal/2006/readings/Animal_Testing_More_than_a_cosmetic_change.pdf
+[18] https://web.archive.org/web/20080227041442/http://ethics.ucsd.edu/journal/2006/readings/Animal_Testing_More_than_a_cosmetic_change.pdf
+[19] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4594046/
+"The inability to reproduce the disease in animals so that it is congruent in relevant respects with human stroke has contributed to a high failure rate in drug development. More than 114 potential therapies initially tested in animals failed in human trials."
+[20] https://www.humanesociety.org/resources/cosmetics-testing-faq
+[21] https://www.unilever.com/news/news-search/2022/supporting-a-future-global-ban-on-animal-testing-for-cosmetics/
+[22] https://www.finehomesandliving.com/featured/cosmetic-animal-cruelty-the-good-the-bad-and-the-ugly/article_22f3191b-8ef2-50a6-962a-c540748a9b43.html
+"The animals most frequently used are mice, rats, rabbits and guinea pigs. In these tests for cosmetic products, they suffer through evaluations for skin irritation, eye irritation and any kind of toxicity. This in turn can cause severe damage to the animal, or worse—death."
+[23] https://www.bbc.com/future/article/20190723-the-ethics-of-using-nazi-science
+[24] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1734129/
+"The best guide to ethical behaviour is empathy—putting oneself in the potential victim's shoes. Again to be consistent, we should empathise with all who may be adversely affected by our behaviour. By this yardstick, too, animal experiments fail the ethical test."
+[25] https://www.shouselaw.com/ca/defense/laws/criminal-negligence/
+"Criminal negligence refers to conduct in which a person ignores a known or obvious risk, or disregards the life and safety of others."
+[26] https://www.cdc.gov/niosh/topics/outdoor/mosquito-borne/default.html
+"Mosquito-borne diseases are those spread by the bite of an infected mosquito. Diseases that are spread to people by mosquitoes include Zika virus, West Nile virus, Chikungunya virus, dengue, and malaria."
+[27] https://www.smithsonianmag.com/smart-news/first-us-open-air-test-of-genetically-modified-mosquitoes-deemed-a-success-180979960/
+[28] https://www.researchgate.net/publication/233493939_Empathy_and_attitudes_to_animals
+[29] https://www.psychologytoday.com/intl/blog/in-excess/201611/the-psychology-animal-torture
+[30] https://fbresearch.org/polls/
+"Fifty-six percent of U.S. adults said medical testing with animals is morally acceptable in Gallup’s annual Values and Beliefs poll from May 2020, which is up from 51% in 2019 but down from 66% in 2005."
+[31] https://flexbooks.ck12.org/cbook/cbse-biology-class-10/section/1.1/related/lesson/characteristics-of-life-advanced-bio-adv/
+"Living things know what is going on around them, and respond to changes in the environment. An adaptation refers to the process of becoming adjusted to an environment. Adaptations may include structural, physiological, or behavioral traits that improve an organism's likelihood of survival, and thus, reproduction."
+[32] https://biblehub.com/genesis/1-26.htm
+"Then God said, “Let us make mankind in our image, in our likeness, so that they may rule over the fish in the sea and the birds in the sky, over the livestock and all the wild animals, and over all the creatures that move along the ground.”"
+[33] https://www.vocativ.com/news/309748/all-the-people-god-kills-in-the-bible/index.html
+[34] https://rationalwiki.org/wiki/Biblical_scientific_errors
+[35] https://www.thoughtco.com/animal-organ-systems-4101795
+[36] https://pubmed.ncbi.nlm.nih.gov/1303033/
+"The possible enhancement of the chemical's impact along the generations and the use of apical endpoints (fertility, pup mean weight and survival, etc.) make multigeneration tests apt to reveal the cumulative action of minor, detrimental hits. Therefore, they appear especially important in the safety assessment of chemicals not expected to be markedly toxic, like many veterinary drugs or feed additives."
+[37] https://www.frontiersin.org/articles/10.3389/fmolb.2020.00033/full
+[38] https://www.theguardian.com/money/2022/apr/16/clinical-trials-how-taking-the-pills-may-pay-those-bills
+[39] https://www.citizen.org/news/what-you-need-to-know-before-becoming-a-human-subject-in-a-clinical-trial/
+[40] https://www.redcrossblood.org/donate-blood/how-to-donate/eligibility-requirements.html
+[41] https://www.mayoclinic.org/tests-procedures/sperm-donation/about/pac-20395032
+[42] https://www.medica-tradefair.com/en/News/Topic_of_the_Month/Older_Topics_of_the_Month/Topics_of_the_Month_2019/Organ-on-a-chip/Organ-on-a-chip_systems_limited_validity
+"What’s more, the chips can so far not be used as it pertains to the nervous system, making it impossible to study any pain management or medication options. Complexity is our limitation in this setting: we are unable to represent the body as such, but only various organ-specific functions."
+[43] https://crueltyfreeinternational.org/about-animal-testing/alternatives-animal-testing
+"Human cells have been used to create innovative little devices called “organs-on-chips”. These can be used instead of animals to study biological and disease processes, as well as drug metabolism. Devices have already been produced that accurately mimic the lung, heart, kidney and gut. The ultimate goal is to use these chips to create a whole “human-on-a-chip”."
+[44] https://www.nature.com/articles/534007a
+"Besides the fact that it has less economic value, basic science is not encouraged in developing countries because it is expensive. Almost all such countries allocate less than 1% of gross domestic product to scientific research. In 2016, the grant from Indonesia's Ministry of Research and Technology for a research project rarely exceeded US$100,000 — not enough to buy cutting-edge laboratory equipment. We see a similar picture in other developing countries, including many in Africa."
+[45] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1298969/
+"In Ecuador, for example, only 0.05% of the national budget is dedicated to research (Wagner et al, 2001), and virtually no PhD programmes are offered in Central America, with the exception of Costa Rica."
+[46] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1298969/
+"The phrases 'technology transfer' and 'scientific capacity building' are two of the many used to describe scientific partnerships between developed and developing countries. This is an extremely rich and fascinating process that is very complex and often oversimplified. It is undoubtedly an essential interaction."
+[47] https://en.wikipedia.org/wiki/In_vitro
+"In vitro (meaning in glass, or in the glass) studies are performed with microorganisms, cells, or biological molecules outside their normal biological context."
+[48] https://en.wikipedia.org/wiki/In_silico
+"In biology and other experimental sciences, an in silico experiment is one performed on computer or via computer simulation."
+[49] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7149418/
+[50] https://www.frontiersin.org/articles/10.3389/fbioe.2019.00144/full
+[51] https://www.cosmeticsbusiness.com/news/article_page/What_is_in_silico_testing/156063
+[52] https://pubmed.ncbi.nlm.nih.gov/20017578/
+"Advantages of in silico methods include: the possible study of hypothetical compounds; their low cost; and the fact that such virtual experiments are typically based on human data, thus making the question of interspecies transferability obsolete."
+[53] https://prescriptiondrugs.procon.org/fda-approved-prescription-drugs-later-pulled-from-the-market/
+[54] https://www.ncbi.nlm.nih.gov/books/NBK109746/
+"Government has also made multimillion-dollar contributions to some facilities for long-term care of some animals, and in addition, researchers have paid use fees up to $55,000-66,000 per animal."
+[55] https://www.sartorius.com/en/knowledge/science-snippets/the-trending-role-of-artificial-intelligence-in-the-pharmaceutical-industry-599278
+[56] https://pharmanewsintel.com/news/ai-in-the-pharma-industry-current-uses-best-cases-digital-future
+[57] https://hbr.org/2018/03/using-ai-to-invent-new-medical-tests
+[58] https://proventainternational.com/a-critical-evaluation-of-the-advantages-and-limitations-of-in-silico-methods-in-clinical-research/
+"One of the main limitations of pharmacophore-LBDD (pharmacophore, meaning the molecular unit responsible for specific biological interaction) is the complexity of molecular dynamics. This method is computationally-demanding and dependent on the size of the simulated systems, with analysis time ranging from hundreds of nanoseconds to microseconds. The issue with this is the limited time period, which is often too short to analyse protein folding – which can range from milliseconds to seconds. As a result, this can lead to “inadequate sampling” of protein conformations."
+[59] https://www.humanesociety.org/resources/alternatives-animal-tests
+[60] https://www.theguardian.com/uk/2005/aug/25/science.animalwelfare
+[61] https://iovs.arvojournals.org/article.aspx?articleid=2638196
+"The portable OCT system is a useful approach for in situ, postmortem corneal examination, and may be potentially applied for the selection of donor cornea in transplantology and the determination of post-mortem intervals in forensic medicine."
+[62] https://animalequality.org/news/why-factory-farming-is-the-largest-cause-of-animal-abuse-in-history/
+[63] https://www.nc3rs.org.uk/our-portfolio/applying-threshold-approach-fish-acute-toxicity-studies
+"However, an alternative method is to apply a “threshold approach”. This approach means that an initial test is carried out in fish at one concentration, which is calculated based on the results of Daphnia and algae toxicity tests, and the full concentration response is only triggered if mortality is observed at this threshold concentration."
+[64] https://fbresearch.org/animal-care/animal-testing-regulations/
+[65] https://www.pewresearch.org/science/2015/07/01/chapter-7-opinion-about-the-use-of-animals-in-research/
+"College graduates, especially those with a postgraduate degree and those who studied science in college, tend to express more support for using animals in scientific research than do those with less education. Similarly, those with more general knowledge about science are more likely than those with less knowledge to favor the use of animals in scientific research."
+[66] https://www.google.com/search?client=firefox-b-d&q=empathy+in+policymaking
+"Empathy is the ability to understand and share the feelings of others. Channeling empathy into the policymaking process means intentionally seeking a deep understanding of the lived experiences of those a policy will affect to inform how that policy is designed."
+[67] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227948
+"Participants reporting pet ownership had a more favourable attitude toward animals and were less likely to endorse their use for medical and basic science research, pest control and other cultural practices."
+[68] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227948
+"Participants overall disagreed with the use of rabbits, monkeys, badgers, tree shrews (survey 1), chimpanzees, dogs, dolphins and parrots (survey 2), but were neutral about the use of rats, mice, pigs, octopus, chickens, zebrafish (survey 1), carp, chickens, pigs, pigeons, rabbits and rats (survey 2)."
+[69] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227948
+"[T]he use of pigs in place of dogs has been found to attract reduced criticism."
+[70] https://www.gov.uk/guidance/research-and-testing-using-animals
+"Three licences are required by the Animals (Scientific Procedures) Act 1986 (ASPA) before testing on animals is allowed. The 3 licences needed are:
+
+ personal licence for each person carrying out procedures on animals
+ project licence for the programme of work
+ establishment licence for the place at which the work is carried out"
+[71] https://fbresearch.org/animal-care/animal-testing-regulations/
+"The U.S. Department of Agriculture (USDA) has set forth federal regulations governing the care and use of laboratory animals in biomedical research that are more extensive than those covering human subjects. The federal law called the Animal Welfare Act (AWA) sets high standards of care for lab animals with regard to their housing, feeding, cleanliness, ventilation and medical needs. It also requires the use of anesthesia or analgesic drugs for potentially painful procedures and during post-operative care. Most importantly, research institutions are required – by law – to establish an Institutional Animal Care and Use Committee (IACUC) to oversee all work with animals."
+[72] https://www.peta.org/issues/animals-used-for-experimentation/animals-used-experimentation-factsheets/government-required-animal-testing-overview/
+"Government regulations in many countries require toxicity testing on animals as a condition for the importation or sale of pesticides, industrial chemicals, drugs, medical devices, vaccines, genetically modified foods, and some consumer products. Depending on the product type, its likely toxicity, and the degree of anticipated human or environmental exposure, tests using hundreds or thousands of animals may be required by law."
+[73] https://www.ourwoke.com/post/animal-abuse-in-developing-countries
+"However, in developing countries animals are often abused and treated poorly. This may be due to the fact that laws and legislation have not been put in place to protect animals and prevent cruelty. But sometimes, laws have been put in place, except they are not enforced, leaving animals to suffer."
+[74] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2002542/
+[75] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2002542/
+"The benefits of animal research have been enormous and it would have severe consequences for public health and medical research if it were abandoned"
+[76] https://www.lonestar.edu/stopanimaltesting.htm
+[77] https://goveganworld.com/vegan-rights/
+[78] https://www.forskningsetikk.no/en/guidelines/science-and-technology/ethical-guidelines-for-the-use-of-animals-in-research/
+[79] https://en.wikipedia.org/wiki/Wild_animal_suffering
+[80] https://www.britannica.com/topic/utilitarianism-philosophy
+[81] https://peh-med.biomedcentral.com/articles/10.1186/s13010-019-0074-7
+"We find that while fallible, utilitarianism is usually superior to the alternatives. This is primarily because efficiency – the maximization of health benefits under a budget constraint – is itself an important ethical value."
+[82] https://ethicsunwrapped.utexas.edu/glossary/utilitarianism
+"Utilitarianism also has trouble accounting for values such as justice and individual rights. For example, assume a hospital has four people whose lives depend upon receiving organ transplants: a heart, lungs, a kidney, and a liver. If a healthy person wanders into the hospital, his organs could be harvested to save four lives at the expense of one life. This would arguably produce the greatest good for the greatest number. But few would consider it an acceptable course of action, let alone the most ethical one.
+
+So, although utilitarianism is arguably the most reason-based approach to determining right and wrong, it has obvious limitations."
+[83] https://faunalytics.org/global-animal-slaughter-statistics-and-charts/
+[84] https://www.vox.com/future-perfect/2019/1/30/18197688/organic-cage-free-wild-caught-certified-humane
+[85] https://journals.sagepub.com/doi/pdf/10.1258/002367706777611488
+"p.217"
+[86] https://animalclock.org/
+"8 by 10 inches
+(20 × 25 cm)
+
+Amount of space in which battery caged egg-laying hens spend their entire lives, unable to spread their wings."
+[87] https://www.nap.edu/read/10089/chapter/12
+[88] https://www.peta.org/issues/animals-used-for-experimentation/animal-testing-101/
+[89] https://metro.co.uk/2019/07/11/not-baby-shark-thinking-tiger-sharks-hunt-eat-womb-bloody-scenes-10183245/
+"In a clip from the National Geographic programme Cannibal Sharks, which will form part of their Sharkfest series this summer, it is revealed that shark cannibalism begins in the womb.
+
+Female sand tiger sharks have two wombs and often conceives six or seven embryos in each womb at once, often sired by different fathers, but they only give birth to two shark pups.
+
+While scientists were previously baffled, new technology has revealed that as soon as the oldest embryo develops eyes and teeth, it hunts and kills its siblings in the womb."
+[90] https://www.nationalgeographic.com/science/article/140328-sloth-bear-zoo-infanticide-chimps-bonobos-animals
+[91] https://www.hopeferdowsian.com/the-meaning-and-importance-of-consent-for-people-and-animals/
+"Like many vulnerable humans, animals are capable, though often deprived, of making informed decisions about their lives. Animals can express assent and dissent, but we rarely respect their personal sovereignty in ways that acknowledge their aptitude for making choices. Play and cooperation among animals are examples of how animals can express consent with one another, but we don’t speak the languages of other animals, and they typically don’t speak ours."
+[92] https://pets.webmd.com/what-happens-put-pet-to-sleep
+[93] https://www.gfk.com/insights/mans-best-friend-global-pet-ownership-and-feeding-trends
+[94] https://www.cdc.gov/vaccines/schedules/hcp/imz/child-adolescent.html
+[95] https://kidshealth.org/en/parents/circumcision.html
+"Most circumcisions are done during the first 10 days (often within the first 48 hours) of a baby's life. They're done either in the hospital by the pediatrician, family doctor, or obstetrician, or, for some religious ritual circumcisions, at home. The doctor will discuss the procedure and the possible risks with the baby's parents."
+[96] https://www.philosophersmag.com/essays/38-do-animals-have-free-will
+[97] https://www.oxfordbibliographies.com/view/document/obo-9780199830060/obo-9780199830060-0073.xml
+"Anthropocentrism refers to a human-centered, or “anthropocentric,” point of view. In philosophy, anthropocentrism can refer to the point of view that humans are the only, or primary, holders of moral standing."
+[98] https://fbresearch.org/animal-research-helps-endangered-species/
+[99] https://www.nature.com/articles/d41586-019-01448-4
+[100] https://www.smithsonianmag.com/smithsonian-institution/new-artificial-insemination-technique-successfully-breeds-critically-endangered-scimitar-horned-oryx-180969588/
+[101] https://www.newscientist.com/article/dn17453-timeline-the-evolution-of-life/
+[102] https://mashable.com/article/will-cockroaches-inherit-earth
+[103] https://www.fda.gov/animal-veterinary/animal-health-literacy/get-facts-about-pain-relievers-pets
+[104] https://education.nationalgeographic.org/resource/natural-selection
+[105] https://naturalsciences.ch/animal-experimentation-explained/benefits/veterinary_medicine
+"Experiments to improve animal housing conditions must also be carried out with living animals. If, for example, new aviaries for keeping chickens in groups are being tested with the intention of increasing the welfare of the chickens, this cannot be simulated with computers, for example. Only the chickens housed in the test housing can show by their reaction to the new equipment to be tested whether it has a positive effect on their social and laying behaviour."
+[106] https://eacww.com/Unethical-Breeding-of-Animals~193
+[107] https://www.bbc.co.uk/ethics/animals/using/experiments_1.shtml
+[108] https://journals.sagepub.com/doi/full/10.1177/0261192919899853
+"We further extrapolated this estimate to obtain a more comprehensive final global figure for the number of animals used for scientific purposes in 2015, of 192.1 million. This figure included animals killed for their tissues, normal and genetically modified (GM) animals without a harmful genetic mutation that are used to maintain GM strains and animals bred for laboratory use but not used."
+[109] https://fbresearch.org/medical-advances/animal-research-achievements/
+"Research in cows helped create the world’s first vaccine, which in turn helped end smallpox. Studies with monkeys, dogs, and mice led to the polio vaccine. Drugs used to combat cancer, HIV/AIDS, Alzheimer’s, hepatitis, and malaria would not have been possible without research with primates."
+[110] https://www.aboutanimaltesting.co.uk/veterinary-medicine-animal-testing.html
+"Treatments range from improving current vaccines for dogs to developing effective cancer drugs for cats. Some of the notable treatments that were developed because of animal testing include ones for diseases such as rabies, anthrax, tuberculosis and feline immunodeficiency virus. In particular, vaccines are an important treatment for pets. Many diseases such as hepatitis can reach epidemic proportions if left unchecked. Through the use of animal testing, vaccines have been developed to safeguard against the development and spread of these diseases. This means that enormous numbers of animals have their lives saved by the use of vaccines."
+[111] https://www.dvm360.com/view/most-mammals-live-longer-in-zoos-than-in-the-wild
+"More than 80% of the mammal species analyzed—and all carnivores—lived longer in captivity than in the wild. The effect was most pronounced in smaller animals with short life spans and high mortality rates in the wild. Living in zoos had less effect on longevity and mortality rates in species with naturally longer life spans and lower mortality rates."
+[112] https://theconversation.com/is-it-ethical-to-use-data-from-nazi-medical-experiments-39928
+"Use of data generated by the Nazis from the deadly phosgene gas experiments has also been considered, and rejected by the US Environmental Protection Agency, even though it could have helped save lives of those accidentally exposed."
+[113] https://www.bbc.com/future/article/20190723-the-ethics-of-using-nazi-science
+"There are few corners of scientific progress that are not tainted at some point in their history by immoral or unethical behaviour. Physics, biology, zoology, medicine, psychology, vaccine science, anthropology, genetics, nutrition, engineering: all are rife with discoveries made in circumstances that can be described as unethical, even illegal."
+[114] https://naturalsciences.ch/animal-experimentation-explained/benefits/veterinary_medicine
+"As with human surgery, animals sometimes need blood infusions during surgery if they have lost a large amount of blood during the procedure. That is why there are blood banks for dogs, for example, for which dogs donate blood. Experimental permits are also required for these blood collections from the donor animals, as the collection of samples is also considered an animal experiment in Switzerland. Patient dogs benefit from these animal experiments."
+[115] https://www.fda.gov/patients/drug-development-process/step-3-clinical-research
+[116] https://www.thoughtco.com/animal-organ-systems-4101795
+[117] https://www.britannica.com/science/comparative-anatomy
+[118] https://veterinarypartner.vin.com/default.aspx?pid=19239&id=4951499

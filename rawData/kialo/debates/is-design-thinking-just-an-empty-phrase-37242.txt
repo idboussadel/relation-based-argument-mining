@@ -1,0 +1,356 @@
+Discussion Name:
+Is Design Thinking just an empty phrase?
+
+1. Thesis:
+Design Thinking is an empty phrase.
+
+  1.1. Con:
+  Design Thinking has a range of other benefits and is seen to be highly effective across a multitude of disciplines.
+
+    1.1.1. Pro:
+    Design Thinking is a tried-and-tested methodology [1] that has been used to address a real-world problems.
+
+      1.1.1.1. Pro:
+      The CEOs of Spring Health, Polak and Jacob Mathew, utilized principles of design thinking to deliver clean water [2] to rural villages in India.
+
+        1.1.1.1.1. Con:
+        Although Spring Health were guided by a design thinking approach, in practice the steps they took resemble pre-existing methodologies in applied anthropology [3], such as interviewing the local community about their needs and concerns.
+
+      1.1.1.2. Con:
+      Design Thinkers tackling real world prolempls have tied themselves tin knots, adding more hexagons, more feedback loops and more layers to the point of absurdi [4]ty [5].
+
+        1.1.1.2.1. Pro:
+        As if to reaffirm the disparity between theory and practice [6], the d.school published a Medium post [7] at the end of 2019, where they announced their intent to teach “without any trace of the beloved hexagons”, reflecting that “design isn’t a process”, and ostensibly reneging on the core tenet of Design Thinking as it wrestles to shake the grasp of reality.
+
+      1.1.1.3. Pro:
+      During the ideation stage, ideas are documented by companies. Once they have a design, they can continue to use the template for other projects.
+
+        1.1.1.3.1. Con:
+        The ideation stage is no different to the metaphorical 'drawing board'. The fact it is useful is not unique to the Design Thinking approach.
+
+      1.1.1.4. Con:
+      Design Thinking can be detrimental to the creative process [8].
+
+        1.1.1.4.1. Pro:
+        Designers within the Design Thinking process may have to spend a huge proportion of time [9] teaching others on their teams who do not have a creative insight.
+
+        1.1.1.4.2. Con:
+        Design Thinking promotes the ideation of innovative [10] solutions, it is a method that nourishes the creative process.
+
+        1.1.1.4.3. Con:
+        Cognitive science [11] suggests that some components of Design Thinking can augment the creative process.
+
+    1.1.2. Con:
+    Design skills are not domain independent. One needs experience in designing with particular design materials to apply Design Thinking properly. So not everybody can apply this methodology.
+
+      1.1.2.1. Pro:
+      Deep knowledge of the materials at hand, be they physical, [12] digital or virtual, allows for good designers to not simply solve problems, but to do so with finesse, with an eye on implications, impact and extensibility.
+
+      1.1.2.2. Con:
+      Those who do not have a creative technical source do not have to adopt design thinking.
+
+      1.1.2.3. Pro:
+      Design Thinking requires the development of core technical skills, through adaptive expertise. As such, individuals must be trained to effectively perform design thinking.
+
+      1.1.2.4. Pro:
+      It is quite common for designers who switch field (from industrial to ux design for example) to perform at a lower level until they have mastered the new materials and patterns.
+
+      1.1.2.5. Pro:
+      In Eastern cultures creativity is initially trained and refined through imitation. In design schools this is commonly achieved through basic skills in the first year.
+
+        1.1.2.5.1. Pro:
+        Knowledge of particular solutions that are common in a design field (the solution repertoire [13]) is considered an essential element of design education.
+
+          1.1.2.5.1.1. Pro:
+          One cannot solve architectural problems without having some grasp of structural mechanics and building regulations.
+
+      1.1.2.6. Con:
+      Rather than technical skills, Design Thinking requires soft skills [14] such as empathy or creativity. It requires the ability to connect with users and understand their true needs.
+
+      1.1.2.7. Con:
+      Design Thinking - defined by Herbert Simon as "changing an existing state into a preferred one" - has substance because it applies to disciplines not traditionally associated with design.
+
+        1.1.2.7.1. Con:
+        Its broad applicability to other disciplines could be seen as good evidence that it is nebulous and indefinable, and thus an empty phrase.
+
+    1.1.3. Pro:
+    There are many different ways to think, so to specify a given protocol offers unique value and compensates for often missed steps.
+
+      1.1.3.1. Con:
+      There are many ways to solve problems, not just 'design'.
+
+        1.1.3.1.1. Con:
+        'Design Thinking' does not mean "design" in its vocational sense, but rather a methodology that reliably produces innovative solutions [15], irrespective of what those are.
+
+        1.1.3.1.2. Con:
+        Design thinking is not considered the only way to solve a problem, but rather an option of addressing a specific set of problems.
+
+          1.1.3.1.2.1. Pro:
+          One specific set of problems where design thinking is often utilized is with 'wicked problems [16]'.
+
+          1.1.3.1.2.2. Pro:
+          Design thinking is not a mandatory process. One can choose to adopt it, or not, to solve a problem.
+
+          1.1.3.1.2.3. Con:
+          Design thinking is currently treated as a ''silver bullet' suggesting other approaches are less viable.
+
+        1.1.3.1.3. Pro:
+        Many companies [17] are successful at problem-solving without using Design Thinking at all.
+
+        1.1.3.1.4. Con:
+        One cannot conclude that Design Thinking is an empty concept or phrase just because there are alternative problem-solving methods.
+
+    1.1.4. Pro:
+    This is especially true as many areas of research are becoming increasingly interdisciplinary.
+
+    1.1.5. Pro:
+    Anyone providing a product or service can benefit [18] from using design thinking.
+
+      1.1.5.1. Pro:
+      Design thinking can be applied in parts to structure innovative thinking, and thus can be used in a range of contexts.
+
+      1.1.5.2. Pro:
+      Design thinking can help ​businesses [19] to have deeper empathy for the customers they serve but figuring out their complex problems.
+
+      1.1.5.3. Pro:
+      Design Thinking can be used to improve the quality of psychological interventions [20].
+
+      1.1.5.4. Pro:
+      Design Thinking can also be used to solve community [21] problems.
+
+      1.1.5.5. Con:
+      Most Design Thinking projects will span a number of months [22] meaning that the method will inevitably not be suitable for every project or product, some of which may need to be actioned within a tight time frame.
+
+      1.1.5.6. Pro:
+      Design thinking is instrumental in understanding the viewpoint [23] of your target market or user.
+
+    1.1.6. Con:
+    Design Thinking is not easily transferrable to different disciplines. It requires support [24] at various levels of the company (including management) and most likely a significant change in their methods as company's will likely suffer from inertia.
+
+  1.2. Pro:
+  Though marketed as innovative, Design Thinking is just new terminology for a design process that has been known for years.
+
+    1.2.1. Con:
+    Being inclusive of other tried and true methods should be common as design methodology evolves, even expected. Methodologies aren't formed in a vacuum.
+
+    1.2.2. Con:
+    Design thinking propagates a very superficial conception of 'design'. Trained designers tend to dislike design thinking. [25]
+
+      1.2.2.1. Pro:
+      Designers argue design crit is central in design but is lacking in design thinking materials.
+
+      1.2.2.2. Pro:
+      The design thinking movement loves gadgets, but forgets the hardcore innovation beneath that makes those gadgets work.
+
+        1.2.2.2.1. Pro:
+        The iPhone is a icon of the power of design, but none of its core technologies were devised by design thinking.
+
+          1.2.2.2.1.1. Con:
+          Apple's iPhone was considered through a design thinking process. While the underlying tech may not have originated in that manner, the methods by which it was combined, enhanced and provided to the user [26] was.
+
+        1.2.2.2.2. Pro:
+        Social innovations that are created trough design thinking do not change the world radically while standing up to deeply felt injustice does.
+
+      1.2.2.3. Pro:
+      Design cognition literature [27] describes 'handling ill structured problems', 'solution based strategies', 'reading and writing material culture, and 'visual dialectics' as essential to design, none of which are captured in the 5 phase design thinking process.
+
+    1.2.3. Con:
+    Although there are clear similarities with the user-centred design standards the differences reflect a significant evolution of thinking about design.
+
+      1.2.3.1. Pro:
+      User-centered design is focused on interface design, while design thinking brings a new approach [28] to try to solve the user's problems in a more broad sense.
+
+    1.2.4. Con:
+    Design Thinking diminishes the value of Design [29]
+
+    1.2.5. Pro:
+    Design thinking is just a new "buzzword" to describe an iterative and efficient working process based on user interactions. Agile [30] or Lean UX [31] are methods that are based on the same principles.
+
+      1.2.5.1. Con:
+      Agile and Lean UX are more project management methods, whereas design thinking is more a design method
+
+      1.2.5.2. Pro:
+      One could even aruge that Agile and Lean UX are bigger innovations than design thinking, as they suggest bigger changes when it comes to organising the innovation process
+
+    1.2.6. Con:
+    Design Thinking is indeed the culmination of years of research [32], yet it compiles this information in a concise and effective method.
+
+      1.2.6.1. Pro:
+      In the 1960s [33], Design Thinking was born as a way for scientists to understand the complexities of design and how it functions.
+
+    1.2.7. Pro:
+    Testing out a prospective solution - one of the five stages of design thinking - has been part of design processes for decades.
+
+      1.2.7.1. Pro:
+      Architects have long built models [34] and, more recently, virtual reality [35] to test out their designs.
+
+  1.3. Con:
+  Creativity and innovation are complex processes. Having a staggered approach with which to pursue these aims is highly effective.
+
+    1.3.1. Pro:
+    Design Thinking compensates for the barriers [36] many face in innovation and creativity, as a result of studying how designers work.
+
+      1.3.1.1. Pro:
+      Design Thinking ensures a more diverse range of voices are present in the creative process, and therefore, creates more well rounded idea creation.
+
+      1.3.1.2. Con:
+      Other processes, such as brainstorming, allow the same benefits.
+
+        1.3.1.2.1. Con:
+        Other processes often lack the structure to carry organisations beyond a certain point.
+
+    1.3.2. Con:
+    If creativity and innovation are complex, it is unlikely they can be tackled with a simple five-step-plan
+
+    1.3.3. Con:
+    Innovation has been around long before the design thinking movement and there is no prove it has increased since the adoption of innovation as an ideology in the 1970s. [37]
+
+      1.3.3.1. Pro:
+      At its core, Design Thinking is a solution oriented endeavor, focused on neat, tidy endpoints. The belief that all difficulties have benign solutions (often of a technocratic nature) forms the backbone of the Design Thinking dogma, a reflection of the Neo-Schumpeterian obsession with innovation which lies at its core. [38]
+
+    1.3.4. Con:
+    Modern focus on innovation has led us to neglect many essential aspects of our culture including maintenance, our infrastructure, essential cultural traditions, and the anonymous work that keeps the world going.
+
+    1.3.5. Con:
+    Designers are opposed to reducing their approach to the world to a simple five-step-plan. [39]
+
+    1.3.6. Con:
+    Design Thinking is oversimplified: each of the five design stages represents an entire discipline, rich with decades of history, research, discourse, best practices and technical competence [40]
+
+    1.3.7. Pro:
+    Building ideation into a problem-solving process tends to produce more effective solutions.
+
+      1.3.7.1. Pro:
+      Neuroscientific research [41] demonstrates that imagining up an idea - such as a solution - results in more accurate assessments of its value, effectively streamlining the problem-solving process.
+
+  1.4. Pro:
+  Design Thinking is a buzz word used to project select processes on professionals with a diverse range of intellectual traditions.
+
+    1.4.1. Con:
+    Following Herbert Simon's 'The Sciences of the Artifical [42]' all professional disciplines can be cast as 'design' as they study and create human made artefacts.
+
+      1.4.1.1. Con:
+      'Design Thinking' refers to a particular implementation of 'Design' which is much narrower and concrete than Simon's conception.
+
+      1.4.1.2. Pro:
+      Proponents of 'design-ability' in the Netherlands argue all professionals need this ability [43].
+
+        1.4.1.2.1. Con:
+        Others argue [44] this is confusing 'research ability' should not be confused with 'design ability'.
+
+    1.4.2. Con:
+    Proponents of design thinking do not want to replace existing intelectual traditions but add innovative power to it.
+
+    1.4.3. Pro:
+    Design thinking requires an underlying understanding [45] of the design process, but is often pushed on individuals without this background or significant practice.
+
+    1.4.4. Pro:
+    Teachers, construction workers and nurses all innovate and solve problems, still there is no 'teacher thinking', 'construction worker thinking' or 'nurse thinking' movement in companies.
+
+    1.4.5. Pro:
+    Design Thinking didn’t change business at all, rather it changed Design into business [46], adopting its language, priorities and techniques. It sold out Design in an attempt to impress those in power, and in so doing lost its heart.
+
+  1.5. Con:
+  Nigel Cross describes 'design' as a third approach to the world [47], next to the humanities and science which is overlooked in education.
+
+    1.5.1. Con:
+    Although design may not be taught so much in primary and secundary education, higher education is full of design and engineering diciplines. This is also noted in Herbert Simon's 'Sciences of the Artificial [48]'
+
+    1.5.2. Con:
+    The popularity of Design Thinking has made sure it is increasing being taught by people without formal design training, who are not able to convey the deeper intelectual habits of designers.
+
+  1.6. Pro:
+  Nathan Crilly shows t [49]hat the literature on all kinds of discipline-related thinking (i.e., computational thinking, systems thinking) is evolving without reference to other 'thinking-styles'. Therefore, claims about the disciplinary origins of such styles are senseless.
+
+    1.6.1. Pro:
+    It is problematic to asssume that 'thinking style' or 'epistemic culture' can be transferred to other disciplines. This seperates the reasoning from the core concepts while the practice is that these co-evolve.
+
+    1.6.2. Con:
+    Studies of design cognition have compared probleem solving approaches of physisist with designers, highlighting marked differences.
+
+  1.7. Pro:
+  Design Thinking has no cohesive, consistent definition.
+
+    1.7.1. Con:
+    Design Thinking is well defined by its 5 distinct steps (Empathize, Define, Ideate, Prototype, and Testing).
+
+      1.7.1.1. Con:
+      It is questionable whether a generic description of a design process can be used to characterise a cognitive process.
+
+      1.7.1.2. Pro:
+      The five steps are intuitive and well understood by practitioners and students.
+
+    1.7.2. Pro:
+    Like many "buzz words" in the business world, the phrase "design thinking" is used to just mean "design something" without any actual reference to a specific methodology, as a result it has become an empty phrase separated from it's original meaning across a large part of the industry.
+
+    1.7.3. Con:
+    Tim Brown defines [50] design thinking as '“A discipline that uses the designer’s sensibility and methods to match people’s needs with what is technologically feasible and what a viable business strategy can convert into customer value and market opportunity”
+
+      1.7.3.1. Con:
+      This definition is largely circular as it defines design thinking as the problem solving approach of designers.
+
+      1.7.3.2. Con:
+      It is awkward that design thinking is decribed as a 'discipline' since design thinking is more of a translation of one discipline to another.
+
+    1.7.4. Pro:
+    Design thinking is often described using sound-bites like "craft clarity", "bias toward action", and "mindful of process" [51], which have no discernable meaning.
+
+    1.7.5. Pro:
+    Research on Design Cognition (i.e. Dorst & Lawson [52]) suggests design expertise is built up from a complex set of skills and dispositions, none of which are unique to design.
+
+Sources:
+[1] https://www.chronicle.com/article/is-design-thinking-the-new-liberal-arts/
+""...design thinking has been used to tackle issues like improving access to economic resources in Mongolia, water storage and transportation in India, and elementary and secondary education and community building in low-income neighborhoods in the United States.""
+[2] https://triode.ca/fr/2014/12/18/design-thinking-brings-clean-drinking-water-to-india
+[3] https://anthropology.unt.edu/anthropology-unt/what-applied-anthropology
+[4] https://medium.com/\@NateBaldwin/why-we-need-design-thinking-in-politics-98f307b3a0fehttps://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[5] https://medium.com/\@NateBaldwin/why-we-need-design-thinking-in-politics-98f307b3a0fe
+[6] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[7] https://medium.com/stanford-d-school/design-your-educational-design-work-5-reflecting-on-2019-e25bf7a16940
+[8] https://uxdesign.cc/why-design-thinking-is-failing-and-what-we-should-be-doing-differently-c8842f843b44
+[9] https://uxdesign.cc/why-design-thinking-is-failing-and-what-we-should-be-doing-differently-c8842f843b44
+[10] https://worthwhile.com/insights/2018/11/21/design-thinking/
+[11] https://www.sciencedirect.com/science/article/pii/S2405872617300291
+[12] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[13] https://www.researchgate.net/publication/353574895_Solution_Repertoire
+[14] https://www.edutopia.org/blog/teaching-empathy-through-design-thinking-rusul-alrubail
+[15] https://www.chronicle.com/article/is-design-thinking-the-new-liberal-arts/
+[16] https://hackernoon.com/design-thinking-and-wicked-problems-9265c14fe8e4
+[17] https://www.fastcompany.com/90160960/the-design-theory-behind-amazons-5-6-billion-success
+[18] https://www.interaction-design.org/literature/article/what-is-design-thinking-and-why-is-it-so-popular
+[19] https://www.interaction-design.org/literature/article/what-is-design-thinking-and-why-is-it-so-popular
+[20] http://web.stanford.edu/~paunesku/articles/yeager_2016-national-pilot.pdf
+[21] https://www.macadamian.com/learn/using-the-design-thinking-process-to-better-the-community/
+[22] https://www.zeratech.com/en/design-thinking-innovate-pros-cons/
+[23] https://www.interaction-design.org/literature/article/design-thinking-getting-started-with-empathy
+[24] https://hbr.org/2019/03/the-right-way-to-lead-design-thinking
+[25] https://sts-news.medium.com/the-design-thinking-movement-is-absurd-83df815b92ea
+[26] https://www.mygreatlearning.com/blog/design-thinking-is-apples-success-mantra/
+[27] https://www.sciencedirect.com/science/article/abs/pii/0142694X82900400
+[28] http://www.spring2innovation.com/2019/04/design-thinking-vs-user-centred-design/
+[29] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[30] https://www.forbes.com/sites/stevedenning/2016/08/13/what-is-agile/#405cdb7c26e3
+[31] https://www.invisionapp.com/inside-design/lean-ux/
+[32] https://medium.com/\@szczpanks/design-thinking-where-it-came-from-and-the-type-of-people-who-made-it-all-happen-dc3a05411e53
+[33] https://www.interaction-design.org/literature/article/design-thinking-get-a-quick-overview-of-the-history
+[34] https://www.architectural-review.com/essays/architects-do-it-with-models-the-history-of-architecture-in-16-models
+[35] https://urbanistarchitecture.co.uk/urbanist-4d-reality-virtual-reality-technology-in-architectural-design/
+[36] https://hbr.org/2018/09/why-design-thinking-works
+[37] https://sts-news.medium.com/the-design-thinking-movement-is-absurd-83df815b92ea
+[38] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[39] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[40] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[41] https://hbr.org/2018/09/why-design-thinking-works
+[42] https://books.google.nl/books/about/The_Sciences_of_the_Artificial_third_edi.html?id=k5Sr0nFw7psC&redir_esc=y
+[43] https://www.scienceguide.nl/2021/10/onderzoekend-vermogen-is-ontwerpend-vermogen/
+[44] https://www.linkedin.com/pulse/onderzoekend-vermogen-ni%C3%A9t-ontwerpend-lisette-munneke/?originalSubdomain=nl
+[45] https://www.designorate.com/why-design-thinking-doesnt-work/
+"In sum, you can’t have a successful design thinking practice without understanding the nature of design and how it reflects on the design thinking methodology. This understanding helps us to put the method into practice and fit inside the organisational structure to improve the outcome. Additionally, we should put in mind that the design thinking process is not a replacement for good creative design skills. It is a tool that helps to position the creative designer properly inside the organisation and benefit from the collaborative work between the team members."
+[46] https://medium.com/\@fosta/on-design-thinking-8426ecf328b3
+[47] https://www.sciencedirect.com/science/article/abs/pii/0142694X82900400
+[48] https://mitpress.mit.edu/books/sciences-artificial
+[49] https://www.cambridge.org/core/elements/design-thinking-and-other-approaches/593CCE35B3729592F54F4CCD2F5B337E
+[50] https://readings.design/PDF/Tim%20Brown,%20Design%20Thinking.pdf
+[51] https://sts-news.medium.com/the-design-thinking-movement-is-absurd-83df815b92ea
+[52] https://www.google.co.uk/books/edition/Design_Expertise/fXBTAQAAQBAJ?hl=en&gbpv=1&dq=Lawson
+"p. 10"

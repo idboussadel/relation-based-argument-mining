@@ -1,0 +1,62 @@
+Nombre del debate:
+¿Qué es el arte?
+
+1. Tesis:
+El arte es el dominio de la técnica estética.
+
+  1.1. Contra:
+  El arte puede ser cualquier objeto.
+
+    1.1.1. Pro:
+    Numerosas obras artísticas han utilizado objetos cotidianos para transformarlos en arte [1].
+
+    1.1.2. Contra:
+    Lo que diferencia un objeto sin arte de un objeto con arte es justamente la técnica artística aplicada.
+
+      1.1.2.1. Contra:
+      El arte objetual [2] no tiene por qué aplicar técnicas específicas, sino que se centra más en la creatividad y la expresión del artista a través de objetos cotidianos.
+
+      1.1.2.2. Pro:
+      El Pop Art [3] aplicó técnicas artísticas precisas a objetos cotidianos.
+
+  1.2. Pro:
+  Arte es el estudio de la perfección de la técnica estética.
+
+    1.2.1. Pro:
+    Existen diferentes tipos de ámbitos artísticos [4] según las técnicas que se desarrollen.
+
+      1.2.1.1. Pro:
+      El graffiti es arte.
+
+      1.2.1.2. Contra:
+      La literatura es una forma de expresión artística que no desarrolla técnicas estéticas visuales [5].
+
+    1.2.2. Contra:
+    Ha habido y hay numerosos artistas que nunca han estudiado la técnica estética que desarrollan [6].
+
+  1.3. Contra:
+  El arte es una forma de expresión, no se necesita técnica.
+
+    1.3.1. Pro:
+    El arte es una forma de expresar los sentimientos.
+
+    1.3.2. Contra:
+    Si el arte no necesitara de técnica, todos seríamos artistas.
+
+  1.4. Pro:
+  Solo es arte cuando es algo difícil de hacer.
+
+    1.4.1. Contra:
+    El arte no tiene por qué ser difícil de hacer, sino que puede ser dificil para los que no son artistas tener la inspiración del artista. [7]
+
+    1.4.2. Pro:
+    Si el arte no fuera difícil de hacer, todos seríamos artistas.
+
+Fuentes:
+[1] https://moovemag.com/2015/03/arte-a-partir-de-objetos-cotidianos/
+[2] https://www.crehana.com/blog/dibujo-pintura/arte-objetual/
+[3] https://www.culturagenial.com/es/arte-pop/
+[4] https://www.significados.com/tipos-de-arte/
+[5] https://www.cch.unam.mx/estudiante/difusion-cultural/lenguaje-y-comunicacion
+[6] https://objetivoarte.com/recursos-para-artistas/el-artista-nace
+[7] https://es.wikipedia.org/wiki/Inspiraci%C3%B3n_art%C3%ADstica

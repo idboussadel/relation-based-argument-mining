@@ -1,0 +1,1191 @@
+Discussion Name:
+Mitigating the risk of extinction from AI should be a global priority alongside  risks such as pandemics and nuclear war
+
+1. Thesis:
+Mitigating the risk of extinction from AI should be a global priority alongside risks such as pandemics and nuclear war.
+
+  1.1. Con:
+  We are nowhere near achieving AGI, and it's possible that we may never achieve it.
+
+    1.1.1. Con:
+    This claim is too uncertain
+
+      1.1.1.1. Con:
+      While it is indeed too uncertain, this still most likely concerns the mid–far future, not the near-future of the next few decades.
+
+        1.1.1.1.1. Con:
+        This claim is flat-out wrong.
+
+          1.1.1.1.1.1. Pro:
+          Uncertainty about when an event will happen means that it might happen sooner than you think; simultaneously admitting to a high uncertainty about when AGI will arrive and confidently asserting that it will not arrive in the near-future is incoherent.
+
+            1.1.1.1.1.1.1. Con:
+            By analogy: there is also uncertainty when nanomanufacturing for creating every product out of hydrogen atoms will come into existence. There has been great progress in 3d printing and nano-scale R&D.
+
+              1.1.1.1.1.1.1.1. Con:
+              Give an actual timeline with a median probability and this might begin to approximate an argument that means something.
+
+    1.1.2. Pro:
+    Despite impressive advancements, current AI systems are still limited.
+
+      1.1.2.1. Con:
+      They get better quickly
+
+      1.1.2.2. Con:
+      Even superintelligent AGI will have limits (e.g. the speed of light), so this is a statement that will always be true and means nothing.
+
+        1.1.2.2.1. Con:
+        It contrasts impression and advancement with overall performance of current AI software in specific. The specific limitations (or areas of limitations) could be listed in more detail beneath the claim, albeit it may be better to focus on the capabilities because limitations are numerous.
+
+        1.1.2.2.2. Pro:
+        "Despite [...] advancements, [technology] is still limited" is true for any technology that has made at least one advance ever, and not reached total omnipotence. That's every technology, so the statement amounts to the observation "[technology] is a technology".
+
+      1.1.2.3. Pro:
+      Model accuracy [1] is still low in machine learning, and often produces erroneous [2] information.
+
+        1.1.2.3.1. Con:
+        This is an oversimplification as there are thousands of ML classifiers
+
+      1.1.2.4. Pro:
+      Large language models (like the GPT models) that to some Microsoft researchers [3] and lay citizens appeared like early "sparks of AGI" are fundamentally (intrinsically) limited in "hallucinating" [4] such as making up things and including false or misleading information in their usually outputs that are only designed to sound plausible. They don't truly conceptually understand their inputs and outputs at the semantic level.
+
+        1.1.2.4.1. Con:
+        The human brain is also fallible, so completely eliminating hallucinations is not necessary for AI to equal or surpass human intelligence.
+
+          1.1.2.4.1.1. Pro:
+          "Hallucinations" in LLMs are named by analogy to a symptom [5] the human brain experiences.
+
+          1.1.2.4.1.2. Con:
+          The human brain is not wired to produce outputs that just sound plausible inputs based on prior training materials, but outputs that make semantic sense or similar. The need to eliminate hallucinations is not the problem, it is how the systems are structured which differs greatly from wiring that could generally surpass human intelligence.
+
+            1.1.2.4.1.2.1. Con:
+            Something that sounds plausible will make semantic sense, those are the same thing or at least the distinction is not clear.
+
+          1.1.2.4.1.3. Con:
+          Human brains only hallucinate with certain pathologies or due to certain acute brain modulations.
+
+            1.1.2.4.1.3.1. Con:
+            The category of mistakes by LLMs that are called hallucinations do not precisely correspond to human hallucinations, and healthy human brains can still make mistakes such as misremembering facts.
+
+        1.1.2.4.2. Pro:
+        The problem is not with a certain amount of factually incorrect or made-up information in outputs, but with the fundamental design in relation to how these tools learned, take in prompts and generate outputs, that is e.g. void of true semantic understanding or the ability to deal with truly untrained situations.
+
+      1.1.2.5. Pro:
+      They are always narrow AIs (such as plausible-texts-from-prompts or playing chess) and at most can be combined with other AIs to enable a wider range tasks through one UI.
+
+        1.1.2.5.1. Con:
+        Narrow AI, at least when construed this broadly, is just AI which is not general, so this amounts to saying we haven't reached AGI yet. The fact that we haven't reached AGI yet says nothing about how far away AGI is.
+
+          1.1.2.5.1.1. Con:
+          There could also be very basic semi-general AIs that aren't yet AGI, for example AIs that can in simulations deal with a lot of situations and tasks but are miserable at that in most cases.
+
+    1.1.3. Pro:
+    AGI does not mean that it's as (or more) "general" intelligence as human intelligence is. It can be "general" intelligence but still more limited or limited in certain ways or areas compared to humans.
+
+      1.1.3.1. Con:
+      This clarification of the limits of what "AGI" means is, insofar as it's relevant to when AGI will arrive, opposed to the idea that AGI is a long way off.
+
+    1.1.4. Con:
+    Many experts and forecasters predict AGI will arrive within the century [6], if not sooner.
+
+      1.1.4.1. Con:
+      Their predictions are more or less mere speculations and not well-substantiated. For example, more computing power and increasing narrow-task-performances do not show that AGI is likely to arrive.
+
+        1.1.4.1.1. Con:
+        The prediction that AGI is a long way off is equally speculative and less well-substantiated.
+
+          1.1.4.1.1.1. Con:
+          It is substantiated by the fact we are not even close to understanding the human brain, that we do not even have rough ideas for viable pathways towards genuine AGI that could reach superintelligence and have some technological successes, and that current AI software is very limited.
+
+            1.1.4.1.1.1.1. Con:
+            We have at least one rough idea for a viable pathway: "stack more layers", which has already worked far enough that we reached an AI that can understand that comic [7] (p. 39 [8])
+
+              1.1.4.1.1.1.1.1. Con:
+              Depending on what is meant, that approach is (or may be) quite limited or at least the limit is well before superintelligent AI/AGI.
+
+              1.1.4.1.1.1.1.2. Con:
+              Concerning the comic, one for example does not know details about the training data (it could have trained on many very similar comics), about potential refinements, and about the other outputs / tries (could be many failed ones).
+
+              1.1.4.1.1.1.1.3. Pro:
+              Having many layers is what distinguishes a "deep" neural network [9], as is used in deep learning; memetically, "stack more layers" is a metonymy for training a larger model on more compute to take advantage of scaling laws [10].
+
+            1.1.4.1.1.1.2. Con:
+            We did not understand how to build a bird's wings when the Wright Brothers flew; progress on whole brain emulation is analogously of little relevance to the rate of AGI progress overall.
+
+              1.1.4.1.1.1.2.1. Pro:
+              Progress on emulating the worm C. elegans has stagnated [11], and this is an extremely basic first step. AI progress is obviously far beyond the intellect of C. elegans at present.
+
+                1.1.4.1.1.1.2.1.1. Con:
+                Some human brain emulations, such as this [12], seems to be quite successful and may represent one of the more feasible approaches towards general artificial intelligence than for example large language models.
+
+            1.1.4.1.1.1.3. Pro:
+            While we do of course not need to know how the human brain works or how AI works, this still substantiates that we do not know enough about intelligence (where the human brain is the most advanced and/or most relevant) to be able to meaningfully project it to not be a long way off.
+
+              1.1.4.1.1.1.3.1. Con:
+              "We can't know it's not a long way off" is not a reason to believe we are nowhere near AGI.
+
+                1.1.4.1.1.1.3.1.1. Con:
+                This is why it deserves considerable amounts of work and research but not to be a global priority of that magnitude (in addition to not focus on extinction risk in specific). That magnitude is already exceeded and already distracted from more pressing AI problems before the call.
+
+          1.1.4.1.1.2. Con:
+          If something is made a global priority of that type it needs to be well-substantiated. This is not true for the opposite which does not have a burden of proof. It is well known that AI is extremely dangerous but not in the way this statement implies.
+
+            1.1.4.1.1.2.1. Con:
+            When you make a positive assertion about when AI will arrive, such as that we are "nowhere near", you take on the burden of proof.
+
+              1.1.4.1.1.2.1.1. Con:
+              The burden of proof is on those who wish to a) make something a global priority of that level b) proclaim it to be an extinction risk when it already has a substantially high priority with lots of organizations and individuals working on this issue and lots of papers. Raising the priority further e.g. distracts policy-makers and the media from genuinely pressing issues and isn't constructive because, when extinction risk in specific is concerned, from the current stage not much more can be done.
+
+                1.1.4.1.1.2.1.1.1. Con:
+                Things don't become less likely just because we would face hard choices if they were true, so no, this does not mean you can make a positive assertion about when AI will arrive while still foisting the burden of proof on whoever doubts your assertion.
+
+                  1.1.4.1.1.2.1.1.1.1. Con:
+                  This claim is off-topic and does not relate to the claim above it because the latter is not about likelihood. It is about where the burden of substantiation rests upon when a subject is to be made a global priority. This is especially the case as it is already a subject of intense interest/work. If prestigious people were calling for making space unicorns a global priority, the world would expect them to first substantiate that this is an issue of sufficient magnitude and feasibility and so on.
+
+                    1.1.4.1.1.2.1.1.1.1.1. Con:
+                    How likely something is to be true is intimately connected with the burden of proof, such that "not about likelihood, but about the burden of substantiation" is incoherent.
+
+                      1.1.4.1.1.2.1.1.1.1.1.1. Pro:
+                      If someone makes a confident prediction of that something that is a priori very likely, e.g. "there are no unicorns on Mars", the burden of proof typically rests with doubters.
+
+                      1.1.4.1.1.2.1.1.1.1.1.2. Pro:
+                      If someone makes a timid prediction that something a priori very unlikely is moderately probable, e.g. "it's possible, with ~1% probability, that the Sun will rise from the West tomorrow morning", the burden of proof lies with them to substantiate that there is even this much chance.
+
+        1.1.4.1.2. Con:
+        Many kinds of substantiation one might ask for about a claim, are literally impossible when it comes to predictions about the future. If we want to make plans about the future anyway, we have to work with what we have.
+
+          1.1.4.1.2.1. Con:
+          Speculations about the future are not intrinsically scarcely substantiated.
+
+          1.1.4.1.2.2. Pro:
+          It is unclear which other substantiations would make the speculations more reasonable or the conclusions more reliable.
+
+        1.1.4.1.3. Con:
+        The fact that some specific empirical trends, like increasing computing power, do not necessarily correspond accurately to AGI timelines, is why we ask experts what they think. It is not an example of a reason not to trust expert surveys.
+
+          1.1.4.1.3.1. Con:
+          It is a reason not to trust expert surveys and they probably aren't meant to be "trusted" anyways – it shows that this is speculation even if experts are doing it – key here is that this is only meant to show that this is "not well-substantiated" and not meant to discredit or dismiss the experts or their predictions. Essentially, it contextualizes and weakens these putative conclusions.
+
+      1.1.4.2. Pro:
+      Insofar as we have any way at all of knowing when AI will arrive, the collective opinion of experts in AI is one of our best sources of information, and the median expert in the most recent poll of those referenced above predicted AI would arrive in 2061.
+
+        1.1.4.2.1. Con:
+        That would still only be the mid-future [13] and may not contradict "nowhere near", especially since that is only a rough estimate without detailed reasoning and not meeting standards of e.g. scientific 'projections'.
+
+          1.1.4.2.1.1. Con:
+          Factors that increase uncertainty increase the likelihood that a median estimate will be wrong in both directions, and do not simply increase confidence that AI is further away.
+
+            1.1.4.2.1.1.1. Con:
+            This is not what the claim is about: it is not about about "confidence that AI is further away" but that 2061 would be the mid-future. Reassessments and adjustments can be done along the way.
+
+              1.1.4.2.1.1.1.1. Con:
+              If you say more than one thing in a claim, objections can be to parts that are not just central point you consider the claim to be "about".
+
+          1.1.4.2.1.2. Con:
+          One meaningful anchor for what "near" vs "nowhere near" could refer to would be "within our lifetimes". 2061 is near by this criterion.
+
+          1.1.4.2.1.3. Con:
+          "Mid-future" is a vague term to the point of meaninglessness, so whether a particular date is in the mid-future is impossible to argue about.
+
+      1.1.4.3. Con:
+      These polls didn't include many experts and it's unclear whether there was selection bias [14] or similar issues that affect representativeness or quality.
+
+        1.1.4.3.1. Con:
+        Vague aspersions on the value of the poll make the predicted date less certain than some imagined ideal, but do not argue that the date is further away.
+
+    1.1.5. Pro:
+    While it is important there is some research on AGI extinction risks, it would be inappropriate to a) focus on them in respect to other AI risks and b) raise the priority and amount of such even more than it already is: reassessments and readjustments can be done as needed and/or in regular intervals so that the R&D is accelerated once the likelihood that we're relatively close is sufficient (or the chances feasibility have become much larger).
+
+      1.1.5.1. Con:
+      None of this is relevant to how near or possible AGI is.
+
+        1.1.5.1.1. Con:
+        While this is true, this claim is meant to support the argument that from "We are nowhere near [...]" does follow the conclusion that it currently should not become the priority that the statement calls for.
+
+    1.1.6. Con:
+    What qualifies as "nowhere near" depends on how much needs to be done to avert a risk, not just how many years away, since it is a dismissal of the need to prepare for the risk now. AGI x-risk may take a long time to sufficiently prepare for, which would raise the bar for saying we are nowhere near AGI.
+
+      1.1.6.1. Con:
+      While this is true, before we know which approaches can lead to AGI or we have come closer, there are substantial limits to what can be done. Much is based on speculation such as hypothesized pathways towards AGI or attributes of AI and so on. More constructive would be analyses what could and should be done in the present and how it compares to what is already being done.
+
+        1.1.6.1.1. Con:
+        Research into what can or should be done to avert AI x-risk, and precursors such as providing research funding, is part of the action on AI x-risk that making it a global priority would entail, so this does not disagree.
+
+        1.1.6.1.2. Con:
+        If we don't even know what we can do to avert AI x-risk, this is raises the concern that we may not know what we have to do until after it is too late to do it. That should motivate an urgency to learn, not a passivity about the risk.
+
+          1.1.6.1.2.1. Con:
+          Something not being a global priority does not mean one is passive about it. And it is about that we can't know before some other developments occurred.
+
+            1.1.6.1.2.1.1. Con:
+            Asserting that something should not be a global priority is a position in favour of more passivity rather than less.
+
+              1.1.6.1.2.1.1.1. Con:
+              Less passivity does not equate to passivity.
+
+                1.1.6.1.2.1.1.1.1. Con:
+                Saying it "does not equate to less passivity" does not contradict a claim that says it equates to more passivity.
+
+              1.1.6.1.2.1.1.2. Con:
+              Arguing that something should not be a global priority of the level of mitigation of nuclear war and pandemics does not equate to less passivity than is currently the case (or was the case before the statement), assuming the topic is not already a global priority of that kind.
+
+                1.1.6.1.2.1.1.2.1. Con:
+                -> See 1.1.6.1.2.1.1.1.1.
+
+      1.1.6.2. Con:
+      The same applies for AI risks that are not x-risks which could also be a priority instead.
+
+        1.1.6.2.1. Con:
+        AI safety work which is not related to x-risk is relevant to the AI that already exists now, so is irrelevant to discussion of whether we are nowhere near AGI and how far it needs to be to qualify.
+
+          1.1.6.2.1.1. Con:
+          This argument is about the claim's relation to the debate question, i.e. whether it supports to parent claim's position on the debate question.
+
+      1.1.6.3. Con:
+      It absolutely does not dismiss the need to start preparing for it now. It explicitly says it is important but that more than sufficient work and focus is put on that already and that it just shouldn't be a global priority of that magnitude or type.
+
+    1.1.7. Pro:
+    It remains a possibility that AGI is impossible, at least any entirely non-biological [15] AIs which the term AI often refers to.
+
+      1.1.7.1. Con:
+      Given that the brain is made of atoms, which can be simulated in physics if all else fails, the idea that a non-biological AI is impossible requires literal magic (in that souls must exist and be necessary for intelligence).
+
+        1.1.7.1.1. Con:
+        This assumption is false because computer-based simulations may not be able to recreated all the physics involved even if they can simulate atoms.
+
+          1.1.7.1.1.1. Con:
+          The assertion "the brain is made of atoms" relates to reductionism [16] being true, and should not be taken as specifically recommending that a physics simulation be granular at the atomic level specifically.
+
+            1.1.7.1.1.1.1. Con:
+            Quantum simulator systems likely are also not be able to truly functionally simulate human brains. Nothing suggests to the contrary and they are not suited for such simulations.
+
+        1.1.7.1.2. Con:
+        It could be impossible to simulate all atoms like that.
+
+        1.1.7.1.3. Con:
+        Even if it is possible, it would most likely be unfeasible entirely in terms of implementing this in practice or in terms of economic viability and the up to early far-future. Boltzmann brains [17] may also be possible in theory but never exist in actuality, for example because infinite spacetime does not imply that everything conceivable actually comes to exist.
+
+          1.1.7.1.3.1. Con:
+          Whether something is physically possible and whether it is economically viable are different questions; a thought experiment refuting the idea that something is physically impossible need not be economically viable to actually perform, and switching between "impossible" and "economically infeasible" for convenience is a Motte-and-Bailey [18] manouvre.
+
+      1.1.7.2. Con:
+      That something "remains a possibility" can be true even if extremely unlikely, and so this is not inconsistent with AGI being likely to arrive extremely soon, and is not an argument that we are "nowhere near".
+
+        1.1.7.2.1. Con:
+        If a precondition for something may well be impossible that is substantially relevant to assessments of likelihood of that something occurring, substantially lowering the likelihood until there are good reasons why that wouldn't be the case or even the precondition seeming likely to be met in the foreseeable future.
+
+          1.1.7.2.1.1. Con:
+          Whatever unspecified probability is hidden under the vaguery of "may well" is clearly distinct from what is logically meant by "remains a possibility", so this is a motte-and-bailey fallacy.
+
+        1.1.7.2.2. Pro:
+        Even if and when AI progress is at the point where the most plausible estimates would say it's coming tomorrow, the possibility could not be strictly ruled out that AGI turns out to be impossible and progress stops there.
+
+  1.2. Pro:
+  Malicious actors can use AI to create pandemics and wars. [19] Therefore, mitigating risks associated with AI will also reduce the number of pandemics and deadly wars.
+
+    1.2.1. Con:
+    They can also use pencils for that. Focusing on pencils the wrong focus.
+
+      1.2.1.1. Con:
+      Some tools are more powerful than others; the fact that a malicious actor might use a pencil does not mean that uncontrolled proliferation of AI is safe.
+
+        1.2.1.1.1. Con:
+        For example, a current way – not unlikely the main way – that AI is related to wars are online media algorithms...there the problem is not so much the AI technology itself and neither the "proliferation" of AI.
+
+    1.2.2. Pro:
+    It has been shown that they can use AI software to generate dangerous chemicals.
+
+      1.2.2.1. Con:
+      It would be better to address whichever other tools and methods such actors can readily use, such as laboratory equipment and commercial access control measures [20].
+
+    1.2.3. Con:
+    These are not the most important, necessary or even major tools for such so far and it is unfeasible they will ever become such.
+
+      1.2.3.1. Pro:
+      For example, natural language tools like ChatGPT even if they could accurately describe many steps of the process can't [21] tell them how to assemble it, doesn’t tell them how to grow it up, it doesn’t tell them how to purify it, test it, deploy it, and so on, at most just reducing the time required to gather the gained information.
+
+    1.2.4. Con:
+    -> See 1.2.2.1.
+
+    1.2.5. Con:
+    The wars they could cause with such are not likely to cause human extinction or to substantially tilt potential wars towards such outcomes.
+
+  1.3. Con:
+  AGI would become less of a risk if humanity resolved its other problems.
+
+    1.3.1. Con:
+    Unless we can solve humanity's other problems much more cheaply and easily than we could solve AI risk directly, it will still be worthwhile to directly address AI risk. By analogy, world peace would indirectly solve nuclear war, but "create world peace" is perhaps not the best way to prevent human extinction by a nuclear war.
+
+      1.3.1.1. Con:
+      While this is true, it assumes far-future AI / AGI risks are easier and cheaper to solve than current, near- and mid-future problems. Partly because they are more related to current and near-term issues and technologies and do not depend on very many speculations and unrobust projections and so on, the opposite is the case.
+
+        1.3.1.1.1. Con:
+        Intractable political disagreements that have existed forever, are not in fact easier to solve than problems with upcoming technologies in development, even though they are "current and near-term issues".
+
+          1.3.1.1.1.1. Con:
+          This didn't refer to intractable political disagreements – which may be a separate valid dispute to deliberate on since many of these are very solvable – but current, near- and mid-future problems of AI in specific such as increases in misinformation or uses of AI in scamming and propaganda etc.
+
+    1.3.2. Pro:
+    AGI may depend on other problems existing that it can exploit to cause havoc – such as a, as of 2023, persisting lack of biosafety protocols in BSL-2, 3, and 4 biolaboratories.
+
+      1.3.2.1. Con:
+      While a hostile AGI may exploit existing weaknesses in human civilization, it is an intelligent adversary and assuming its strategy must rely on particular exploitable weaknesses existing is bad strategy.
+
+        1.3.2.1.1. Con:
+        From a catastrophic risk mitigation perspective, it would be a better strategy to close known present risks rather than to focus on unknown potential future risks. This is especially so since an hypothetical future AGI is unlikely to quickly make the jump from below-human AGI to an AGI that is so advanced that it does not "depend on other [known or inferable] problems existing".
+
+          1.3.2.1.1.1. Con:
+          In relation to, specifically, the hope that risk from AGI will be decreased by working on other risks, how much that work actually affects risk from AGI is the relevant question, and is not addressed by the broader effects on all catastrophic risks.
+
+    1.3.3. Pro:
+    Often in many depictions of AGI in popular culture, we see it opting to end us because we act similar to a parasitic lifeform in our environment. Proper work towards ending our parasitic interaction with our environment would likely lead an AGI to determine us to be valuable.
+
+      1.3.3.1. Con:
+      Fictional stories about AI are often made by people who are not concerned about actual AI risk, who thus make their story about some more politically-mainstream problem they believe in, such as our relationship to the environment. This is not evidence about how actual AGIs would think.
+
+  1.4. Pro:
+  As we have seen from various poorly-trained AI models [22], a poorly-trained AGI could lead to disastrous effects.
+
+    1.4.1. Con:
+    Such AGI in specific is unlikely to gain sufficient capabilities or power to cause such damage. It's either well-trained or highly powerful. Minor issues in training could also cause great problems in slightly impactful AI, but these are likely different types of problems than what is put into spotlight here.
+
+    1.4.2. Pro:
+    Its training algorithms could get exploited deliberately by third parties to cause havoc via feeding it specific training data or similar.
+
+    1.4.3. Con:
+    While they may be disastrous, they would not lead to large-scale catastrophes, especially not human extinction.
+
+      1.4.3.1. Con:
+      Using an AGI to determine the hostility of an adversary without ensuring that it is adequately trained could lead to cataclysmic events.
+
+        1.4.3.1.1. Con:
+        This is a niche case and the problem here would not be building AGI or AGI itself but using it for such an application to that particular extent where that extent (e.g. completely relying on it and delegating the decision-making to it) is quite unrealistic anyway.
+
+  1.5. Pro:
+  A 2022 survey of AI researchers showed that 36% of respondents believe that AI “could cause a catastrophe this century that is at least as bad as an all-out nuclear war. Would you step onboard an airplane if 36% of the people who built it said there's a chance that it might crash and kill everyone onboard?
+
+    1.5.1. Con:
+    No but because of other reasons [23]. Otherwise, I may still step on the plane regardless because what they are referring to does not relate to the next few years but the long-term future of the plane. Surely at some point the chances of it crashing will become quite high due to wear and tear and similar issues. That is irrelevant to my present-day decision-making.
+
+      1.5.1.1. Con:
+      The analogy is highlighting how a 36% risk is scary high, and so obviously refers to the chance a single flight will end in disaster rather than the lifespan of the plane over years of operation.
+
+    1.5.2. Con:
+    They have not built any AI even just remotely of the type the statement warns about.
+
+      1.5.2.1. Con:
+      AI researchers in aggregate obviously would be those who build AGI when it gets built; as such this is attacking a detail of the analogy rather than the central point.
+
+    1.5.3. Con:
+    This century refers to 2022–2100 and as of right now, data indicates superintelligent AI would only come to be, if at all, at the later end of that period with some time in advance where it becomes apparent that the likelihood for it is rising. Since there are other issues as dangerous and more tangible in the present, one should rather prioritize these for now.
+
+      1.5.3.1. Con:
+      That there will be "some time in advance where it becomes apparent that the likelihood for it is rising" is unsubstantiated and false; there is no fire alarm for AGI [24].
+
+        1.5.3.1.1. Con:
+        One could change course for example when there are some concepts and research indicating human-level AGI or AGI could become possible in the next 1-3 decades. We're not nearly close to that. There are indicators for when things are approaching risky territory in terms of AI x-risks.
+
+          1.5.3.1.1.1. Con:
+          "Some concepts and research" is a nebulous enough concept to include things that we already have and things that we won't have even the day before AGI is achieved, rather than a meaningful threshold we might use to determine whether to take action.
+
+            1.5.3.1.1.1.1. Con:
+            It would be reasonable to refine this to more tangible things but it's basically unknowns being unknown and possibly better to just reassess the situation every few years for example than to try to define some criteria when a threshold for a need to prioritize AI x-risks is crossed or similar.
+
+              1.5.3.1.1.1.1.1. Con:
+              Unknowns being unknown is the central problem; saying that "there will be a time in advance when it becomes apparent that the likelihood for it is rising" is an assertion of knowledge about something which is in fact unknown.
+
+                1.5.3.1.1.1.1.1.1. Con:
+                One may not say with certainty that one is close to AGI or superintelligence but it would be more plausible and/or likely once one gets closer.
+
+            1.5.3.1.1.1.2. Pro:
+            Dario Amodei saying AGI will arrive in 2026-2027 is a concept, and we have that already.
+
+              1.5.3.1.1.1.2.1. Con:
+              What was meant with concepts is things like AI architectures or machine learning techniques. If the claim is unclear, it could be edited.
+
+            1.5.3.1.1.1.3. Pro:
+            "Research" could refer to the kind of empirical evidence for AGI that can only be got by actually achieving AGI and showing it off, which obviously we would not have the day before.
+
+              1.5.3.1.1.1.3.1. Con:
+              Research is unlikely to make a huge leapfrog but instead work towards superintelligent AGI. Keeping track of research developments would and evaluating it would have some of those doing so recognize when AGI is not sounding super implausible and far-off anymore to then explain why and caution about it or call for prioritization of AI x-risks.
+
+        1.5.3.1.2. Pro:
+        There have been cases where AI progress moved fairly quickly and without being anticipated.
+
+          1.5.3.1.2.1. Pro:
+          During 2024, AI-generated music created with tools like Suno or Udio became sophisticated and popular. Up to just one year earlier, many experts reportedly thought that AI models capable of generating complete high-quality songs from text prompts wouldn't arrive any time soon [25].
+
+          1.5.3.1.2.2. Pro:
+          Progress in natural language generation moved fairly quickly after a 2017 paper [26] and the GPT architecture [27] in 2018, with it becoming highly sophisticated and widely used and known around 2022.
+
+          1.5.3.1.2.3. Con:
+          Progress toward a genuine general intelligence and from an AGI to a nearly human-level AGI and from that to a superintelligence each represent steps that are far larger and more difficult than such cases where the first of these has not been reached and is not close to being reached.
+
+            1.5.3.1.2.3.1. Con:
+            The term "AGI" is commonly equated with human-level AGI in particular, such that "from an AGI to a nearly-human-level AGI" is not a distinct step at all.
+
+            1.5.3.1.2.3.2. Con:
+            Humans vary in intelligence, and so there is no clear distinction between a "nearly-human" and a "human-level" AGI at the low end, or between a "human-level" and a superintelligent AGI at the high end.
+
+            1.5.3.1.2.3.3. Con:
+            If we were to allow that a "genuine general intelligence" that is also clearly subhuman is a separate threshold that exists, it is not clear that existing AI has not already passed that threshold.
+
+            1.5.3.1.2.3.4. Con:
+            How large and difficult a step is, and how many distinct steps there are, is information about the future "tech tree" that we will only know after having discovered a technology.
+
+            1.5.3.1.2.3.5. Con:
+            "No fire alarm" is about how we will not know when we are close, so "is not close to being reached" is repeating an assertion that was already addressed.
+
+          1.5.3.1.2.4. Pro:
+          Text-to-image AI models [28] made rapid progress at pace that has not been anticipated between the late 2010s and 2023.
+
+        1.5.3.1.3. Pro:
+        Forecasting how far out an upcoming technology is is generally very unreliable, even aside from any particulars of AGI in specific.
+
+      1.5.3.2. Con:
+      The data does not indicate that superintelligent AI "would only come to be, if at all, at the late end of that period". There are estimates that forecast AGI in the latter part of the century, but these estimates are very uncertain and do not say that the near part of the century is definitely safe.
+
+      1.5.3.3. Con:
+      While a risk that, say, has a 50% chance of killing everyone in 2050, would be more pressing than a risk with a 36% chance of killing everyone in 2061, just labelling other issues as "dangerous and more tangible in the present" is not an argument that they rise to a level that is actually more pressing than AI x-risk.
+
+    1.5.4. Con:
+    Many other relevant experts and scientists in the sense of surveys or reports do not name existential AI risks as a contemporary top risk, for example the 2024 Global Risks Report [29].
+
+      1.5.4.1. Con:
+      The survey defines short and long-term risks in terms of a 2-year and a 10-year period. This is a short enough timescale that AI x-risk could be beyond the time horizon while still near enough to be very scary, such as if it were 20 years out.
+
+      1.5.4.2. Con:
+      Among risks in a long-term (10-year) period, the survey ranks "adverse outcomes of AI technologies" at 6, compared to interstate armed conflict at 14, infectious diseases at 19, and "biological, chemical or nuclear hazards" at 26. Therefore, the survey says AI x-risk is more severe than nuclear war or pandemics over a 10-year period.
+
+        1.5.4.2.1. Con:
+        This claim is false: the report is not about existential or extinction risks from AI but AI risks in a broader sense such as an amplifier of risks during conflicts and across other societal issues like misinformation and disinformation.
+
+          1.5.4.2.1.1. Con:
+          "Misinformation and disinformation" is specifically named as a separate risk on the ranking.
+
+            1.5.4.2.1.1.1. Con:
+            There's an overlap and it may make sense to bundle the AI-linked risks under AI.
+
+          1.5.4.2.1.2. Con:
+          "Interstate armed conflict", "infectious diseases" and "biological, chemical or nuclear hazards" are similarly broader than "pandemics or nuclear war".
+
+            1.5.4.2.1.2.1. Con:
+            That is irrelevant to the argument. It could be a point for framing the risks for pandemics and nuclear war differently which would if anything be a further claim against, not for, the statement.
+
+              1.5.4.2.1.2.1.1. Con:
+              The fact that, even within a broad label that lumps in other risks, pandemics and nuclear war rank lower than a similar broad label that includes catastrophic risk from AI, is obviously relevant to whether the survey says [30] pandemics and nuclear war are a less severe risk.
+
+                1.5.4.2.1.2.1.1.1. Con:
+                The ranking is not so much about severity than about the current and near-term risk landscape in terms of problems that are causing problems, or may do so, in the present. This is an annual report with the ranking changing per report.
+
+                  1.5.4.2.1.2.1.1.1.1. Con:
+                  This is a nitpick about terminology and does not change the relative positions of pandemics, nuclear war, and AI x-risk, in the risk landscape expressed by the survey.
+
+                    1.5.4.2.1.2.1.1.1.1.1. Con:
+                    AI x-risk is not expressed in this survey explicitly but only implicitly as part of broader AI-related risks.
+
+          1.5.4.2.1.3. Pro:
+          It cautions about "If commercial incentives and geopolitical imperatives, rather than public interest, remain the primary drivers of the development of artificial intelligence (AI) and other frontier technologies" which is not about AI x-risks but AI risks more broadly and in a broader context.
+
+          1.5.4.2.1.4. Pro:
+          The report has "Misinformation and disinformation (#1) is a new leader of the top 10 rankings this year. No longer requiring a niche skill set, easy-to-use interfaces to large-scale artificial intelligence (AI) models have already enabled an explosion in falsified information and so-called ‘synthetic’ content, from sophisticated voice cloning to counterfeit websites."
+
+            1.5.4.2.1.4.1. Con:
+            The fact that "misinformation and disinformation" is a separate risk listed in the rankings is not an argument that "adverse outcomes from AI technologies" includes it.
+
+          1.5.4.2.1.5. Pro:
+          Under "Adverse outcomes of AI technologies", the report has "misinformation and disinformation (Chapter 1.3: False information); job loss and displacement (Chapter 2.5: End of development?); criminal use and cyberattacks (Chapter 2.6: Crime wave); bias and discrimination; use in critical decision-making by both organizations and states; and AI’s integration into weaponry and warfare."
+
+          1.5.4.2.1.6. Con:
+          If "AI x-risk" is not an option on the list for those surveyed, then actually the survey is totally useless to tell us anything about what the people surveyed think about AI x-risk, so the 2024 Global Risks Report is no evidence at all against AI expert surveys' predictions about AI x-risk.
+
+            1.5.4.2.1.6.1. Con:
+            This claim is false as it currently stands because AI x-risk is a subrisk of AI-related risks which is an option and at spot #6 after 5 other risks.
+
+        1.5.4.2.2. Pro:
+        The report names "the possibility of an entity achieving artificial general intelligence (AGI) – learning to accomplish any human or animal task" as one of the key concerns related to AI by Global Risks Perception Survey respondents.
+
+          1.5.4.2.2.1. Con:
+          This is not the same as extinction risk.
+
+      1.5.4.3. Con:
+      In the digest it says [31] "Over the longer-term, technological advances, including in generative AI, will enable a range of non-state and state actors to access a superhuman breadth of knowledge to conceptualize and develop new tools of disruption and conflict, from malware to biological weapons."
+
+        1.5.4.3.1. Con:
+        The claim does not make much sense because even future AI doesn't make highly impactful disruption much more severe since people can already learn how to use malware using things called Web search engines and alike. Likewise, the key barriers to biological weapons isn't knowledge and skills an AI could teach or apply.
+
+    1.5.5. Con:
+    They have a conflict of interest as well as a likely perspective that over-values their own fields in terms of both potential value and risks.
+
+      1.5.5.1. Con:
+      If experts said the risk from AI was much lower than it really was, this would be much easier to understand through the lens of a conflict of interest, so this interpretation cannot actually explain why AI experts think what they think.
+
+        1.5.5.1.1. Con:
+        They have a conflict of interest saying that because it overstates the importance of AI, because it fuels 'criti-hype' that benefits them [32], because they can market themselves as responsible and as caring about this issue, because many of them collect funds this way, because it portrays AI is a very important trendy issue and attracts interest (workers and customers as well as markets/stocks), and so on.
+
+          1.5.5.1.1.1. Con:
+          "Much easier to understand through the lens of a conflict of interest" does not imply that no arguments exist for the scenario that is harder to understand through the lens of a conflict of interest.
+
+        1.5.5.1.2. Pro:
+        It is psychologically normal to work on things that one believes will benefit humanity and oneself.
+
+        1.5.5.1.3. Pro:
+        Naively, criticism of the work being done by experts in a field would be expected to decrease funding, and those same experts would be unlikely to voice concerns.
+
+          1.5.5.1.3.1. Con:
+          They do not criticize work being done. Moreover, it did not decrease but rather [33] increase [34] funding, partly fueled by hype that overstates AI potentials.
+
+            1.5.5.1.3.1.1. Con:
+            In the context of the counterfactual of "if experts said the risk from AI was much lower than it really was", this is less relevant and may not oppose the conclusion.
+
+        1.5.5.1.4. Pro:
+        A theory that explains everything explains nothing - insofar as the accusation of a conflict of interest can be raised to dismiss what the experts say no matter what it is that they say, it is such a theory and thereby fails.
+
+  1.6. Con:
+  This inappropriately puts a focus on hypothetical far-future risks instead of and distracting from [35] addressing major already real and near-term problems and risks that we know are real such as sophisticated manipulation, surveillance, misinformation, oligarchic unaccountable control, use for scamming/impersonation/malicious purposes, intransparent algorithms, etc.
+
+    1.6.1. Pro:
+    Even some signatories, here Gary Marcus [36], pointed out that "AI risk ≠ AGI risk" and that "We need to stop worrying (just) about Skynet and robots taking over the world, and think a lot more about what criminals, including terrorists, might do with LLMs, and what, if anything, we might do to stop them".
+
+      1.6.1.1. Con:
+      That a signatory to the statement believes we should also worry about non-existential AI risks is, if anything, an argument that the statement is not inappropriate or a distraction.
+
+    1.6.2. Pro:
+    Before 2023, there already was a growing quite large literature on existential AI risk [37] which formalized its language such as terming a key problem, previously discussed more loosely, as "AI alignment [38]" and getting lots of publicity through venues such as popular Lex Friedman interviews or extensive new media coverage. Research on less hypothetical risks of AI in contrast such as about problems of recommendation systems shifting their users' preferences [39] is rather minimal.
+
+      1.6.2.1. Con:
+      AI x-risk would obviously be much more important if at all likely to happen anytime soon, so this complaint relies on the unjustified assumption that AI x-risk is far and unlikely.
+
+        1.6.2.1.1. Con:
+        It does lie on the premise that AI x-risk is in the relatively far future but that is a justified premise, mainly because there is very insufficient rationale for why that wouldn't be the case.
+
+          1.6.2.1.1.1. Con:
+          Declaring that your baseless assertion should be the null hypothesis does not make it so and does not make the assertion justified.
+
+    1.6.3. Pro:
+    It makes information and work on less extreme more reasonable risks seem boring and drowns it out – who cares about boosted mass-surveillance by a few or harmful manipulation at scale when AI could make us go extinct...
+
+      1.6.3.1. Con:
+      -> See 1.6.2.1.
+
+    1.6.4. Pro:
+    According to Lee Vinsel [40], "Technology bubbles create a lot of emotional energy – both excitement and fear – but they are bad information environments" and "'criti-hype' – criticism that amplifies technology hype by taking the most sensational claims of companies at face value and flipping them to talk about the hypothetical risks" can be bad for genuine efficient reasonable problem-solving.
+
+      1.6.4.1. Con:
+      That there might be some reason to exaggerate what risks there are does not mean the risks are not real or serious.
+
+    1.6.5. Pro:
+    "Talk of artificial intelligence destroying humanity plays into the tech companies’ agenda, and hinders effective regulation of the societal harms AI is causing right now [41]" and in the near-future because it "draws attention away from the real issue", including governments and policy-makers being distracted by this narrative.
+
+      1.6.5.1. Con:
+      -> See 1.6.2.1.
+
+    1.6.6. Con:
+    The assertion that x-risk from AI belongs in the far future is totally unsupported.
+
+      1.6.6.1. Con:
+      The assertion that x-risks from AI belongs in the near or mid future is totally unsupported.
+
+        1.6.6.1.1. Con:
+        Pointing out that an assertion is unsupported does not require asserting and supporting the assertion of the alternative possibilities.
+
+    1.6.7. Con:
+    Dismissing x-risk from AI as "hypothetical" is no argument whatsoever about how likely it is to occur.
+
+      1.6.7.1. Con:
+      It is only a note about it a) not being certain to occur and b) being highly speculative in regards to e.g. the way/shape and why it would occur.
+
+    1.6.8. Pro:
+    A major issue is the lack of transparency and public control or open sourcing of AI models.
+
+      1.6.8.1. Pro:
+      The 2024 Global Risk Report's GRPS respondents highlighted "Cyber insecurity and Technological power concentration as the only risk drivers of Adverse outcomes of AI technologies". This refers to that "production of AI technologies is highly concentrated, in a singular, globally integrated supply chain that favors a few companies and countries".
+
+      1.6.8.2. Con:
+      -> See discussion #62470: Keeping advanced AI innovations closed source is safer and better for society than completely open sourcing AI.
+
+    1.6.9. Pro:
+    This misprioritizes the contemporary mitigation of existential risk from AI in specific, which can be harmful to other areas more in need of resources, attention, professional work, media coverage, and policy-making.
+
+      1.6.9.1. Pro:
+      It makes people think AI risk is about skynet, self-aware robots, and other scifi scenarios when they think of AI risk instead of aware of the current (and near-term) problems that AI is already involved in or causing.
+
+        1.6.9.1.1. Con:
+        People concerned about AI x-risk are constantly complaining [42] about comparisons to skynet, so this is a problem with journalists and the general public being morons, which does not itself make it bad to raise the alarm about AI x-risk.
+
+      1.6.9.2. Pro:
+      It "remains to be seen if AIs will ever reach the kind of super-intelligence" and there is "no scientific evidence that we are on a pathway to sentiency" or "that such a pathway does exist". Experts find the real risk posed by AI rather is "its potential to distort human beliefs and generate political upheaval, for example by influencing upcoming elections".[1] [43]
+
+        1.6.9.2.1. Con:
+        Obviously it "remains to be seen" whether a speculative future technology is going to arrive, because it is in the future and not the present. That fact about how time works is not an argument that superintelligence is unlikely.
+
+          1.6.9.2.1.1. Con:
+          That component of the argument is about people prioritizing AI x-risk assuming or thinking that it's fairly certain that AI can in principle and in practice reach the kind of super-intelligence without sufficiently considering the possibility that they won't.
+
+        1.6.9.2.2. Con:
+        Sentience, the capacity of subjective experience, is a separate topic from intelligence. An AGI could be intelligent without being sentient and such an AI might be particularly likely to cause a catastrophe.
+
+          1.6.9.2.2.1. Con:
+          Possibly that point was about AGI, not sentiency in particular, or because sentiency may be required for or lead to AGI.
+
+        1.6.9.2.3. Con:
+        The statement of what is "the real risk posed by AI" is supported by an expert saying that the risk to the information ecosystem is real, which does not actually suggest that AI x-risk is not real or important. Since the quoted expert didn't actually support the statement it's just the author's opinion, and the author is a journalist and not a scientist.
+
+      1.6.9.3. Pro:
+      Some experts find that [44] "many of the more catastrophic AGI scenarios depend on premises [they] find implausible. For instance, there seems to be a prevailing (but unspoken) assumption that sufficient intelligence amounts to limitless real-world power".
+
+        1.6.9.3.1. Con:
+        "If this was true, more scientists would be billionaires" is false, because it does not follow from the fact that scientists are highly intelligent that they should have "sufficient" intelligence to make them powerful enough to make themselves billionaires.
+
+        1.6.9.3.2. Con:
+        Saying that there is a "prevailing (but unspoken) assumption" is putting an argument in people's mouths that they didn't make, i.e. a strawman.
+
+    1.6.10. Pro:
+    These are many big problems related to or stemming from AI which require the attention of policymakers and others. However, they have been around for a while and are hardly cataclysmic. The catastrophic anxieties are overblown and misdirected [45].
+
+      1.6.10.1. Pro:
+      For example, many are "more concerned about AI risk that seems less catastrophic [46] than all-out nuclear war but is probably likely", e.g. due to "challenges in dealing with the systems as we integrate them into different industries and military operations". Even some supporters of the statement seem to think so, with Gary Marcus clarifying that [47] "AI risk ≠ AGI risk [...] How likely is any of this? [...] We need to stop worrying (just) about Skynet and robots taking over the world [...]."
+
+      1.6.10.2. Con:
+      Pointing out the fact that a technology that we fear might come in the future has not already killed people in the present on the same magnitude as Covid-19 or the bombing of Nagasaki is an obviously flawed argument.
+
+        1.6.10.2.1. Con:
+        Those anxieties are in the preset nevertheless overblown and misdirected; since AI has been around for a while and isn't something entirely new the plausibility of cataclysmic impact is better assessable now as if that wasn't the case.
+
+          1.6.10.2.1.1. Con:
+          Just saying they are "nevertheless overblown and misdirected" neither defends the bad argument nor constitutes an argument in itself.
+
+    1.6.11. Pro:
+    There are more important problems to work on right now such and climate change mitigation, pandemic prevention [48], or unsustainability in general whereby many planetary boundaries are already exceeded or on a trend to soon be exceeded.
+
+  1.7. Con:
+  Risks of human extinction or civilization collapse from pandemics are far greater and more tangible. The risk of extinction from AI in the near- and mid-future – especially if ET hypotheses are excluded – is low.
+
+    1.7.1. Con:
+    The phrase "alongside risks such as pandemics and nuclear war" suggests a range of risk at least as large as the difference between pandemics and nuclear war. It is possible that pandemics are the greatest such risk, and yet AI still belongs in this category, regardless of how great the risk from pandemics is.
+
+      1.7.1.1. Con:
+      While it may belong in the same category, it's still not as tangible and should not be a current global priority (of comparable level). The risk may be as large but is an hypothetical and far-future risk that is more distracting than it should be higher priority now than it already was before 2023.
+
+      1.7.1.2. Pro:
+      It follows that no amount of pandemic risk can falsify the statement, and therefore emphasising pandemic risk is a non-argument.
+
+      1.7.1.3. Con:
+      The phrasing "alongside" clearly suggests they belong in roughly the same category of risk also in terms of the magnitude of risk.
+
+        1.7.1.3.1. Con:
+        If we think of category of risk separately from the magnitude of the risk, they are obviously the same category. Even if you could argue that AI x-risk is trivially unlikely, it's the same sort of catastrophe as a pandemic or nuclear war.
+
+          1.7.1.3.1.1. Con:
+          The full statement includes the term "priority" and thus "alongside xyz" here does not refer only to the magnitude without considering likelihood. One could also consider an invasion of mutated superfrogs as of the same magnitude of risk but quite unlikely.
+
+            1.7.1.3.1.1.1. Con:
+            What else is "suggests they belong in roughly the same category of risk also in terms of the magnitude of risk" supposed to mean if but to distinguish between category membership and likelihood?
+
+    1.7.2. Pro:
+    According to an applied ethicist [49], "AI is simply nowhere near gaining the ability to do this kind of damage".
+
+      1.7.2.1. Con:
+      Philosophy professors do not have relevant expertise with regard to forecasting progress in AI, so this is just some guy's opinion.
+
+        1.7.2.1.1. Con:
+        Likewise, AI researchers have little relevant expertise with regard to forecasting societal issues and ethical concerns either. That professor is not alone and many more sources with other experts saying the same exist.
+
+          1.7.2.1.1.1. Con:
+          How close AI is to being able to cause certain kinds of damage is, obviously, about progress in AI and not about the kinds of social or ethical issues a philosophy professor might have relevant expertise for.
+
+            1.7.2.1.1.1.1. Con:
+            It is also about society as in sociology and related social science and interdisciplinary fields. This question can be explored with the particular technology in development at the focus or society in which this technological development as embedded in at the focus. Applied ethicists – those with some expertise in technology and AI – can have expertise in social risks, society and what technology means for society in the real world [50]. In contrast, AI researchers are fixated on their favorite tool.
+
+              1.7.2.1.1.1.1.1. Con:
+              "What technology means for society" is a totally different question to how close AI is to reaching certain benchmarks of progress, and whether a philosophy professor's expertise is relevant to that other question does not matter here.
+
+          1.7.2.1.1.2. Con:
+          If many more, or better, sources exist than this one guy, that does not support "this one guy says so" as an argument, and just means a better source ought have been cited to begin with.
+
+          1.7.2.1.1.3. Con:
+          This individual's expertise can't be reduced to philosophy. He also is the founding director of the Applied Ethics Center at the University of Massachusetts Boston and his research "focuses on [51] the moral and political dilemmas arising after war, the culture of war and the ethics of technology", with extensive engagement with technological frontiers.
+
+    1.7.3. Pro:
+    Lead AI researcher at Meta, Yann Le Cunn has argued [52] that the idea of AI posing an existential risk to humanity preposterous because of a range of false assumption by tech-alarmists such as the fallacy of thinking that "because a system is intelligent, it wants to take control", largely ignoring that "We set their goals, and they don't have any intrinsic goal" where the dominance would be wherever it is in the real-world such as states' law enforcement using AI to counter malicious use of AI.
+
+      1.7.3.1. Con:
+      The supposed fallacy that "because a system is intelligent, it wants to take control" is a misstatement of the concept of instrumental convergence, which is not itself fallacious.
+
+        1.7.3.1.1. Con:
+        Systems can be very intelligent without problematic instrumental convergence issues and without having anything resembling "wants".
+
+      1.7.3.2. Con:
+      The assertion that "we set their goals, and they don't have any intrinsic goal" entirely ignores the technical problem of ensuring the goal that we give an AI is one we would desire - that is, AI alignment.
+
+    1.7.4. Pro:
+    These are near-term risks where preventive [53] and preparedness action could and should be taken now and which are neglected in terms of attention, research, policies and actions.
+
+      1.7.4.1. Pro:
+      The author of this claim had to write the Wikipedia article about pandemic prevention [54] because until 2020 nobody did before nor substantially afterwards. This was unsolicited (and basically no genuinely constructive of thankful feedback of any kind was given so far). The persisting low number of its pageviews [55] indicates there is low overall interest in pandemic prevention which likely is also reflected in other metrics such as other articles' pageviews, Google search statistics, and so on.
+
+        1.7.4.1.1. Pro:
+        The subject was assessed to be of "Low‑importance" [56] to all its WikiProjects by other users. This was affirmed twice because I challenged this twice saying that at least for "Disaster management" the importance of it is not "Low". This indicates this subject is seen to be of little importance albeit a more related WikiProject may assess the importance to be somewhat higher.
+
+      1.7.4.2. Pro:
+      The number of studies about pandemic prevention was quite low until the COVID-19 pandemic in 2020 [57].
+
+      1.7.4.3. Pro:
+      Coronavirus research at the Wuhan Institute of Virology was conducted under biosafety level 2, rather than the most secure [58] level 4.
+
+      1.7.4.4. Pro:
+      Many dangerous biolaboratory accidents have occurred so far,[1] [59][2] [60][3] [61][4] [62][5] [63][6] [64][7] [65] including pathogens that caused civilian infections.[8] [66][9] [67][10] [68] Biosafety and biosecurity protocols still haven't been adjusted.
+
+      1.7.4.5. Pro:
+      It remains or has become quite plausible that the COVID-19 pandemic directly or indirectly had a research- or laboratory-associated origin [69].
+
+      1.7.4.6. Pro:
+      The number of highly risky pathogen research laboratories [70] has skyrocketed amid the COVID-19 pandemic, raising chances of catastrophic accidents [71].
+
+      1.7.4.7. Pro:
+      For a start of pandemic prevention to close some of the most critical issues, establishing some international global-common-interest non-detrimental biosafety policies to prevent civilization collapse are quite simple. They only require a bit of research, some text-writing and some mechanisms such as inspections, verifications and so on and could get refined over time.
+
+      1.7.4.8. Pro:
+      The bandwidth of attention and policy-making is limited because such is not something many people are allocated (and possibly capable of) to spend their time on and think or deliberate about. Therefore there needs to be some prioritization, delegation, and so on where not every issue can be adequately addressed at once and/or an increase in the number of humans who work on such issues (e.g. policy-studies researchers).
+
+      1.7.4.9. Pro:
+      The seemingly low importance of genuine effective timely pandemic prevention may mean that the statement does not mean extinction risk of AI should be of high priority but only on-par with that of pandemics which, again, seems to be quite low.
+
+      1.7.4.10. Con:
+      The proposed "International Treaty on Pandemic Prevention, Preparedness and Response [72]" indicates there is some tangible recognition of a priority and intention for action in regards to mitigating pandemic risks.
+
+      1.7.4.11. Pro:
+      Another indication of this not being a priority is that the U.S. controls on gain-of-function (GoF) research introduced under Obama have been rolled back [73], that this move has not been undone as of 2023, and that one is pedantic [74] what is or isn't classed under GoF [75] where e.g. research that makes deadly viruses more transmissible [76] is not described as such with intense criticism of those who call such that way [77]. A simple step would be to bring back U.S. GoF restrictions and to make them more stringent.
+
+  1.8. Pro:
+  AGI (Artificial General Intelligence), is the only thing that could pose an existential risk to all of humanity. Simulations of nuclear war and pandemics indicate that survivors is likely even in the worst case scenario (source needed)
+
+    1.8.1. Con:
+    Nuclear weapons are powerful enough to kill all humans. All-out nuclear war, technical faults, false alarms or malicious actors may lead to launching of nuclear weapons which could kill most humans. Such destruction may lead to the end of humanity.
+
+    1.8.2. Con:
+    An engineered disease could theoretically kill or sterilize all or most humans, which may lead to the end of humanity.
+
+      1.8.2.1. Con:
+      It might be harder for humans than AI to engineer such a disease
+
+        1.8.2.1.1. Pro:
+        Currently and in the forseeable future it is still easier for humans to both engineer and release such a disease.
+
+        1.8.2.1.2. Pro:
+        Humans would rather use the AI as a tool among many other tools for such a purpose rather than a kind of AGI doing this on its own.
+
+      1.8.2.2. Pro:
+      There needs to be a certain number of humans otherwise we may be a 'dead species walking [78]' – a certain level of genetic diversity is needed and hence a small number/group of survivors may not survive for long.
+
+      1.8.2.3. Pro:
+      -> See 1.2.2.1.
+
+    1.8.3. Con:
+    Malicious or otherwise harmful nanotechnology would be hard to detect and avoid, and may have the capacity to kill or sterilize all or most humans, which may lead to the end of humanity.
+
+      1.8.3.1. Pro:
+      This is largely not a problem of AI but foremost and first of other areas like nanotechnology, micro- and bioengineering, and e.g. reliable control of laboratory activities and equipment.
+
+    1.8.4. Con:
+    But it would first have to use such means and/or wait until they have caused great havoc.
+
+    1.8.5. Con:
+    The higher likelihoods of small-scale nuclear wars at the long-term and up-to-large-scale pandemics at the near-term both still far outweigh, in terms of priority/concern, the higher likelihood for potential of full rather than near-complete extinction of hypothetical AI risks.
+
+      1.8.5.1. Con:
+      This assumes that it is in fact true that the risk of nuclear war and pandemics are higher, and sufficiently so to outweigh extinction risk from AI.
+
+        1.8.5.1.1. Con:
+        Since unlike superintelligent AI such pandemics could plausible start occuring at any moment, their risk is higher.
+
+          1.8.5.1.1.1. Con:
+          While it could be argued that we are not so uncertain about when AGI will arrive that it is not plausible it will arrive tomorrow, looking at the present-day likelihood is not even about the near-term future.
+
+    1.8.6. Pro:
+    Catastrophes like pandemics or nuclear wars are not intelligent agents capable of hunting down remaining survivors.
+
+    1.8.7. Con:
+    It is highly unlikely to be successfully used this way as: a) no accident could lead to such, b) no sizable human motivation for programming AGI to cause human extinction (rather than only e.g. a select group of people) is known to exist, and c) it is infeasible that a relatively small group of actors could build and/or open such a Pandora's box (which is may be the case for nuclear weapons and engineered pandemics).
+
+    1.8.8. Pro:
+    AI is the only technology that can improve itself
+
+      1.8.8.1. Con:
+      Only hypothetically and nothing indicates this is sufficiently possible. It could be, but likely not before the mid-to-far future and may also not be possible.
+
+      1.8.8.2. Con:
+      It is unclear if AI also refers to biological entities (and partly- or semi-biological ones). Organoid intelligence for example may also be able to improve itself.
+
+  1.9. Con:
+  The statement is thought to refer to man-made AIs only, but not AIs manufactured or operated by extraterrestrial-origin beings where risks for human extinction in specific (explicitly referred to in this call) may be more applicable.
+
+    1.9.1. Con:
+    There is no reason to think hostile alien AIs exist or that we could do anything to stop them if they did exist, so including them in a global priority would be foolish.
+
+      1.9.1.1. Pro:
+      However difficult it would be to stop a new AGI that wants to defeat humanity to control Earth's resources, an alien AI that conquered its homeworld and every star between there and here would be many times more powerful.
+
+        1.9.1.1.1. Con:
+        This misrepresents the claim above it: it does not make the assumptions that a) it conquered its homeworld and that b) it conquered every start between there and here.
+
+          1.9.1.1.1.1. Con:
+          Not every claim about what an alien AI would be like is a strawman of your highest-level claim about alien AIs.
+
+        1.9.1.1.2. Con:
+        Alien AIs would not necessarily have conquered its homeworld and every star between there and here. This is rather unlikely and nothing indicates or substantiates it would be likely.
+
+        1.9.1.1.3. Pro:
+        Arguments like instrumental convergence [79] that relate to intelligent agents in general as a category, naturally apply to alien AGIs as much as the apply to human ones.
+
+      1.9.1.2. Con:
+      There is no reason to believe all aliens are neither hostile nor hostile undeliberately (e.g. by accident while trying to do good).
+
+        1.9.1.2.1. Con:
+        In relation to existential risk from extraterrestrials, non-hostile aliens are not a risk and are unrelated.
+
+          1.9.1.2.1.1. Con:
+          That may be true, but it is unrelated. The claim is only stating that some may be hostile. (And also makes the side-note that non-hostile aliens can also bring or represent new risks – that is not "unrelated".)
+
+      1.9.1.3. Con:
+      This is not only about whether we could do anything to stop them if they did exist but about whether there is indeed "extinction" risk.
+
+      1.9.1.4. Con:
+      Mitigating extinction risk of hypothetical far-future AGI that may even be impossible and is not a pressing concern is foolish already. This just makes a point how its proclaimed extinction risk – risk of extinction in specific – of AI is not entirely foolish but a somewhat realistic possibility also near-term.
+
+        1.9.1.4.1. Con:
+        A lot of AI professors signed a statement [80] that suggests they think otherwise, which should be sufficient that action on AI risk cannot be dismissed as "foolish" out-of-hand.
+
+          1.9.1.4.1.1. Con:
+          Many scientists and researchers have argued against them. They can have a conflict of interest or little knowledge about risks, societal impacts, and so on instead of about technological aspects of AI. Signing a statement does not make it true. It's not "dismissed as 'foolish'", other branches and arguments go into more detail of the why it's inappropriate. They have brought forward nearly no reasons so it per se can't be addressed well. It can't be dismissed.
+
+            1.9.1.4.1.1.1. Con:
+            Making arguments against a concept in one thread does not entitle you to dismiss that concept without argument in other threads, you're supposed to link supporting arguments as pros where support is needed, not just say "I've already proved I'm right elsewhere".
+
+      1.9.1.5. Con:
+      We can't know if we can't do anything about that risk. For example, we could get educated on space laws [81] (to use the knowledge in our defense in terms of understanding inter-ET interactions and secondarily in terms of trials and so on), try to prove our worth as a species that should not be destroyed (e.g. solving problems ourselves and not being a resource-extracting cancer to ecosystems we inhabit), or 'befriend' a (or some) nonhostile protective extraterrestrial civilization(s).
+
+        1.9.1.5.1. Con:
+        These are common sci-fi plots, but we have little reason to believe they would occur in contact with actual aliens.
+
+          1.9.1.5.1.1. Con:
+          It is irrelevant whether or not they are common sci-fi plots.
+
+          1.9.1.5.1.2. Pro:
+          Stories where humanity has to prove their worth to an alien judge in some way or be destroyed is a common trope [82].
+
+            1.9.1.5.1.2.1. Con:
+            This is irrelevant.
+
+              1.9.1.5.1.2.1.1. Con:
+              "Here is how this example fits a fictional trope" is obviously relevant to the claim that the examples are sci-fi plots.
+
+                1.9.1.5.1.2.1.1.1. Con:
+                It is completely irrelevant whether or not things are sci-fi plots. The entire debate premise that AI could be of extinction-level risk or close to it is also a common sci-fi plot. Pointing this out is off-topic and not an argument.
+
+                  1.9.1.5.1.2.1.1.1.1. Con:
+                  This is irrelevant, because irrelevance is relational and not transitive
+
+          1.9.1.5.1.3. Pro:
+          One way befriending a protective alien civilization could play out is the "good" aliens giving humans advanced weapons to fight the "bad" aliens with, which is a common trope that tvtropes categorises as a form of the Humans are Warriors [83] trope.
+
+            1.9.1.5.1.3.1. Con:
+            This is irrelevant.
+
+              1.9.1.5.1.3.1.1. Con:
+              -> See 1.9.1.5.1.2.1.1.
+
+    1.9.2. Con:
+    Other paranormal versions of existing existential risks could be described as making extinction risk "more applicable", such as a zombie virus pandemic. We similarly do not refer to the zombie apocalypse when discussing existential risk from pandemics, so ignoring alien AIs is normal and expected.
+
+      1.9.2.1. Con:
+      Extraterrestrials are not "paranormal". Indeed, they are not only plausible but also feasible to be able to have come here.
+
+      1.9.2.2. Con:
+      A significant amount of the research literature on existential risks considers risks from extraterrestrials, and not only when referring to the, large, risks of active SETI.
+
+    1.9.3. Pro:
+    The statement does not clarify or hint at extraterrestrial-origin AI also being within the scope of its warning.
+
+      1.9.3.1. Pro:
+      This means that those who signed it likely all or largely did not include this risk in the ways AI risks could be of extinction-level type.
+
+    1.9.4. Pro:
+    No news outlet or other notable media source reported on the warning as also referring to extraterrestrial-origin AIs.
+
+    1.9.5. Pro:
+    Extraterrestrial-origin beings may not use AIs or AGIs if they intended to cause human extinction and hence the statement would still be inappropriate because it would misplace the focus. For example, they could use artificial life or biological beings for such purposes or purposes that lead to such.
+
+      1.9.5.1. Con:
+      This is assuming a living extraterrestrial civilization which owns AIs and can use them as weapons. This is a strange assumption to make, in a discussion about the risk of a superintelligent AI destroying civilization.
+
+        1.9.5.1.1. Con:
+        This claim makes multiple false assumptions: a) they do not need to be living, only to be active b) they do not need to own AI, only be able to operate or exploit them c) they do not need to be able to use them as weapons, exploitation would also be possible if they made humans to use them as weapons or otherwise destructively.
+
+          1.9.5.1.1.1. Con:
+          These are all semantic nitpicks that do nothing to address the actual argument; a "living civilization" may not be composed of biological creatures, saying that a civilization that uses AI does not "own AI" because they're not chattel is semantic, and indirectly using an AI to attack humanity is still weaponizing it.
+
+            1.9.5.1.1.1.1. Con:
+            Those non-biological creatures, for example, may be inactive similar to hibernation, hence this misrepresents my claim.
+
+            1.9.5.1.1.1.2. Con:
+            More importantly, the claim is (also and in specific) about exploiting our AI which would not be AI they own and hence grossly misrepresents the claim.
+
+        1.9.5.1.2. Con:
+        This is more or less off-topic to the claim above because that is specifically about non-AI alternatives extraterrestrial-origin beings could hypothetically use. It points out AI would not be the only thing they could use and hence in that context highlighting AI may be misplaced narrow focus.
+
+        1.9.5.1.3. Pro:
+        The obvious way a dangerous AI of extraterrestrial origin would threaten humanity is if it conquered its original planet. Such an AI would be an alien civilization unto itself and whatever weapons it used would be a threat from extraterrestrial AIs.
+
+          1.9.5.1.3.1. Con:
+          This does not refute the point. Moreover, with extraterrestrial-origin beings, AIs were also referred to, especially but not only sentient ones. They (biological or AIs or other kinds) could have sent AI probes and this does not require the AI to have conquered its original planet.
+
+    1.9.6. Pro:
+    If extraterrestrial-origin beings wanted to cause human extinction, it is thought that they could have done so long ago since it would be highly unlikely that they only arrived very recently.
+
+      1.9.6.1. Con:
+      This is a reason not to consider extraterrestrial AIs, and to focus on extinction risk from manmade AI.
+
+        1.9.6.1.1. Con:
+        Then the extinction risk is near zero in the near- and mid-future and only distracts from the real problems in the present and near-future [84] and more realistic problems in the far-future, notably many that do not cause extinction but large loss of life or quality of life.
+
+          1.9.6.1.1.1. Con:
+          An actual argument that extinction risk is near zero from human-made AI would be nice, and seems required in support of a claim that the statement on AI risk should refer to space aliens instead.
+
+            1.9.6.1.1.1.1. Con:
+            These arguments at the levels further up, e.g. attacking the claims that this would be the case at the top-level. Moreover, the claim is specific in stating "near- and mid-future" and "extinction risk" (rather for example mass casualty risk).
+
+            1.9.6.1.1.1.2. Con:
+            This is complete misinterpretation of a concise claim – it does not argue that it "should refer to space aliens instead", it states that the largest source of potential extinction risk would be from extraterrestrial-origin beings deploying or exploiting AI systems. This does not mean that it would only refer to this risk, but that this is considered among the risks.
+
+    1.9.7. Pro:
+    When risks from human-made AI weapons systems getting exploited by non-human intelligences are also included in the risks that the statement refers to, human-made defense systems and built-in control measures would likely be sufficient to avert extinction-level impacts if AI-associated problems were to occur.
+
+      1.9.7.1. Con:
+      From this would follow that human-made AI weapons systems getting exploited by non-human intelligences are not the primary extinction risk from AI, not that the risk of extinction from AI is itself very low.
+
+  1.10. Con:
+  AI has the potential to greatly benefit society, from improving healthcare to increasing efficiency in many sectors. While it's important to mitigate risks, it's also important not to lose sight of these potential benefits.
+
+    1.10.1. Con:
+    Some actions that would mitigate risk can also help us capture the benefits of AI, so there is no reason that these may be opposed.
+
+      1.10.1.1. Pro:
+      Solving AI alignment, the problem of ensuring AI does what we want, has the upside that then the AI does what we want - even if we were motivated to solve the problem more by fear that misaligned AI will kill us.
+
+  1.11. Pro:
+  Potential risks of the general usage of AI are not yet fully known to humanity; therefore AI must be thoroughly studied and analyzed before having it applied in the fields many people aspire it to be applied into. Furthermore, AI has been proved[1] [85] to reduce critical thinking - especially within the youth -, which is fundamental to the democratic process of a nation, and ultimately, for the world.
+
+    1.11.1. Con:
+    This is true, but prioritizing mitigating "the risk of extinction" in specific is detrimental to that and distracts from it.
+
+    1.11.2. Con:
+    The contemporary democratic processes and ways AI are designed and applied are problematic, not AI software per se itself. AI could also boost public deliberation in collective decision-making processes in various ways such as good adoption of well-working reasoning agents, knowledge-highlighting- and Web search engine-improvements.
+
+  1.12. Con:
+  The means at which A.I would cause extinction( becoming evil or gaining controls to military weapons etc..) is far easier to stop than a pandemic or nuclear war. The A.I would most likely be easily shut down.
+
+    1.12.1. Con:
+    "Stop an AI becoming evil" is a crude way of expressing the AI alignment problem [86] - which is still an open problem in research and can't just be dismissed as "easy".
+
+    1.12.2. Con:
+    Assuming that hostile AI would use a specific easy-to-counter strategy, like trying to seize control of particular existing weapons, is foolish considering that an AI is a live opponent which may be smarter than any human.
+
+    1.12.3. Con:
+    Any rogue AI that is not already powerful enough to defeat humanity will try to feign being helpful and harmless; this could make shutting down the AI before it starts killing everyone a coordination problem much like coordinating on carbon emissions or nuclear disarmament.
+
+      1.12.3.1. Con:
+      If it can successfully feign that, it's unlikely to be the cause of some 'extinction'-level impacts. While it possible that it e.g. deploys large-scale neuroengineering that makes people believe such things, these are far-future scenarios that are extremely hypothetical and may not have a large relation to risks and problems in practice and the real-world.
+
+        1.12.3.1.1. Con:
+        An AI that was able to directly neuroengineer people to mind-control them could just enslave everyone directly, so that's irrelevant to a treacherous turn and is just a weird tangent.
+
+          1.12.3.1.1.1. Con:
+          Indeed, it points out how unrealistic such scenarios are. This claim strengthens the point made.
+
+        1.12.3.1.2. Con:
+        We already have AI capable of feigning being helpful and harmless, it's called chatGPT. Future AI will be at least as verbally fluent, and capable of the same obsequiousness, all that is required is that the formless thing behind the mask [87] develops agency.
+
+          1.12.3.1.2.1. Con:
+          Those are gimmicks because of its training data, not because it actually intends to feign people that way. Cleverbot could do the same things a decade ago but wasn't hyped.
+
+          1.12.3.1.2.2. Con:
+          This is not sufficient to be able to continue with extinction-level impacts, it may trick a few individuals but not advanced security systems and military structures who are well aware the AI is currently engaging in such activities to continue or launch its extinction-level activities.
+
+        1.12.3.1.3. Con:
+        The obvious implication of an AI that is "not already powerful enough" feigning being helpful and harmless is that it no longer feigns when it becomes powerful enough, so conditioning its impacts on it feigning is wrong.
+
+      1.12.3.2. Pro:
+      Any AI intelligent enough that it could be a threat is also intelligent enough to be extremely useful to humanity, so the temptation to "defect" by installing a copy of an AI into a new system or doing similar things that spread its power and influence will be strong.
+
+        1.12.3.2.1. Con:
+        While that may possibly be true, being useful while also causing extinction is unlikely to be seen as beneficial on collective levels. Concerning defectors, there can be measures to prevent such and even if those fail, an AI that only requires to be installed on systems or readily-available systems is unlikely to also be very powerful or as powerful as necessary in this context.
+
+          1.12.3.2.1.1. Con:
+          In context (a pro supporting a claim about AI that feigns being helpful and harmless), "being useful while also causing extinction" is not the trade-off that any but the most concerned critics will see in the AI in question.
+
+            1.12.3.2.1.1.1. Pro:
+            The larger risk comes from AI faking being benevolent to secure a powerful position where it then turns malicious and launches an extinction campaign.
+
+          1.12.3.2.1.2. Con:
+          This concedes the central point that a collective action problem exists, and then just asserts that "there can be measures" to deal with it. There can be measures to deal with defection in terms of carbon emissions also, but it has still proven difficult.
+
+            1.12.3.2.1.2.1. Con:
+            The point is not about the possibility of measures, but that it's not like installing a software using some USB stick but more like getting access to Area 51 to install some very specific optimized software onto a high-grade expensive AI hardware in a costly well-controlled rare robot. Kitchen robots are unlikely to have necessary capabilities combined with lack of hardware controls.
+
+          1.12.3.2.1.3. Con:
+          Since the whole point of the argument is that the AI is not powerful enough and is seeking to grow in power without being stopped early, the idea that the AI is "not powerful enough" at this early growing stage is not an argument against.
+
+      1.12.3.3. Pro:
+      This is why algorithmic transparency, explainable AI, and open source AI are important. If we can see and understand how the AI does work such feigning is or can be made impossible.
+
+      1.12.3.4. Con:
+      While such AI may be extremely dangerous, it's unlikely that it will get built into systems where or deployed as widely so that this switch of faked intentions to harmful ones can have extinction impacts even in the far future.
+
+    1.12.4. Con:
+    Risks come from wide or onto-critical-systems deployments of AI that through upgrades, learning or patches switches or can be switched to being harmful later on.
+
+    1.12.5. Pro:
+    Any hardware or systems that AIs run on that could become dangerous could have or be required to have kill-switches that can't be disabled and are implemented on the physical/hardware-level.
+
+      1.12.5.1. Con:
+      Implementing kill-switches on all such hardware would require intrusive legislation and strong collective action, and will not happen by default, so this is not grounds for considering AI x-risk "easy".
+
+        1.12.5.1.1. Con:
+        Depending on which hardware is required for such most advanced AI, it can be relatively easy when compared to some other difficult challenges or at least "far easier [...] than [to stop or prevent] a pandemic or any kind of nuclear war" and without legislation being considered "intrusive". That such AIs can run on any kind of consumer machines/hardware is speculation and it's quite likely that at least at first it can't after which safety measures can be taken.
+
+          1.12.5.1.1.1. Con:
+          Even if true, if it were easier to solve AI x-risk than to solve pandemics and nuclear war, that would not refute 'should be a global priority alongside' pandemics and nuclear war; if it's more tractable [88], it might even merit a higher priority to work on, because such work is more cost-effective.
+
+            1.12.5.1.1.1.1. Con:
+            This is the case only if one makes the following assumptions: 1. pandemics and nuclear war already are an actual global priority 2. the current level of work and global priority of AI x-risk isn't already sufficient for the time being (only so much can be done so long in advance). Both assumptions are false.
+
+              1.12.5.1.1.1.1.1. Pro:
+              Lots of people are already involved in AI x-risk research such as exploring concepts, communicating research results, or studying the subject. This becomes clear for example when one checks how many organizations have this as one of their key goals or topics, and how many studies there are on the subject.
+
+              1.12.5.1.1.1.1.2. Pro:
+              Pandemics are a tangible proven current problem with devastating pandemics killing and hurting people since centuries and just recently with COVID-19 and with big and increasing risks for another pandemic that could be more deadly in terms of total numbers of lives lost, years of potential life lost, and fraction of global population lost. Nuclear "close-calls" [89] and issues with nuclear weapons [90] indicate real nuclear war risks. In contrast, AI x-risk is a fully hypothetical fully future risk.
+
+    1.12.6. Pro:
+    Not relying merely on technological measures such as biometric identification but having humans in the loop – and non-algorithmic decision-making more broadly – at various points can prevent AIs from getting that powerful or gaining such access sooner or later.
+
+    1.12.7. Pro:
+    It is easy to not connect an AI to a nuclear weapons system for example. It would be stupid to do so. The same also applies to potentially mass-manufactured kitchen robots and drones that do not require to run the most high-tech most expensive AI software or at least not without kill-switches.
+
+      1.12.7.1. Con:
+      If a device can be hacked, it does not have to itself be running the most advanced AI software to be vulnerable to subordination by AI, and "smart" kitchen equipment is famously insecure - the adage goes that "the S in IOT stands for security".
+
+        1.12.7.1.1. Con:
+        That it can be hacked does not imply that the AI could magically do anything with it – for instance the most it could do with an IOT fridge would be setting the temperature too warm or cold for the purpose it was intended for.
+
+      1.12.7.2. Con:
+      That it would be stupid to do something does not necessarily mean that a government or corporation isn't going to do it. Actually ensuring no-one does anything stupid is a coordination problem.
+
+Sources:
+[1] https://www.iguazio.com/glossary/model-accuracy-in-ml/
+[2] https://www.dexerto.com/tech/chatgpt-4-is-more-likely-to-provide-false-information-finds-new-study-2093383/
+[3] https://arxiv.org/abs/2303.12712
+[4] https://arxiv.org/abs/2401.11817
+[5] https://en.wikipedia.org/wiki/Hallucination
+[6] https://ourworldindata.org/uploads/2022/12/When-do-experts-expect-Artificial-General-Intelligence-big-2048x1158.png
+[7] https://twitter.com/maxhkw/status/1635693113560772633
+[8] https://cdn.openai.com/papers/gpt-4.pdf
+[9] https://en.wikipedia.org/wiki/Deep_learning#Deep_neural_networks
+[10] https://youtu.be/UB_p3s5rBSM?t=434
+[11] https://www.lesswrong.com/posts/mHqQxwKuzZS69CXX5/whole-brain-emulation-no-progress-on-c-elegans-after-10
+[12] https://doi.org/10.1038%2Fs41467-023-38626-y
+[13] #
+"referring e.g. to 15-90 years from now (could also be 25-140 but certainly isn't within the next 10 years or in 1000 years)"
+[14] https://en.wikipedia.org/wiki/Selection_bias
+"Selection bias is the bias introduced by the selection of individuals, groups, or data for analysis in such a way that proper randomization is not achieved, thereby failing to ensure that the sample obtained is representative of the population intended to be analyzed."
+[15] https://en.wikipedia.org/wiki/Wetware_computer
+[16] https://en.wikipedia.org/wiki/Reductionism
+[17] https://en.wikipedia.org/wiki/Boltzmann_brain
+[18] https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy
+[19] https://theweek.com/artificial-intelligence/1023931/ai-human-extinction
+[20] https://doi.org/10.1016%2Fj.isci.2023.106165
+[21] https://80000hours.org/articles/anonymous-misconceptions-about-biosecurity/
+"The one that I hear most recently is that ChatGPT is going to let people be weaponeers. That drives me berserk because telling someone step-by-step how to make a virus does not in any way allow them to make a weapon. It doesn’t tell them how to assemble it, doesn’t tell them how to grow it up, it doesn’t tell them how to purify it, test it, deploy it, none of that.
+
+ If you lined up all the steps in a timeline of how to create a bioweapon, learning what the steps are would be this little chunk on the far left side. It would take maybe 10 hours to figure that out with Google, and maybe ChatGPT will give you that in one hour.
+
+ But there’s months and years worth of the rest of the process, and yet everyone’s running around saying, “ChatGPT is going to build a whole generation of weaponeers!” No way."
+[22] https://www.theverge.com/2022/8/25/23321553/tesla-takedown-videos-child-mannequins-dawn-project
+[23] https://en.wikipedia.org/wiki/Environmental_effects_of_aviation
+[24] https://intelligence.org/2017/10/13/fire-alarm/
+[25] https://www.rollingstone.com/music/music-features/udio-ai-music-chatgpt-suno-1235001675/
+[26] https://en.wikipedia.org/wiki/Attention_Is_All_You_Need
+[27] https://en.wikipedia.org/wiki/Generative_pre-trained_transformer
+[28] https://en.wikipedia.org/wiki/Text-to-image_model
+[29] https://www.weforum.org/publications/global-risks-report-2024/digest/
+[30] https://www.kialo.com/among-risks-in-a-long-term-10-year-period-the-survey-ranks-adverse-outcomes-of-ai-technologies-at-6-compared-to-63178.634
+[31] https://web.archive.org/web/20250829022731/https://www.weforum.org/publications/global-risks-report-2024/digest/
+[32] https://www.newscientist.com/article/mg25834352-800-how-this-moment-for-ai-will-change-society-forever-and-how-it-wont/
+[33] https://www.nytimes.com/2023/03/14/technology/ai-funding-boom.html
+[34] https://edition.cnn.com/2023/07/23/business/ai-vc-investment-dot-com-bubble/index.html
+[35] https://www.newscientist.com/article/mg25834352-800-how-this-moment-for-ai-will-change-society-forever-and-how-it-wont/
+"Experts interviewed by New Scientist warned that both hype and criti-hype can distract from the urgent task of managing actual risks from generative AIs."
+[36] https://garymarcus.substack.com/p/ai-risk-agi-risk
+[37] https://en.wikipedia.org/wiki/Existential_risk_from_artificial_general_intelligence
+[38] https://en.wikipedia.org/wiki/AI_alignment
+[39] https://proceedings.mlr.press/v162/carroll22a.html
+[40] https://www.newscientist.com/article/mg25834352-800-how-this-moment-for-ai-will-change-society-forever-and-how-it-wont/
+[41] https://www.nature.com/articles/d41586-023-02094-7
+[42] https://intelligence.org/2018/02/28/sam-harris-and-eliezer-yudkowsky/#4
+[43] https://www.newscientist.com/article/2384063-forget-human-extinction-these-are-the-real-risks-posed-by-ai-today
+[44] https://techxplore.com/news/2023-06-ai-wont-alland-campaign-eye.html
+[45] https://www.scientificamerican.com/article/ai-is-an-existential-threat-just-not-the-way-you-think/
+[46] https://www.newscientist.com/article/2338644-a-third-of-scientists-working-on-ai-say-it-could-cause-global-disaster/
+[47] https://www.newscientist.com/article/2338644-a-third-of-scientists-working-on-ai-say-it-could-cause-global-disaster/
+[48] https://en.wikipedia.org/wiki/Pandemic_prevention
+[49] https://www.scientificamerican.com/article/ai-is-an-existential-threat-just-not-the-way-you-think/
+[50] https://en.wikipedia.org/wiki/Applied_ethics
+"Applied ethics is the practical aspect of moral considerations. It is ethics with respect to real-world actions and their moral considerations in private and public life, the professions, health, technology, law, and leadership."
+[51] https://www.aacu.org/podcasts/academicminute/2023-02-nir-eisikovits-umass-boston-a-i-and-everyday
+[52] https://time.com/6694432/yann-lecun-meta-ai-interview/
+[53] https://en.wikipedia.org/wiki/Pandemic_prevention
+[54] https://en.wikipedia.org/wiki/Pandemic_prevention
+[55] https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&redirects=0&range=latest-90&pages=Pandemic_prevention
+[56] https://en.wikipedia.org/w/index.php?title=Talk%3APandemic_prevention&diff=988761819&oldid=954044479
+[57] https://commons.wikimedia.org/wiki/File:Studies_about_pandemic_prevention_in_PubMed_by_year_\(full\).png
+[58] https://www.technologyreview.com/2021/06/29/1027290/gain-of-function-risky-bat-virus-engineering-links-america-to-wuhan/
+"wo years later, Daszak and Shi published a paper reporting how the Chinese lab had engineered different versions of WIV1 and tested their infectiousness in human cells. The paper announced that the WIV had developed its own reverse-genetics system, following the Americans’ lead. It also included a troubling detail: the work, which was funded in part by the NIH grant, had been done in a BSL-2 lab. That meant the same viruses that Daszak was holding up as a clear and present danger to the world were being studied under conditions that, according to Richard Ebright, matched “the biosafety level of a US dentist’s office.”"
+[59] https://blogs.scientificamerican.com/observations/nearly-400-accidents-with-dangerous-pathogens-and-bio-toxins-reported-in-u-s-labs-over-seven-years/
+[60] https://www.scientificamerican.com/article/bio-unsafety-level-3-could-the-next-lab-accident-result-in-a-pandemic/
+[61] https://eu.usatoday.com/story/news/2016/06/02/newly-disclosed-cdc-lab-incidents-fuel-concerns-safety-transparency/84978860/
+[62] https://www.theguardian.com/science/2014/dec/04/-sp-100-safety-breaches-uk-labs-potentially-deadly-diseases
+[63] https://en.wikipedia.org/wiki/List_of_laboratory_biosecurity_incidents
+[64] https://theintercept.com/2022/11/01/biosafety-lab-accident-chikungunya-virus/
+"- The Intercept obtained over 5,500 pages of NIH documents, including 18 years of laboratory incident reports, detailing hundreds of accidents.
+- Documents show that accidents happen even in highly secure BSL3 and BSL4 labs, and that in some cases they lead to infection."
+[65] https://www.vox.com/future-perfect/2019/3/20/18260669/deadly-pathogens-escape-lab-smallpox-bird-flu
+"Now, the vast majority of these mistakes never infect anyone. And while 1,059 is an eye-popping number of accidents, it actually reflects a fairly low rate of accidents — working in a controlled biological agents lab is safe compared to many occupations, like trucking or fishing.
+
+But a trucking or fishing accident will, at worst, kill a few dozen people, while a pandemic pathogen accident could potentially kill a few million. Considering the stakes and worst-case scenarios involved, it’s hard to look at those numbers and conclude that our precautions against disaster are sufficient."
+[66] https://www.barnesandnoble.com/w/pandoras-gamble-alison-young/1141978612
+[67] https://eu.usatoday.com/story/news/2015/05/28/biolabs-pathogens-location-incidents/26587505/
+"On a global scale, a lab accident is considered by many scientists to be the likely explanation for how an H1N1 flu strain re-emerged in 1977 that was so genetically similar to one that had disappeared before 1957 it looked as if it had been "preserved" over the decades. The re-emergence "was probably an accidental release from a laboratory source," according to a 2009 article in the New England Journal of Medicine."
+[68] https://en.wikipedia.org/wiki/Sverdlovsk_anthrax_leak
+"On 2 April 1979, spores of Bacillus anthracis (the causative agent of anthrax) were accidentally released from a Soviet military research facility in the city of Sverdlovsk, Soviet Union (now Yekaterinburg, Russia). The ensuing outbreak of the disease resulted in the deaths of at least 66 people, although the exact number of victims remains unknown. The cause of the outbreak was denied for years by the Soviet authorities, which blamed the deaths on consumption of tainted meat from the area, and subcutaneous exposure due to butchers handling the tainted meat."
+[69] https://www.kialo.com/did-covid-19-originate-from-a-lab-leak-56546
+[70] https://www.globalbiolabs.org/policy-briefs
+[71] https://www.science.org/content/article/growing-number-high-security-pathogen-labs-around-world-raises-concerns
+[72] https://en.wikipedia.org/wiki/International_Treaty_on_Pandemic_Prevention%2C_Preparedness_and_Response
+[73] https://www.washingtonpost.com/nation/interactive/2021/a-science-in-the-shadows/
+[74] https://www.science.org/content/blog-post/gain-function-not-so-fast
+[75] https://www.nytimes.com/2022/10/22/science/covid-virus-laboratory-experiments.html
+[76] https://doi.org/10.1101%2F2022.10.13.512134
+[77] https://theintercept.com/2021/09/09/covid-origins-gain-of-function-research/
+[78] https://en.wikipedia.org/wiki/Extinction_debt
+[79] https://en.wikipedia.org/wiki/Instrumental_convergence
+[80] https://en.wikipedia.org/wiki/Statement_on_AI_risk_of_extinction
+[81] https://en.wikipedia.org/wiki/Space_law#Spacefaring_machines_and_space_colonization
+[82] https://tvtropes.org/pmwiki/pmwiki.php/Main/HumanityOnTrial
+[83] https://tvtropes.org/pmwiki/pmwiki.php/Main/HumansAreWarriors
+[84] https://www.nature.com/articles/d41586-023-02094-7
+[85] https://slejournal.springeropen.com/articles/10.1186/s40561-019-0088-z
+[86] https://en.wikipedia.org/wiki/AI_alignment#The_Alignment_Problem
+[87] https://www.nytimes.com/2023/05/30/technology/shoggoth-meme-ai.html
+[88] https://forum.effectivealtruism.org/topics/tractability
+[89] https://en.wikipedia.org/wiki/List_of_nuclear_close_calls
+[90] https://interestingengineering.com/culture/usaf-captain-recalls-ufo-encounter

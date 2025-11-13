@@ -1,0 +1,89 @@
+Diskussionsname:
+Wie werden auf einem Planeten mit dezentralen, freien und solidarischen Gesellschaften globale Entscheidungen getroffen?
+
+1. Frage:
+Wie werden auf einem Planet mit dezentralen, freien und solidarischen Gesellschaften globale Entscheidungen getroffen?
+
+  1.1. These:
+  [A] Nach ausführlicher digitaler Diskussion aller Interessierten des Planeten wird digital abgestimmt. Für eine Entscheidung ist eine hohe Mehrheit von z.B. 90% erforderlich.
+
+    1.1.1. Con:
+    Online Diskussion und Abstimmung schließt Menschen ohne Internetzugang, ohne internetfähige Geräte oder ohne ausreichende Medienkompetenz aus.
+
+    1.1.2. Pro:
+    Geringe Hemmschwelle zur Meinungsäußerung.
+
+    1.1.3. Con:
+    Bei den meisten Sachverhalten ist eine extrem hohe Mehrheit so unwahrscheinlich, dass das effiziente Treffen von Entscheidungen unmöglich ist.
+
+      1.1.3.1. Con:
+      Entscheidungsfragen, bei denen eine hohe Mehrheit unwahrscheinlich ist, werden nach ausführlicher Diskussion so umformuliert (z.B. Beschränkung auf Zeit oder mit einer Alternative wie "wer X nicht möchte, macht Y"), dass eine hohe Mehrheit möglich wird.
+
+      1.1.3.2. Con:
+      Die Effizienz von Entscheidungen lässt sich nicht allein an der Geschwindigkeit, in der sie getroffen werden, bemessen. Auch die Akzeptanz und damit Umsetzungswahrscheinlichkeit einer Entscheidung trägt zu ihrer Effizienz bei.
+
+    1.1.4. Con:
+    Eine Plattform, auf der Millionen von interessierten Menschen konstruktiv miteinander diskutieren können ist schwer vorstellbar und bisher nicht im Ansatz verfügbar.
+
+      1.1.4.1. Con:
+      Kialo ist ein Beispiel für eine Plattform, die das ermöglichen kann.
+
+      1.1.4.2. Con:
+      Falls wirklich Millionen von Menschen Lust haben, aktiv mitzudiskutieren und sich das selbst mit den besten Tools als unpraktikabel erweist, können Methoden wie Fishbowl oder Gruppenpuzzle in die digitale Welt übertragen werden.
+
+  1.2. These:
+  [B] Der Planet ist mehrstufig föderal strukturiert (z.B. Kontinente, Sprachraumgebiete, Regionen). Delegierte mit imperativem Mandat aus den föderierten Gebieten treffen sich und treffen eine Entscheidung im Sinne der delegierenden Gebiete.
+
+    1.2.1. Con:
+    Weite Reisen zu globalen Treffen, verschlingen viele Ressourcen und erzeugen umweltschädliche Emissionen.
+
+      1.2.1.1. Con:
+      Digitale Treffen (z.B. Telekonferenz) sind möglich.
+
+        1.2.1.1.1. Con:
+        Persönliche Treffen gelten als effektiver, da wichtige Gespräche oft außerhalb der offiziellen Treffen stattfinden.
+
+        1.2.1.1.2. Con:
+        Konfliktklärung ist im direkten, physischen Kontakt einfacher.
+
+    1.2.2. Con:
+    [Zeitaufwand] Entscheidungen in föderalen Struktur mit imperativem Mandat sind zeitaufwendig, da die Entscheidung zunächst auf lokaler Ebene diskutiert und getroffen wird und der Handlungsspielraum für die Delegierten definiert werden muss. Bei mehrstufiger lokaler Föderation braucht jede Lokalitätsebene Zeit. Wenn auf einer Ebene noch Konsens im Handlungsspielraum der Delegierten möglich ist, mussen diese das Thema erneut auf lokaler Ebene diskutieren.
+
+    1.2.3. Pro:
+    Auf planetarer Ebene kommt eine überschaubare Anzahl von Delegierten zusammen, was die Diskussion erleichert.
+
+    1.2.4. Pro:
+    Rotation von Delegierten vermeidet Machtanhäufung.
+
+  1.3. These:
+  [C] Je nach Art der Entscheidung wird ein Expert_innenkomitee zusammengestellt (im Konsens oder mit hoher Mehrheit aller Interessierten). Die Expert_innen legen die Fakten anschaulich dar und treffen die Entscheidung.
+
+    1.3.1. Con:
+    Expert_innen kennen möglicherweise nicht die Bedürfnisse "gewöhnlicher" Leute.
+
+    1.3.2. Pro:
+    Zu aktuellen gesellschaftlichen Fragen sollte es laufende Forschung geben, sodass Expert_innen innerhalb kurzer Zeit auf dem Stand der aktuellen Forschung eine Empfehlung abgeben könnten. Nur für Spezialfragen, die einen neuen wissenschaftlichen Ansatz erfordern, wäre mehr Zeit erforderlich.
+
+    1.3.3. Pro:
+    Der Prozess der Entscheidungsfindung kann für alle einsehbar sein.
+
+    1.3.4. Con:
+    Durch Strategisieren bei der Auswahl der Expert_innen könnte die Komplexität der Entscheidung nur in die Auswahl der Expert_innen verlegt sein.
+
+    1.3.5. Pro:
+    Wissenschaftliche Fundierung der Entscheidung.
+
+    1.3.6. Con:
+    Die Transparenz der Arbeit und der Entscheidungsprozesse in Kommissionen ist schwer zu gewährleisten.
+
+      1.3.6.1. Con:
+      In einem dezentralen System würden Expert_innen, die nicht auf Transparenz setzten, nicht wieder ernannt werden.
+
+  1.4. These:
+  Eine Kombination aus [A], [B] und [C]: Ein Expert_innenkomitee bereitet die Entscheidung durch Bereitstellung von Informationen und einer Empfehlung vor. Es gibt eine globale digitale Diskussion aller Interessierten und danach eine online Abstimmung. Die Delegierten der Föderation entscheiden im Konsens. Nur wenn alle drei Entscheidungswege zum gleichen Ergebnis kommen, wird die Entscheidung umgesetzt. Andernfalls wird weiter diskutiert und/oder die Entscheidungsfrage verändert.
+
+    1.4.1. Con:
+    Aufwändiger Prozess. Es gibt keine Garantie, dass Entscheidungen mit Zeitdruck (z.B. Maßnahmen gegen Klimaumbruch) schnell genug zustande kommen.
+
+    1.4.2. Pro:
+    Durch den vielfältigen Entscheidungsprozess, werden viele Sichtweisen und Herangehensweisen gehört.

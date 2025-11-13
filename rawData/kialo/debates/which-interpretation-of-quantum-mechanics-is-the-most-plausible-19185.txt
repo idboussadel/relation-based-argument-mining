@@ -1,0 +1,195 @@
+Discussion Name:
+Which interpretation of quantum mechanics is the most plausible?
+
+1. Question:
+Which interpretation of quantum mechanics is the most plausible?
+
+  1.1. Thesis:
+  Copenhagen interpretation​ [1]: a particle is a probability wave, that collapses when the observation (interaction) is made.
+
+    1.1.1. Pro:
+    It provides the simplest solution to the quantum mechanics, so it should be preferred.
+
+      1.1.1.1. Con:
+      The MWI interpretation [2] is simpler, because it omits the collapse postulate.
+
+    1.1.2. Con:
+    Once the wave function collapses, the information of all possible states is lost.
+
+    1.1.3. Con:
+    The Copenhagen interpretation suffers from the Einstein-Podolsky-Rosen (EPR) Paradox [3] by appearing to conflict with Albert Einstein's theory of relativity.
+
+    1.1.4. Con:
+    The Copenhagen interpretation is contradictory on determinism. In the CI a wave function evolves deterministically; nondeterminism only occurs when a measurement "collapses" it. So, suppose I measure an electron with a CCD, which nondeterministically collapses its location to one pixel. If I consider the many-body wave function of the whole electron+detector system, no collapse took place and the outcome was deterministic.
+
+    1.1.5. Pro:
+    This is the most popular interpretation among modern physicists.
+
+  1.2. Thesis:
+  QBism [4]: the belief that quantum theory is best understood as an extension of Bayesian inference, and it's the best tool for decision making agents.
+
+    1.2.1. Pro:
+    By considering the individualized impact each observer has on the wave function's description, QBism is able to resolve many paradoxes that physicists have been unable to find explanations for.
+
+      1.2.1.1. Pro:
+      QBism explains [5] the “collapse of the wave function”.
+
+  1.3. Thesis:
+  Quantum physics is not for us to know
+
+    1.3.1. Pro:
+    What I'm basically saying is whatever form of quantum physics is right, how can it affect our everyday lives
+
+      1.3.1.1. Con:
+      Neither did agriculture until we stopped hunting and gathering.
+
+      1.3.1.2. Con:
+      Quantum physics has many applications, some of them are found in your phone. The difference between interpretations might not today be evident, but some very profound results have resulted from studying the differences in interpretations of quantum mechanics.
+
+    1.3.2. Con:
+    This has no bearing on the original question.
+
+    1.3.3. Con:
+    Different interpretations give different possibilities of how to understand quantum mechanics (QM) in the sense of how to imagine its working principles. If QM would be "not to know", no interpretation could be possible at all.
+
+  1.4. Thesis:
+  The Transactional Interpretation [6] describes quantum interactions as a "handshake" between retarded psi waves and advanced psi* waves.
+
+    1.4.1. Pro:
+    The transactional interpretation of quantum mechanics (TIQM) provides a natural way of understanding aspects of quantum theory that currently seem arbitrary or ad hoc [7].
+
+    1.4.2. Pro:
+    The transactional interpretation's concept of absorption - a negative-energy response to quantum states (which are characterised by positive energy) - avoids the Schrödinger's cat scenario by collapsing the quantum superposition [8] that gives rise to it in the first place.
+
+    1.4.3. Con:
+    Since the transactional interpretation merely interprets the existing formalism of quantum mechanics, it means that it is not testable [9] except insofar as it deals with interpretational problems better than the alternatives. (p. 663)
+
+      1.4.3.1. Pro:
+      Since it is not testable, it is unfalsifiable.
+
+    1.4.4. Pro:
+    With this interpretation, quantum-mechanical wave functions can be interpreted as real waves with physical attributes. This is superior to the Copenhagen model, which regards waves as "mathematical representations of knowledge".
+
+    1.4.5. Pro:
+    The transactional Interpretation Naturally justifies [10] the Heisenberg uncertainty principle and the Born probability law.
+
+  1.5. Thesis:
+  Pilot-wave theory [11] (Bohmian mechanics): a particle has a definite position and speed; it is accompanied by a wave that determines its path.
+
+    1.5.1. Con:
+    The universe may be inherently probabilistic.
+
+    1.5.2. Pro:
+    There are similarities to macro-scale world.
+
+      1.5.2.1. Pro:
+      Pilot-waves are similar to standing waves [12] created on a water by sound waves.
+
+    1.5.3. Con:
+    Recent studies have shown, that the original experiment in 2006 gave false results. Repetitions of the experiment failed to give compatible results for the double slice experiment. As of that, the pilot wave hypotheses might be off the table ... quantamagazine.org [13]
+
+    1.5.4. Pro:
+    Bohmian mechanics is deterministic, which is consistent with our intuition about physics.
+
+      1.5.4.1. Con:
+      Consistency with intuition is not a requirement for theories.
+
+      1.5.4.2. Pro:
+      Bohmian Mechanics explains randomness from averaging over (classical) ignorance.
+
+    1.5.5. Con:
+    There is hardly any way to prove this theory.
+
+      1.5.5.1. Con:
+      Most interpretations are *designed* to be indistinguishable from Copenhagen.
+
+        1.5.5.1.1. Pro:
+        Quantum theory, interpreted broadly à la Copenhagen, has been tested in myriads of experimental scenarios. An interpretation that disagrees with quantum theory in any of those experiments would immediately be ruled out.
+
+      1.5.5.2. Con:
+      Some versions of the theory allow for "quantum non-equilibrium." This has potentially observable consequences, namely, correlations in sequences of experiments on the same system that disagree with standard QM's predictions.
+
+      1.5.5.3. Pro:
+      It hasn't been proved totally true already, therefore it cannot be taken for valid.
+
+  1.6. Thesis:
+  Many worlds interpretation [14]: a particle is a wave function; on its collapse all of the possible results actually do happen – in parallel universes.
+
+    1.6.1. Pro:
+    The many worlds interpretation assures that quantum information is not lost because the wave function does not collapse.
+
+    1.6.2. Pro:
+    Among the realist interpretations, MWI is the one favored by Occam's razor.
+
+      1.6.2.1. Pro:
+      The MWI's formalism consists only of the universal wavefunction and Schrödinger's equation.
+
+    1.6.3. Con:
+    The many-worlds theory violates occam's razor [15], which says that the simplest explanation is usually the best one. This is because it requires that an infinite number of parallel universes exist in order to explain this one.
+
+      1.6.3.1. Con:
+      The "many worlds" are not a postulate of the MWI. They are a consequence of unitary evolution. The branching structure is *derived,* not assumed.
+
+      1.6.3.2. Con:
+      MWI assumes that all systems obey the same set of laws: unitary evolution according to the Standard Model (or whatever the best fundamental theory is).
+
+    1.6.4. Con:
+    The results of the Afshar experiment [16] are inconsistent with the many-worlds interpretation: if this interpretation were correct, the experiment should have observed 6% interception and no interference. In fact, it observed 0% interception.
+
+      1.6.4.1. Con:
+      The MWI claims that the universe we see around us is a small part of a larger structure called the multiverse [17] that consists of many versions of each system that can interfere with one another, but in everyday life it looks approximately like a collection of non-interacting parallel universes because of decoherence [18]. In the interference experiment described by Afshar the decoherence doesn't happen till the end of the experiment,as expected by the MWI.
+
+    1.6.5. Con:
+    Unless there is a way of accessing different universes, this interpretation seems infalsifiable.
+
+      1.6.5.1. Con:
+      Most interpretations are *designed* to be unfalsifiable.
+
+      1.6.5.2. Con:
+      Just because it is unknown does not mean it is not falsifiable. Humans can test theories of barriers between different universes, and how to breach them. Humans can also come up with theoretical conclusions on what is possible through math and expansion of our knowledge of physics.
+
+        1.6.5.2.1. Pro:
+        If humans are able to identify the 'barrier' between our universe and a parallel one, it's possible to test whether these are accessible.
+
+          1.6.5.2.1.1. Con:
+          There's no reason to suggest that humans will ever be able to find a way of identifying a potential barrier between our universe and a parallel one.
+
+    1.6.6. Con:
+    The many worlds interpretation has highly counterintuitive implications for morality.
+
+      1.6.6.1. Pro:
+      Under the many worlds interpretation, possible worlds are equally real as the world we experience right now, which means that many worlds theory requires us to consider the welfare of those in possible worlds just as much as those in actual worlds. However, this conflicts strongly with our moral intuitions, which tell us to care about the moral status of those in the actual world above all else.
+
+      1.6.6.2. Con:
+      There is no reason for the world to make morality simple.
+
+      1.6.6.3. Con:
+      A scientific theory should not be judged in terms of the implications it has on morality.
+
+  1.7. Thesis:
+  Relational Quantum Mechanics [19]. Any interaction between any two systems results in facts (variables taking values), but these facts are relative only to the systems involved in the interaction. A third system would describe such interaction as unitary evolution.
+
+    1.7.1. Pro:
+    RQM does not require a separation between the "quantum world" described by quantum mechanics and the "classical world" where definite things happen. Every system can be described by quantum theory.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Copenhagen_interpretation
+[2] https://en.wikipedia.org/wiki/Many-worlds_interpretation
+"The many-worlds interpretation (MWI) is an interpretation of quantum mechanics that asserts that the universal wavefunction is objectively real, and that there is no wave function collapse."
+[3] https://www.thoughtco.com/epr-paradox-in-physics-2699186
+[4] http://arxiv.org/abs/1612.07308
+[5] https://www.quantamagazine.org/quantum-bayesianism-explained-by-its-founder-20150604/
+[6] https://en.m.wikipedia.org/wiki/Transactional_interpretation
+[7] https://blogs.scientificamerican.com/critical-opalescence/can-we-resolve-quantum-paradoxes-by-stepping-out-of-space-and-time-guest-post/
+[8] https://blogs.scientificamerican.com/critical-opalescence/can-we-resolve-quantum-paradoxes-by-stepping-out-of-space-and-time-guest-post/
+[9] https://www.researchgate.net/publication/280926546_The_transactional_interpretation_of_quantum_mechanics
+[10] https://www.researchgate.net/publication/280926546_The_transactional_interpretation_of_quantum_mechanics
+[11] https://en.wikipedia.org/wiki/De_Broglie%E2%80%93Bohm_theory
+[12] https://www.youtube.com/watch?v=WIyTZDHuarQ
+[13] https://www.quantamagazine.org/famous-experiment-dooms-pilot-wave-alternative-to-quantum-weirdness-20181011/
+[14] https://en.wikipedia.org/wiki/Many-worlds_interpretation
+[15] https://science.howstuffworks.com/innovation/science-questions/quantum-suicide5.htm
+[16] https://www.npl.washington.edu/av/altvw125.html
+[17] https://arxiv.org/abs/quant-ph/0104033v1
+[18] https://arxiv.org/ftp/quant-ph/papers/0306/0306072.pdf
+[19] https://arxiv.org/abs/2109.09170

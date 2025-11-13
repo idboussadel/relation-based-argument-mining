@@ -1,0 +1,797 @@
+Discussion Name:
+What is the best way to learn?
+
+1. Question:
+What is the best way to learn?
+
+  1.1. Thesis:
+  Folder for theses mostly relating to skill rather than knowledge. E.x. music, hockey, typing. Don't vote this thesis.
+
+    1.1.1. Pro:
+    Practice makes perfect.
+
+      1.1.1.1. Con:
+      Practice doesn't make perfect - practice makes permanent. Practice something incorrectly long enough and you'll need to spend more time correcting it later.
+
+    1.1.2. Pro:
+    Practice: spend time using and understanding it.
+
+  1.2. Thesis:
+  Proceduralization: To remember longer, drill a set of steps until they become a skill.
+
+  1.3. Thesis:
+  Reading and comparing multiple sources.
+
+    1.3.1. Pro:
+    Even when the sources agree, this is far better than review reading.
+
+      1.3.1.1. Pro:
+      Differently worded sources are less passive and more engaging than rereading the same source. People are likely to zone out when they reread text.
+
+      1.3.1.2. Pro:
+      Different explanations of an idea will make it easier for the reader to correct misunderstandings.
+
+    1.3.2. Pro:
+    Maybe Different ways of stating the same idea detach the idea from the wording, allowing simpler representation in the mind.
+
+      1.3.2.1. Pro:
+      This may help transfer and cueing.
+
+    1.3.3. Pro:
+    When sources disagree this becomes a dissection of a debate or discussion.
+
+      1.3.3.1. Pro:
+      Formal education considers evaluative comparison from multiple sources an important skill [1].
+
+    1.3.4. Con:
+    With two sources may take as much as twice as long for the same effect.
+
+  1.4. Thesis:
+  Folder for criteria on which to judge a method of learning. Do not vote this theses but do vote underlying claims. [1 [2]]
+
+    1.4.1. Pro:
+    Immediate vs delayed feedback. [1 [3],2 [4]]
+
+    1.4.2. Pro:
+    Remember in the long term. [1 [5]]
+
+    1.4.3. Pro:
+    Apply. [1 [6]]
+
+    1.4.4. Pro:
+    Understand.
+
+    1.4.5. Pro:
+    Check for gaps in knowledge. Check that you know what you think you know.
+
+      1.4.5.1. Pro:
+      If one is proven wrong after being adamant about something, it could ruin their credibility.
+
+    1.4.6. Pro:
+    Transfer. Apply old skills to new situations. [1 [7],2 [8],3 [9],4 [10]]
+
+    1.4.7. Pro:
+    Enjoyable.
+
+      1.4.7.1. Pro:
+      If people don't enjoy what they're studying, their motivation to learn is likely to run out [11].
+
+    1.4.8. Pro:
+    Not hard.
+
+    1.4.9. Pro:
+    Takes relatively little time.
+
+    1.4.10. Pro:
+    Motivating. Encouraging.
+
+    1.4.11. Pro:
+    Easy to engage with.
+
+  1.5. Thesis:
+  Incremental Learning. Learning in small pieces. [1 [12],2 [13],3 [14]]
+
+  1.6. Thesis:
+  Elaborative Interogation. The why chain. Asking and then answering elaboration questions, such as "why does a plane need an engine?" [1 [15],2 [16],3 [17],4 [18]]
+
+  1.7. Thesis:
+  Study other people's projects. Kaggle. [19] Github. [20]
+
+    1.7.1. Con:
+    It may not be good to use tools you do not understand [21].
+
+      1.7.1.1. Con:
+      By studying them, it is possible one will begin to understand them as well.
+
+    1.7.2. Con:
+    Only applies to some kinds of skills and subjects.
+
+    1.7.3. Pro:
+    -> See discussion #32526: Is it OK to use a PHP framework without understanding the underlying components?
+
+    1.7.4. Pro:
+    -> See discussion #28243: Should school subjects be replaced in favour of projects?
+
+  1.8. Thesis:
+  The user's mental state is most important. This is a category with more theses as pros.
+
+    1.8.1. Pro:
+    Learn only in situations where you enjoy the process of learning.
+
+    1.8.2. Pro:
+    Learn only when the learning process encourages interest in the subject. Such as new and interesting uses of programming when learning to program.
+
+    1.8.3. Pro:
+    -> See discussion #33551: It is possible to be "bad" at learning languages.
+
+    1.8.4. Pro:
+    Learn when you are motivated to do so.
+
+      1.8.4.1. Con:
+      There are school subjects which you are never emotionally inspired to study, as not everyone is attached to the same subjects. You cannot expect to be emotionally motivated to learn all branches of study.
+
+    1.8.5. Pro:
+    Best way to learn is calm our mind and try to focus on whatever you want learn or intend to learn.
+
+    1.8.6. Pro:
+    Learning in comfort environment is more pleasant and effective.
+
+  1.9. Thesis:
+  Semantic Graphs
+
+    1.9.1. Pro:
+    Mindmaps. Outlines.
+
+  1.10. Thesis:
+  Write three times, Read three times. Use a blue pen to write.
+
+  1.11. Thesis:
+  (when writing)/(when choosing a book look for) Ask thought provoking question about material before presenting the material.
+
+  1.12. Thesis:
+  Teach other people is the better way for you learn. when learning to teach, you teach yourself to learn. Sub theses.
+
+    1.12.1. Pro:
+    Feynman technique. [22]
+
+      1.12.1.1. Pro:
+      Tomas Frank's Learn Present Critique method [23]. Like the Feynman conceptually.
+
+        1.12.1.1.1. Pro:
+        Detail: When critiquing look for Errors Vagueness Questions.
+
+        1.12.1.1.2. Pro:
+        Better than Feynman when subject benefits more from multimodal learning as Presenting allows lots of modes of learning.
+
+    1.12.2. Con:
+    But is the best way for learn the theory. Nothing is better for learn than the practice.
+
+    1.12.3. Pro:
+    Yo he leído que esto es cierto, pues cuando enseñas a alguien más se refuerza lo que aprendiste y te das cuenta donde tienes fallos. I have read that this is true, because when you teach someone else what you learned is reinforced and you realize where you have flaws
+
+  1.13. Thesis:
+  Online Classroom. Teleconference and VR virtual classroom. Not an institution.
+
+    1.13.1. Pro:
+    When it is difficult to conduct in-person classes [24], online classes are the only option.
+
+    1.13.2. Pro:
+    -> See discussion #7872: Virtual reality (VR) is the best format for online education.
+
+    1.13.3. Con:
+    -> See discussion #15819: Giving devices (phone, tablet, computer, etc.) to children is valuable for their development.
+
+    1.13.4. Con:
+    Internet connections are expensive, and beyond the reach of quite a few people.
+
+      1.13.4.1. Con:
+      Access to internet has been increasing globally [25]. Over time, it is likely that more people will have access to it.
+
+    1.13.5. Pro:
+    -> See discussion #35761: Virtual Classrooms are the future of learning.
+
+    1.13.6. Pro:
+    -> See discussion #42278: Does Virtual learning have benefits?
+
+    1.13.7. Pro:
+    -> See discussion #42783: College students learn equally well in online classes as they do in face-to-face classes.
+
+    1.13.8. Pro:
+    -> See discussion #41592: Online learning is the future of education.
+
+    1.13.9. Pro:
+    Features are added all the time. https://voicethread.com/products/highered [26]
+
+  1.14. Thesis:
+  Books.
+
+    1.14.1. Pro:
+    Reader moves at his own pace allowing more careful reading of text describing more difficult concepts.
+
+    1.14.2. Con:
+    -> See discussion #15106: K-12 teachers should replace textbooks with projects and teacher-selected online resources.
+
+    1.14.3. Con:
+    One quickly forgets what one has read.
+
+    1.14.4. Con:
+    Books can consume more time for the same amount of useful information [27].
+
+    1.14.5. Con:
+    Because of the internet, people's attention spans have decreased [28]. It takes a lot of willpower for people to read books.
+
+      1.14.5.1. Con:
+      Reading books improves attentiveness and concentration. 1 [29] 2 [30]
+
+    1.14.6. Pro:
+    Reading books has proven to make people more intelligent [31].
+
+    1.14.7. Con:
+    Reading for hours can cause eye strain [32].
+
+      1.14.7.1. Pro:
+      Eye strain can cause nearsightedness. Use-abuse theory. [33]
+
+        1.14.7.1.1. Con:
+        The source mentions that this link is not clearly causal.
+
+      1.14.7.2. Con:
+      Eye strains don't cause permanent damage [34] to people's eyes. It often goes away once eyes are rested [35].
+
+  1.15. Thesis:
+  Flash cards and SRS spaced repetition systems like Anki [36] and Quizlet.
+
+    1.15.1. Pro:
+    Learning and feedback (testing) are both built in.
+
+    1.15.2. Pro:
+    Really good for immediate recall like foreign or technical vocabulary.
+
+    1.15.3. Pro:
+    Spaced repetition systems have a built in way to keep learned knowledge from being forgotten.
+
+    1.15.4. Con:
+    Only mildly helpful in understanding the material.
+
+      1.15.4.1. Con:
+      This depends on how the flashcards are created and formulated. For a list of rules on flashcards- using anki- see here: supermemo.com [37]
+
+      1.15.4.2. Con:
+      Its possible to memorize first understand later though 20RfFK recommends against it.
+
+    1.15.5. Pro:
+    Students who use flashcards are reported to score better [38] on exams.
+
+      1.15.5.1. Con:
+      It is very difficult to truly verify someone else's understanding of something. Exams can be gamed.
+
+    1.15.6. Con:
+    You must know what you need to learn before you can begin using the technique; e.g. not good for areas with a lot of unknown or in exploratory situations. (Context here [39])
+
+    1.15.7. Pro:
+    Useful for non educational purposes like remembering birthdays or repeating mantras.
+
+  1.16. Thesis:
+  Formal School or College with a real campus, environment and structure.
+
+    1.16.1. Con:
+    Many criticisms against it on Kialo. Lecture is Dead [40], No to Tests [41], Overhaul UK Education [42], Unevaluated Professors [43],
+
+      1.16.1.1. Pro:
+      -> See discussion #8380: How should the quality of teaching, and teachers, be measured?
+
+      1.16.1.2. Pro:
+      -> See discussion #15567: Prestigious schools should grade on a curve to stop grade inflation
+
+      1.16.1.3. Pro:
+      -> See discussion #27230: Every country should adopt the Finnish model of public education
+
+      1.16.1.4. Pro:
+      -> See discussion #32130: What Makes a School Good?
+
+      1.16.1.5. Pro:
+      -> See discussion #39466: Students would learn better without tests and oral exams.
+
+      1.16.1.6. Pro:
+      -> See discussion #17045: How can education in the United States be improved?
+
+      1.16.1.7. Pro:
+      -> See discussion #4555: Schools should eliminate grades and replace them with competency based education [44] (CBE).
+
+      1.16.1.8. Pro:
+      -> See discussion #12100: The UK Education System Should Consider An Overhaul.
+
+      1.16.1.9. Pro:
+      -> See discussion #15702: Should professor's teaching be evaluated by more than a peer or form?
+
+    1.16.2. Pro:
+    Formal environment often has a number of benefits unrelated to learning. For example, talent groups [45].
+
+      1.16.2.1. Pro:
+      -> See discussion #19289: Student unions should be allowed in schools and universities.
+
+    1.16.3. Con:
+    Students can not choose courses [46].
+
+    1.16.4. Con:
+    Life skills are not taught in school.
+
+      1.16.4.1. Pro:
+      -> See discussion #7871: Life skills should be taught in school.
+
+      1.16.4.2. Pro:
+      -> See discussion #7788: "Critical Thinking" should be a mandatory and important subject in all public schools.
+
+    1.16.5. Con:
+    Many difficulties as a consequence of putting different people in same space.
+
+      1.16.5.1. Pro:
+      -> See discussion #26940: Exploring Multicultural Education
+
+      1.16.5.2. Pro:
+      -> See discussion #46683: School choice [47] would do more to reduce racism than any other US government initiative.
+
+      1.16.5.3. Pro:
+      -> See discussion #16218: Trigger warnings should be required in an educational setting.
+
+    1.16.6. Pro:
+    Sources. No claims but places to find new ideas for this specific thesis.
+
+      1.16.6.1. Pro:
+      -> See discussion #41675: Students need to learn how to write well.
+
+      1.16.6.2. Pro:
+      -> See 1.16.1.1.
+
+      1.16.6.3. Pro:
+      -> See discussion #13031: Does school have the monopoly of education ?
+
+      1.16.6.4. Pro:
+      -> See discussion #8097: Should class attendance be voluntary in primary and secondary school?
+
+      1.16.6.5. Pro:
+      -> See discussion #38041: Social reforms can fix educational shortfall.
+
+      1.16.6.6. Pro:
+      -> See discussion #20776: It is critically important for high quality educational experiences that students are punctual.
+
+      1.16.6.7. Pro:
+      -> See discussion #27957: The courses are best for school are pros, and the ones that shouldn't be there are cons.
+
+      1.16.6.8. Pro:
+      -> See discussion #9812: Empathy should be taught in school.
+
+      1.16.6.9. Pro:
+      -> See 1.16.1.5.
+
+      1.16.6.10. Pro:
+      -> See discussion #37610: Standardized testing should be abolished.
+
+      1.16.6.11. Pro:
+      -> See discussion #32034: Students should be assigned to specific learning programmes at an early age (also known as The Early Tracking Hypotheses)
+
+      1.16.6.12. Pro:
+      -> See discussion #33519: Compulsory school education should focus on science rather than humanities.
+
+      1.16.6.13. Pro:
+      -> See discussion #7614: School should be mandatory.
+
+    1.16.7. Pro:
+    -> See discussion #16737: Private school is the best form of schooling.
+
+    1.16.8. Con:
+    Schools and universitys are not adjusting taking full advantage of information age.
+
+      1.16.8.1. Pro:
+      -> See discussion #8085: Universities at large are not prepared to survive the digital age
+
+      1.16.8.2. Pro:
+      -> See discussion #15144: Classes at Universities shouldn't be ministrated or at least be facultative. Teachers would be just tutors for their students.
+
+      1.16.8.3. Pro:
+      -> See discussion #2032: Laptops should be allowed in the classroom.
+
+      1.16.8.4. Con:
+      -> See discussion #43590: Education will never return to how it was before COVID-19.
+
+      1.16.8.5. Pro:
+      -> See discussion #4049: The impact of AI on the education sector will be positive.
+
+    1.16.9. Pro:
+    -> See discussion #26161: Education's function is to socialize students to fit into society.
+
+    1.16.10. Con:
+    -> See discussion #25618: Do schools kill creativity?
+
+    1.16.11. Con:
+    -> See discussion #4193: School is bad for your mental health.
+
+    1.16.12. Pro:
+    -> See discussion #30858: It is important to get a college education.
+
+    1.16.13. Con:
+    Schools still rely on lectures [48].
+
+  1.17. Thesis:
+  Games inc. video games. explorabl.es [49]. Get smarter games [50]. Awesome list [51].
+
+    1.17.1. Pro:
+    Playing these games can be very fun.
+
+    1.17.2. Pro:
+    -> See discussion #16741: Gamification is the future of Business, Education and Innovation.
+
+    1.17.3. Pro:
+    While McGonigal's thesis [52] is how MMOs can make people better, she provides lots of evidence of how much time is spent on them.
+
+    1.17.4. Pro:
+    Super BunnyHop on how video games can teach history [53] contingency and what if scenarios.
+
+    1.17.5. Pro:
+    Video gaming hobby can be really [54] affordable [55] or even free [56]. This helps the poor and so society.
+
+    1.17.6. Pro:
+    Some [57] video games are designed for and succeed at being educational. For example Rocksmith trains actual guitar skills, Powdertoy is a physics simulator that teaches by letting player play with real physics and Kerbal Space Program guides players as they learn how space craft are designed.
+
+      1.17.6.1. Pro:
+      It must be noted that some 'games' just make actual studying easier and more colorful like sinerider [58] and Euclidea [59]
+
+  1.18. Thesis:
+  Lecture. Live, as often done in schools and universities.
+
+    1.18.1. Con:
+    -> See discussion #19017: The lecture is dead. They should be replaced with more effective teaching methods.
+
+    1.18.2. Con:
+    -> See discussion #24064: Universities should abandon lectures and adopt alternate forms of teaching.
+
+    1.18.3. Con:
+    Passive learning is not effective anymore. pnas.org [60]
+
+  1.19. Thesis:
+  Online university or school. Accredited [61].
+
+    1.19.1. Pro:
+    -> See 1.16.8.4.
+
+    1.19.2. Pro:
+    -> See discussion #25243: Online degrees should be valued equally to traditional degrees.
+
+    1.19.3. Pro:
+    Uses Virtual Classroom [62].
+
+    1.19.4. Pro:
+    Uses E-Courses [63].
+
+    1.19.5. Pro:
+    Examples. Georgia Tech OMSCS [64]
+
+  1.20. Thesis:
+  Multisensory learning [65]. Sub theses. Learning with more than one sense. Power point presentation with slides including pictures. Educational game.
+
+    1.20.1. Pro:
+    ^ Match your learning style [66]. Visual Auditory ReadWrite Kinesthetic
+
+      1.20.1.1. Con:
+      Studies found no evidence for this theory.
+
+      1.20.1.2. Con:
+      Multisensory learning [67], a direct competitor, has more scientific support.
+
+    1.20.2. Pro:
+    Can be more engaging.
+
+    1.20.3. Pro:
+    ^ Multimodal learning split between multiple levels of abstraction like in Edgar Dale's cone. Reading and hands on experiance.
+
+    1.20.4. Pro:
+    “haptics.” Researchers in this arena are studying the way our minds and bodies interact in the learning process. It’s the “tactile” or “kinesthetic” learning idea in action. The more physically active you are, including taking handwritten notes, the more likely you are to remember information well. -StudyRight [68]
+
+  1.21. Thesis:
+  Take notes while using information sources like books and lectures.
+
+    1.21.1. Pro:
+    Cornell note taking system. [1 [69],2 [70],3 [71]]
+
+    1.21.2. Pro:
+    A recent study shows that hand taking notes while studing help you to increase your memorizing facilities and to understand the topic. frontiersin.org [72] ; journals.sagepub.com [73] ; journals.sagepub.com [74]
+
+    1.21.3. Pro:
+    -> See discussion #52165: What are the strengths and weaknesses of using networked, [[wikilinking]], note-taking apps?
+
+    1.21.4. Pro:
+    Gives learner the opportunity/forces the learner to practice the Feynman technique [75].
+
+    1.21.5. Con:
+    Many studies have found that notes should be written not typed for better retention.
+
+      1.21.5.1. Pro:
+      https://studyskills.com/students/note-taking/ [76]
+
+      1.21.5.2. Pro:
+      https://www.npr.org/2016/04/17/474525392/attention-students-put-your-laptops-away [77] https://www.bbc.com/future/article/20191122-when-the-best-way-to-take-notes-is-by-hand [78]
+
+        1.21.5.2.1. Pro:
+        https://www.semanticscholar.org/paper/Mightier-Than-the-Keyboard-%3A-Advantages-of-Longhand-Mueller-Oppenheimer/6b6a25a7a6d95056530eee02bf0aba3692e1c73c?p2df [79]
+
+      1.21.5.3. Con:
+      https://blog.library.tc.columbia.edu/b/19943-Writing-Notes-By-Hand-Might-Not-Be-Better-than-Typing [80]
+
+        1.21.5.3.1. Pro:
+        https://link.springer.com/article/10.1007/s10648-019-09468-2 [81]
+
+      1.21.5.4. Pro:
+      https://www.kon.org/urc/v12/duran.html [82] esp. all the citations in Introduction
+
+  1.22. Thesis:
+  Massive Adaptive [83] Interactive Text. Like a MOOC but takes advantage of modern technological developments. TEDxtalk [84]. A course [85].
+
+  1.23. Thesis:
+  Get your questions answered on Stack Exchange Sites [86] and Reddit learnprogramming [87]. Can also be a community.
+
+    1.23.1. Pro:
+    They can even be used as sources of ideas for this very debate: CSeducators [88] Language Learning [89] & Math educators [90]
+
+  1.24. Thesis:
+  Folder of criteria with which to judge a primary learning resource such as MOOC or book.
+
+    1.24.1. Pro:
+    Availability of secondary resources such as semantic graphs / mindmaps / outlines or quizlet decks.
+
+  1.25. Thesis:
+  E Course. Video course and material for self study any time without people. Coursera Learn [91]. EDx Learn Math [92]
+
+    1.25.1. Con:
+    In order to effectively learn online, people need to have excellent time-management skills [93].
+
+    1.25.2. Pro:
+    By taking online courses, people who aren't enrolled in school or university can develop skills that they would not have been able to develop.
+
+      1.25.2.1. Pro:
+      There are courses on learning platforms that enable people to learn programming or coding skills [94].
+
+    1.25.3. Pro:
+    -> See discussion #33565: Video learning courses are a good learning format.
+
+    1.25.4. Pro:
+    -> See discussion #37675: Using educreations & other video platforms to flip the classroom learning is more effective than lecturing in class.
+
+    1.25.5. Pro:
+    -> See 1.19.2.
+
+    1.25.6. Pro:
+    Some courses are full course material from top colleges like MIT [95].
+
+    1.25.7. Con:
+    Personalized feedback given to students is fairly limited [96] in online courses.
+
+    1.25.8. Con:
+    E-learning requires people to be self-motivated to study [97].
+
+  1.26. Thesis:
+  Video Essays. Watch Nebula [98]
+
+    1.26.1. Pro:
+    Entertaining.
+
+    1.26.2. Con:
+    Not too educational.
+
+  1.27. Thesis:
+  A knowledge an skills should be learned only if it will be soon used for a project.
+
+    1.27.1. Pro:
+    Otherwise you will forget learned info or skill. Why Students Forget [99] Transience of Memory [100]
+
+  1.28. Thesis:
+  SQ3R [101] and active recall [102].
+
+  1.29. Thesis:
+  Audiobooks.
+
+    1.29.1. Pro:
+    For example see Audible.com's Technology [103] section.
+
+    1.29.2. Pro:
+    People could listen to audio podcast versions of Wikipedia articles [104], which are better to listen to than to read on some electronic screen in the case of long articles.
+
+    1.29.3. Pro:
+    Learn while doing chores or driving.
+
+      1.29.3.1. Con:
+      Often hard to focus on the audiobook or remember.
+
+      1.29.3.2. Pro:
+      This is particularly helpful for people who have less time on their hands.
+
+    1.29.4. Pro:
+    No eyestrain.
+
+    1.29.5. Con:
+    Types of subjects that can be learned via audiobooks are limited. Technical subjects are especially difficult.
+
+      1.29.5.1. Pro:
+      Subjects that have diagrams, plots and pictures. Geometry is great example.
+
+      1.29.5.2. Pro:
+      Sometimes its very useful to reread a misunderstood step.
+
+        1.29.5.2.1. Con:
+        It should be possible to give commands to smartphones via voice or easy button on headphones.
+
+      1.29.5.3. Pro:
+      Technical, step by step subjects require learning with full concentration. Listener is in fact following these steps.
+
+        1.29.5.3.1. Con:
+        Some things that seem out of the question are not. Algorithms to Live By [105]
+
+  1.30. Thesis:
+  Project-based learning [106] and similar active learning [107] where one learns practically and applies what is being learned.
+
+    1.30.1. Pro:
+    For example, one may learn how to make charts so as to upload a useful one to a Wikipedia article or learn how to program in a language or with a certain framework to build a new app.
+
+  1.31. Thesis:
+  Learn To Learn. Also known as Metalearning [108].
+
+    1.31.1. Pro:
+    Chunking [109] is the process of taking individual pieces of information and grouping them into larger units.
+
+    1.31.2. Pro:
+    Despite what people think society often does not teach many useful techniques, even in formal schooling.
+
+    1.31.3. Pro:
+    Try methods suggested as top level theses in this discussion.
+
+    1.31.4. Pro:
+    People forget various topics because they did not develop the techniques to retain the information.
+
+  1.32. Thesis:
+  Discussion-based learning.
+
+    1.32.1. Pro:
+    Debate. Escalating to debate helps the competitive engage. T.C.
+
+    1.32.2. Pro:
+    -> See discussion #28890: Is Kialo a good debate tool to use in the classroom?
+
+    1.32.3. Pro:
+    This type of learning gives extra motivation and it doesn't matter how much you have learnt either it's more or less. If you have learnt a small portion of any topic and discussed with anyone then the command at that topic become awesome and makes more confident internally.
+
+  1.33. Thesis:
+  1on1 tutor.
+
+    1.33.1. Pro:
+    Tutors give corrective (how to improve [110]) feedback at any timing.
+
+    1.33.2. Con:
+    Expensive.
+
+      1.33.2.1. Pro:
+      The rate for getting a tutor to help with test preparation could be as high as $100 per hour [111].
+
+    1.33.3. Pro:
+    It's good to learn from other people's mistakes. you will save time and money that your mentor has lost.
+
+    1.33.4. Pro:
+    -> See discussion #37415: Coaching over instruction in driver education
+
+    1.33.5. Pro:
+    1on1 tutors can give individualized attention.
+
+Sources:
+[1] https://florida.pbslearningmedia.org/resource/vtl07.la.rv.text.lpsources/compare-and-contrast-information-from-multiple-sources-wolongs-pandas/
+[2] https://kodosurvey.com/blog/blooms-taxonomy-levels-learning-complete-post
+[3] https://alternativeto.net/list/2063/guis-to-save-from-typing-r-code/
+[4] https://link.springer.com/article/10.1007/BF03395423
+[5] https://bestofbilash.ualberta.ca/remembering.html
+[6] https://soarworks.prainc.com/article/understand-remember-apply
+[7] https://en.wikipedia.org/wiki/Transfer_of_learning
+[8] https://www.sciencedirect.com/topics/psychology/transfer-of-learning
+[9] https://www.sciencedaily.com/releases/2012/10/121005123902.htm
+[10] https://www.sciencedaily.com/releases/2019/03/190328112555.htm
+[11] https://www.topuniversities.com/blog/should-you-study-something-you-love-or-something-practical
+[12] https://supermemo.guru/wiki/Advantages_of_incremental_reading
+[13] http://super-memory.com/help/il.htm
+[14] https://supermemo.guru/wiki/Disadvantages_of_incremental_reading
+[15] https://www.learningscientists.org/learning-scientists-podcast/2017/11/1/episode-6-elaborative-interrogation
+[16] https://files.eric.ed.gov/fulltext/ED574724.pdf
+[17] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6449625/
+[18] https://en.wikipedia.org/wiki/Elaborative_interrogation
+[19] http://kaggle.com
+[20] http://github.com
+[21] https://www.kialo.com/is-it-ok-to-use-a-web-development-framework-without-understanding-the-underlying-components-32526
+[22] https://fs.blog/2021/02/feynman-learning-technique/
+"Pretend to teach a concept you want to learn about to a student in the sixth grade.
+ Identify gaps in your explanation. Go back to the source material to better understand it.
+ Organize and simplify.
+ Transmit (optional)."
+[23] https://nebula.app/videos/thomas-frank-how-to-learn-faster-the-improved-feynman-technique
+[24] https://www.kialo.com/teachers-and-students-should-use-digital-learning-from-home-when-school-is-cancelled-due-to-inclement-weather-31946?path=31946.0~31946.3
+[25] https://www.statista.com/statistics/617136/digital-population-worldwide/
+[26] https://voicethread.com/products/highered
+[27] https://electricliterature.com/reading-a-book-takes-time-deal-with-it/
+[28] https://www.theguardian.com/lifeandstyle/2019/oct/03/before-the-internet-broke-my-attention-span-i-read-books-compulsively-now-it-takes-willpower
+[29] https://www.ncu.edu/blog/reading-improves-memory-concentration-and-stress#gref
+[30] https://pubmed.ncbi.nlm.nih.gov/15974348/
+[31] https://www.realsimple.com/health/preventative-health/benefits-of-reading-real-books#:~:text=Not%20only%20does%20regular%20reading,actually%20increase%20your%20brain%20power.&text=With%20age%20comes%20a%20decline,to%20research%20published%20in%20Neurology.
+[32] https://yoursightmatters.com/prevent-eyestrain-when-reading-your-favorite-book/
+[33] https://en.wikipedia.org/wiki/Near-sightedness#Environmental_factors
+[34] https://opto.ca/health-library/reading-myths-debunked#:~:text=Reading%20smaller%20print%20can%20damage,so%20will%20damage%20the%20eyes.
+[35] https://yoursightmatters.com/prevent-eyestrain-when-reading-your-favorite-book/
+[36] https://ankiweb.net/about
+[37] https://www.supermemo.com/en/archives1990-2015/articles/20rules
+[38] https://www.researchgate.net/publication/251573566_The_Use_of_Flashcards_in_an_Introduction_to_Psychology_Class
+[39] https://manunam.me/post/9022ad19b7/
+[40] https://www.kialo.com/the-lecture-is-dead-other-forms-of-teaching-and-learning-are-more-effective-19017
+[41] https://www.kialo.com/would-students-learn-better-without-tests-and-oral-exams-39466
+[42] https://www.kialo.com/should-the-uk-education-system-consider-an-overhaul-12100
+[43] https://www.kialo.com/should-professors-teaching-be-evaluated-by-more-than-a-peer-or-form-15702
+[44] https://www.competencyworks.org/about/competency-education/
+[45] https://www.kialo.com/should-universities-and-colleges-have-small-talent-groups-30665?path=30665.0~30665.3&active=_30665.5
+[46] https://www.kialo.com/we-should-be-able-to-choose-our-school-courses-after-having-the-basic-knowledge-of-all-of-the-courses-19314
+[47] https://en.wikipedia.org/wiki/School_choice\)
+[48] https://www.kialo.com/lecture-live-as-often-done-in-schools-and-universities-48142.376
+[49] https://explorabl.es/
+[50] https://alternativeto.net/list/24007/get-smarter-games/
+[51] https://github.com/yrgo/awesome-educational-games
+[52] https://www.ted.com/talks/jane_mcgonigal_gaming_can_make_a_better_world/up-next#t-1198446
+[53] https://nebula.app/videos/super-bunnyhop-yt-could-games-teach-history
+[54] https://steamtime.info/
+[55] https://www.pcgamer.com/steam-sale-dates/
+[56] https://www.listal.com/list/sources-free-nearly-games
+[57] https://alternativeto.net/category/home-and-family/educational-game/
+[58] https://www.youtube.com/watch?v=9FU103w2EWg
+[59] https://www.euclidea.xyz/
+[60] http://www.pnas.org/content/111/23/8410
+[61] https://en.wikipedia.org/wiki/Online_degree
+[62] https://www.kialo.com/online-classroom-including-covid-zoom-classroom-and-vr-virtual-classroom-similar-theses-have-been-discussed-elsewhere-on-48142.25
+[63] https://www.kialo.com/e-course-video-course-and-material-for-self-study-any-time-without-people-coursera-learn-similar-theses-have-been-48142.47
+[64] https://omscs.gatech.edu/explore-oms-cs
+[65] https://en.wikipedia.org/wiki/Multisensory_learning
+[66] https://en.wikipedia.org/wiki/Learning_styles
+[67] https://www.kialo.com/multisensory-learning-learning-with-more-than-one-sense-power-point-presentation-with-slides-including-pictures-48142.423
+[68] https://www.studyright.net/blog/handwritten-notes/
+[69] https://en.wikipedia.org/wiki/Cornell_Notes
+[70] https://canvas.cornell.edu/courses/1451
+[71] https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/
+[72] https://www.frontiersin.org/articles/10.3389/fnbeh.2021.634158/full
+[73] https://journals.sagepub.com/doi/full/10.1177/0956797613518351
+[74] https://journals.sagepub.com/doi/10.1177/0956797614524581
+[75] https://www.kialo.com/feynman-technique-48142.117
+[76] https://studyskills.com/students/note-taking/
+[77] https://www.npr.org/2016/04/17/474525392/attention-students-put-your-laptops-away
+[78] https://www.bbc.com/future/article/20191122-when-the-best-way-to-take-notes-is-by-hand
+[79] https://www.semanticscholar.org/paper/Mightier-Than-the-Keyboard-%3A-Advantages-of-Longhand-Mueller-Oppenheimer/6b6a25a7a6d95056530eee02bf0aba3692e1c73c?p2df
+[80] https://blog.library.tc.columbia.edu/b/19943-Writing-Notes-By-Hand-Might-Not-Be-Better-than-Typing
+[81] https://link.springer.com/article/10.1007/s10648-019-09468-2
+[82] https://www.kon.org/urc/v12/duran.html
+[83] https://cacm.acm.org/magazines/2015/10/192385-life-after-moocs/fulltext
+[84] https://environmentaljusticetv.wordpress.com/2020/07/05/the-era-of-online-learning-niema-moshiri-tedxucsd/
+[85] https://cse.ucsd.edu/about/news/uc-san-diego-edx-launch-first-adaptive-online-course-teach-bioinformatics
+[86] https://stackexchange.com/sites#
+[87] https://old.reddit.com/r/learnprogramming/top/
+[88] https://cseducators.stackexchange.com/questions/161/programming-languages-specifically-designed-for-beginners
+[89] https://languagelearning.stackexchange.com/questions/1/are-there-any-studies-which-address-the-effectiveness-of-studying-multiple-relat
+[90] https://matheducators.stackexchange.com/questions/10021/why-are-induction-proofs-so-challenging-for-students
+[91] https://www.coursera.org/learn/learning-how-to-learn
+[92] https://www.edx.org/course/how-to-learn-math-for-students-2?index=product&queryID=252f957422fa69e07ef93449b503ae71&position=3
+[93] https://e-student.org/disadvantages-of-e-learning/
+[94] https://towardsdatascience.com/yes-you-can-become-a-data-scientist-online-heres-how-dc73c7faae0f
+[95] https://ocw.mit.edu/courses/#brain-and-cognitive-sciences
+[96] https://e-student.org/disadvantages-of-e-learning/
+[97] https://e-student.org/disadvantages-of-e-learning/
+[98] http://watchnebula.com
+[99] https://www.edutopia.org/article/why-students-forget-and-what-you-can-do-about-it
+[100] https://pubmed.ncbi.nlm.nih.gov/28641107/
+[101] https://en.wikipedia.org/wiki/SQ3R
+[102] https://web.archive.org/web/20090430093950/http://chronicle.com/free/v55/i34/34a00101.htm
+[103] https://www.audible.com/cat/Computers-Technology-Audiobooks/18573211011?ref=a_pd_Dragon_t1_navTop_pl2cg0c0r3&pf_rd_p=49757165-1dfa-43d2-bc4d-6639ee1ee81c&pf_rd_r=RE1EDNXPZTQZZAQZAHDP
+[104] https://commons.wikimedia.org/wiki/Category:Spoken_Wikipedia_articles_using_English-language_speech_synthesis
+[105] https://www.goodreads.com/book/show/25666050-algorithms-to-live-by
+[106] https://en.wikipedia.org/wiki/Project-based_learning
+[107] https://en.wikipedia.org/wiki/Active_learning
+[108] https://en.wikipedia.org/wiki/Meta_learning#:~:text=Meta%20learning%20is%20a%20branch
+[109] https://www.verywellmind.com/chunking-how-can-this-technique-improve-your-memory-2794969
+[110] https://webbswideworld.com/2019/10/21/principles-of-ultralearning-6-feedback/
+[111] https://tutors.com/costs

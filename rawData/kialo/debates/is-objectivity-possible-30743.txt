@@ -1,0 +1,382 @@
+Discussion Name:
+Is Objectivity Possible?
+
+1. Thesis:
+Objectivity is impossible.
+
+  1.1. Con:
+  Objective truth exists, but even if a person's beliefs correspond with it, those beliefs are still subjective, and one can never be certain that one's beliefs are objectively true, so all positions are still subjective.
+
+    1.1.1. Con:
+    This claim implies that absolute objectivity is not possible.
+
+    1.1.2. Con:
+    If we are epistemically incapable of objectivity, then we have no reliable basis on which to make metaphysical claims about the objectivity of truth.
+
+    1.1.3. Pro:
+    What we know of the world will always be filtered through our subjective perceptions of it.
+
+      1.1.3.1. Con:
+      Not all of perception is subjective.
+
+  1.2. Pro:
+  Objectivity per se does not exist without subjectivity.
+
+    1.2.1. Con:
+    This is a slippery slope fallacy, as it assumes that objectivity must always lead to subjectivity.
+
+  1.3. Con:
+  Objectivity is often considered as an ideal for scientific inquiry [1].
+
+    1.3.1. Pro:
+    Objectivity is a crucial driver of scientific progress. [2]
+
+    1.3.2. Con:
+    The biases of scientists render scientific objectivity impossible.
+
+      1.3.2.1. Con:
+      Rigorous scientific methodology [3] successfully counteracts human biases.
+
+      1.3.2.2. Pro:
+      Many scientific findings are later debunked, often due to cultural biases affecting the original study. Such as Gladstone and Geiger's theory that ancient Greeks and modern pre-industrial tribes cannot see the color Blue, or the many problems with the Sapir-Whorf hypothesis [4].
+
+      1.3.2.3. Con:
+      Through the culture of critique claims reach higher degrees of objectivity (e.g. peer-review process in journal publications).
+
+        1.3.2.3.1. Con:
+        Since peers are themselves likely subject to biases, peer-reviewed publications are not necessarily more objective as a result.
+
+    1.3.3. Con:
+    Data may be objective, but it requires analysis, which necessarily includes subjective interpretation.
+
+    1.3.4. Con:
+    Simply because objectivity is the ideal does not mean it is achievable.
+
+  1.4. Pro:
+  Objectivity can solely be defined by widely held subjective thought.
+
+    1.4.1. Con:
+    The claim is contradictory. If objectivity is impossible, then the claim that objectivity is impossible is not objective.
+
+    1.4.2. Con:
+    It's better defined as the convergence of every single instrument of measurement on a single conclusion, including the human mind, physical instruments, etc.
+
+  1.5. Con:
+  In so far as every conceivable instrument of perception and scientific methodology converges on a truth, we may declare it more objective, it's a spectrum not binary.
+
+    1.5.1. Pro:
+    The Bayes Theorem [5] is a proven mathematical tool for approximating objectivity closer and closer with only uncertain data for a start.
+
+  1.6. Pro:
+  Recent interpretations of Quantum Mechanics suggests that the bedrock of reality must be understood relationally [6], not absolutely.
+
+    1.6.1. Pro:
+    Thisexperiment suggests [7] that the notion of "objective reality" is spurious.
+
+  1.7. Pro:
+  Many believe that the human mind is not capable of objective decision making [8].
+
+    1.7.1. Pro:
+    Any decision we make in life is informed by the knowledge we have cosciously and subconsciously acquired in the past. Depending on what this knowledge we have acquired is, we are inclined toward one choice over the other.
+
+    1.7.2. Con:
+    To suggest that subjectivity plays a pivotal role in the human mind, does not mean there is no spectrum of objectivity. The equations of Newton and Einstein although containing errors, contain predictions that can be verified by billions of humans, wheras the hallucinations of someone with schizophrenia can't.
+
+    1.7.3. Pro:
+    The only window people have onto the world is actually from the world inside their own heads. So everything people see and do is still an inner subjective experience.
+
+      1.7.3.1. Con:
+      This implies that there is a world "outside of people's heads" that people have a window onto, and thus is a self-refuting idea. Objectivity is necessary for an external world to exist; if people can derive information from an objective world, then they cannot be deriving it merely from "the world inside their own heads".
+
+  1.8. Pro:
+  All knowledge is socially constructed and therefore within our own (collective) minds. Objectivity implies a removal of all bias which would require knowledge from outside our minds.
+
+    1.8.1. Con:
+    Such social constructionism [9] is anti-realist [10] and accordingly suffers from the criticisms of anti-realism.
+
+      1.8.1.1. Pro:
+      Anti-realism [11] - the view that an external reality cannot be assumed - is unable to explain the predictive power of some explanations for universally perceived events, such as gravity.
+
+    1.8.2. Con:
+    Social constructionism [12] endorses relativism [13], which is intuitively unsatisfying.
+
+      1.8.2.1. Pro:
+      If social constructionism is true, then no construct can be more legitimate than another. This means that a pseudo-scientific account [14] about a phenomenon is just as legitimate as an empirically strong account.
+
+        1.8.2.1.1. Pro:
+        -> See 1.3.
+
+  1.9. Con:
+  Through mind altering substances we are able to separate ourselves from our subjective sense of self (ego [15]) and therefore can think fully objectively.
+
+    1.9.1. Con:
+    Even if psychoactive substances cause an 'ego death', the loss of self on a drug still don't imply the perception of the objective world.
+
+      1.9.1.1. Pro:
+      An objective account cannot be perceived in these drug induced states as we are still perceiving them from a subjective position. Humanities innate nature prescribes subjectivity to every aspect of our lives.
+
+  1.10. Con:
+  Even if objectivity is impossible for humans to achieve, minds which are capable of being objective may be possible.
+
+    1.10.1. Pro:
+    It's plausible [16] that there is life beyond Earth. These non-human minds may be more advanced than us and able to think and act objectively.
+
+      1.10.1.1. Con:
+      Even with superior minds it is difficult, near impossible to conceive of any functioning objective consciousness.
+
+    1.10.2. Con:
+    Until such minds exist, this is too speculative to justify concluding affirmatively that objectivity is possible.
+
+      1.10.2.1. Con:
+      The possibility of X is the default status of X because impossibility is a far stronger claim, requiring that X be falsified by logic or empirical evidence. Therefore, as long as there is inconclusive speculation about X, it must follow that X remains possible.
+
+      1.10.2.2. Con:
+      This debate is, per the thesis, about the affirmative statement that objectivity is impossible, so this state of uncertainty is sufficient to refute the thesis.
+
+        1.10.2.2.1. Con:
+        The burden of proof is on those stating that objectivity is possible because one cannot prove a negative. Therefore, speculation about objectivity being possible is insufficient.
+
+    1.10.3. Pro:
+    The fact that one can think, and therefore exists [17], is objectively true.
+
+  1.11. Pro:
+  All thought is influenced by culture, and thus biases are inescapable.
+
+    1.11.1. Con:
+    Not all of culture leads to biases or subjectivity.
+
+      1.11.1.1. Pro:
+      Education is a part of culture. Education leads to discovering that 2+2=4 and that evolution is a process the human species is a part of etc, and such claims are objective and come to be known without biases involved (at least in part/sometimes).
+
+    1.11.2. Pro:
+    Having a unique viewpoint on issues can be beneficial.
+
+      1.11.2.1. Con:
+      Subjectivity is not a prerequisite for unique viewpoints. Einstein's viewpoint was unique, yet it was objectively verifiable.
+
+      1.11.2.2. Pro:
+      This is why diverse teams, ie. teams influenced by different cultures and backgrounds, perform better [18].
+
+    1.11.3. Pro:
+    People's opinions are influenced by what they learn as a child and what their culture dictates is good or bad. As a result, people across different cultures will naturally have different opinions.
+
+    1.11.4. Con:
+    Concepts like what acts are good and what are bad are still consistent across various cultures.
+
+      1.11.4.1. Con:
+      The Chimú civilization sacraficed hundreds of children [19] in a highly ritualistic way some 500 years ago. Such an act would be considered a horrible atrocity today.
+
+      1.11.4.2. Con:
+      The practice of headhunting [20] (removing and preserving human heads) was widely practiced in different cultures around the world.
+
+    1.11.5. Pro:
+    Language does not allow objectivity.
+
+      1.11.5.1. Pro:
+      Language (and thought) reinterpret reality into what is comprehensible and hence maneuverable (p. 67/68 [21]).
+
+      1.11.5.2. Pro:
+      There are no objective [22] definitions.
+
+      1.11.5.3. Pro:
+      Language is social convention, sounds that we have agreed to have a specific meaning.
+
+        1.11.5.3.1. Con:
+        Words are objectively intended to mean something.
+
+        1.11.5.3.2. Pro:
+        Words can have different meanings in the context of different communities.
+
+  1.12. Con:
+  Objectivity can be approximated to certain degrees.
+
+    1.12.1. Pro:
+    By acknowledging the biases we have, we are closer to being objective.
+
+      1.12.1.1. Con:
+      Acknowledging your bias does not mean you are free from that bias.
+
+      1.12.1.2. Pro:
+      As rationally self-aware agents, through acknowledging our biases we can actively begin to weed them out and cultivate objective thought.
+
+        1.12.1.2.1. Con:
+        Developing personal awareness about one's biases tends to produce only short-lived changes [23].
+
+        1.12.1.2.2. Pro:
+        Through improved awareness, people may be more willing to adopt bias mitigation strategies [24], which are shown to effectively reduce bias.
+
+    1.12.2. Con:
+    True objectivity in the sense that everything is absolute and the same path is chosen every time towards infinity, is impossible. Human nature and our reality does not allow objectivity.
+
+    1.12.3. Pro:
+    -> See 1.3.2.3.
+
+  1.13. Pro:
+  The concept of objectivity is constantly changing.
+
+    1.13.1. Con:
+    The meaning of the word 'objectivity' may have changed, the search for absolute truth, however, has been part of the history of thought ever since.
+
+      1.13.1.1. Pro:
+      In ca. 400 BC, Plato [25] tried to approach the truth. According to the philosopher, truth lays in abstract "Ideals," (metaphysical) Ideas of things which represent the most pure version of them.
+
+      1.13.1.2. Con:
+      The concept of absolute truth is a cultural ideology. We may attempt to search for it, but there is no objective proof such a thing exists at all, let alone is an attainable goal.
+
+    1.13.2. Con:
+    If the concept of objectivity is constantly changing, then it's likely that under at least one of these characterisations objectivity is possible.
+
+    1.13.3. Con:
+    There is no evidence to say that meaning of objectivity has changed. It has just been clarified [26] in it's applicability to a specific domain.
+
+    1.13.4. Pro:
+    The first recorded [27] use of the word 'objectivity' dates back only to 1803 which illustrates how the idea of objectivity is constructed over a period of time.
+
+    1.13.5. Pro:
+    Since there are multiple definitions [28] of what is 'objectivity' we can't generalize it under one category.
+
+      1.13.5.1. Pro:
+      Objectivity is a process of thinking, of "trained judgement [29]".
+
+      1.13.5.2. Pro:
+      Objectivity is an information product [30] with a "truth-to-nature" quality; as in it accurately represents the external world.
+
+    1.13.6. Pro:
+    From the 12th century [31] until the Enlightenment 'objective' meant the 'object of thought.' Such as when you think of an apple, it is the object of your thought. It didn't have the contemporary connotation of removedness.
+
+      1.13.6.1. Con:
+      If the 12th Century definition of objectivity is 'object of thought', then this concept of objectivity is intuitively possible.
+
+        1.13.6.1.1. Pro:
+        Anyone who is capable of thinking about X is capable of objectivity under the 12th Century definition of the word.
+
+  1.14. Con:
+  Some facts are objectively provable.
+
+    1.14.1. Pro:
+    Math proofs are objective facts.
+
+      1.14.1.1. Con:
+      Math proofs are based on assumptions derived from human experiences.
+
+      1.14.1.2. Pro:
+      Gödel [32], a philosopher of mathematics, argues that mathematical objects are the same as physical objects in the sense that neither are reducible to mental entities.
+
+      1.14.1.3. Con:
+      Mathematical fictionalism [33] in philosophy of mathematics holds that mathematical theories describe fictional entities in the same way that literary fiction describes fictional characters. On this view, math proofs cannot be objective fact.
+
+        1.14.1.3.1. Con:
+        Fictional entities are contingent on objective reality, which is why math proofs are still valid and can accurately map that objective reality, even if they are fictional.
+
+      1.14.1.4. Con:
+      Some math proofs [34] have been refuted or discovered to contain gaps.
+
+        1.14.1.4.1. Con:
+        Invalid math proofs are not math proofs.
+
+    1.14.2. Pro:
+    Causal laws are objectively provable.
+
+      1.14.2.1. Pro:
+      Some causal relationships are so universally observed that they can be regarded as objectively proven facts.
+
+        1.14.2.1.1. Pro:
+        Water is always observed to boil at 100 degrees centigrade [35].
+
+          1.14.2.1.1.1. Con:
+          This value is not a constant and fluctuates depending on many factors.
+
+            1.14.2.1.1.1.1. Pro:
+            The boiling point of water depends on the atmospheric pressure [36], which changes according to elevation.
+
+              1.14.2.1.1.1.1.1. Pro:
+              Water boils at a lower temperature as you gain altitude (e.g., going higher on a mountain), and boils at a higher temperature if you increase atmospheric pressure (coming back down to sea level or going below it).
+
+            1.14.2.1.1.1.2. Pro:
+            The boiling point of water depends on the purity of the water [37].
+
+              1.14.2.1.1.1.2.1. Pro:
+              Water that contains impurities boils at a higher temperature [38] than pure water.
+
+            1.14.2.1.1.1.3. Con:
+            The fact the behaviour of water is known to depend on a number of factors further illustrates how causal laws relating to water are well-observed.
+
+            1.14.2.1.1.1.4. Con:
+            The value is a constant and doesn't fluctuate, in certain conditions.
+
+    1.14.3. Con:
+    Any proof can be mistaken.
+
+    1.14.4. Pro:
+    Some historians [39] believe objective accounts of historic events are possible and have been working to do so.
+
+      1.14.4.1. Con:
+      Some people also believe the world is flat. If a certain group believes something, it doesn't mean its true [40].
+
+      1.14.4.2. Con:
+      Any analysis of success involves a human value judgement about what the goal was and the extent to which it has been achieved. As such, it is unclear what objective metric can be used in concluding that historians have successfully recounted historic events.
+
+        1.14.4.2.1. Pro:
+        There are a number of different ways to recount historic events [41].
+
+          1.14.4.2.1.1. Pro:
+          One recount can be purely causative and another can be based on meaning or intention of key actors. Each serves a different purpose and neither is objectively more successful than the other.
+
+  1.15. Pro:
+  Many people think they are objective and are not.
+
+    1.15.1. Pro:
+    The capacity to be objective connotes superior cognitive skills. It is for those claiming to possess these exceptional skills to prove them because exceptional claims require exceptional evidence.
+
+    1.15.2. Pro:
+    People with low cognitive ability tend to overestimate their own cognitive capacities and do not possess the adequate skills to recognise this. As a result, they may think they are capable of objectivity, but lack the very objectivity required to realise that they, in fact, are not. This is known as the Dunning-Kruger effect [42].
+
+    1.15.3. Con:
+    Just because some wrongly perceive themselves as objective does not rule out the fact that at least some others can be.
+
+      1.15.3.1. Con:
+      This merely provides a question over objectivity. It does not provide proof for its existence. It remains abundantly clear that human nature prescribes innate subjectivity to all our actions.
+
+Sources:
+[1] https://plato.stanford.edu/entries/scientific-objectivity/
+[2] https://study.com/academy/lesson/how-scientific-objectivity-influences-scientific-progress.html
+[3] https://www.newscientist.com/article/mg21128225-900-goulds-skulls-is-bias-inevitable-in-science/
+[4] https://www.jstor.org/stable/pdf/42889010.pdf?seq=1#page_scan_tab_contents
+[5] https://en.wikipedia.org/wiki/Bayes%27_theorem
+[6] https://plato.stanford.edu/entries/qm-relational/
+[7] https://www.technologyreview.com/2019/03/12/136684/a-quantum-experiment-suggests-theres-no-such-thing-as-objective-reality/
+[8] https://www.psychologytoday.com/intl/blog/political-intelligence/201206/the-myth-objectivity
+[9] https://www.thoughtco.com/social-constructionism-4586374
+[10] https://en.wikipedia.org/wiki/Anti-realism
+[11] https://en.wikipedia.org/wiki/Anti-realism
+[12] https://www.thoughtco.com/social-constructionism-4586374
+[13] https://en.wikipedia.org/wiki/Relativism
+[14] https://www.thoughtco.com/social-constructionism-4586374
+[15] https://en.wikipedia.org/wiki/Ego_death
+[16] https://www.nationalgeographic.co.uk/2019/03/life-probably-exists-beyond-earth-so-how-do-we-find-it
+[17] https://en.wikipedia.org/wiki/Cogito,_ergo_sum
+[18] https://www.forbes.com/sites/sianbeilock/2019/04/04/how-diversity-leads-to-better-outcomes/
+[19] https://www.bbc.com/news/world-latin-america-49495167
+[20] https://www.britannica.com/topic/headhunting
+[21] https://digitalcommons.trinity.edu/cgi/viewcontent.cgi?article=1005&context=eng_expositor
+[22] http://steve-patterson.com/there-are-no-objective-definitions/
+[23] https://erc.europa.eu/news-events/magazine/unconscious-bias-%E2%80%93-avoidable-or-inevitable
+[24] https://erc.europa.eu/news-events/magazine/unconscious-bias-%E2%80%93-avoidable-or-inevitable
+[25] https://www.webpages.uidaho.edu/engl_258/Lecture%20Notes/plato%20vs%20aristotle.htm
+[26] https://philpapers.org/rec/MEGRO-2
+[27] https://www.merriam-webster.com/dictionary/objectivity
+[28] https://philpapers.org/rec/MEGRO-2
+[29] https://mitpress.mit.edu/books/objectivity
+[30] https://plato.stanford.edu/entries/scientific-objectivity/#IntProProObj
+[31] http://www.columbia.edu/cu/21stC/issue-4.2/burnett.html
+[32] https://plato.stanford.edu/entries/philosophy-mathematics/
+[33] https://plato.stanford.edu/entries/philosophy-mathematics/#Fic
+[34] https://en.wikipedia.org/wiki/List_of_incomplete_proofs
+[35] https://www.thoughtco.com/what-is-the-boiling-point-of-water-607865
+[36] https://www.thoughtco.com/what-is-the-boiling-point-of-water-607865
+[37] https://www.thoughtco.com/what-is-the-boiling-point-of-water-607865
+[38] https://www.thoughtco.com/hard-water-boiling-points-609404
+[39] https://educatedwanderer.com/is-objectivity-possible/
+[40] https://blog.usejournal.com/the-majority-is-not-always-right-f45aca238bd9
+[41] https://plato.stanford.edu/entries/history/#HisRep
+[42] https://www.verywellmind.com/an-overview-of-the-dunning-kruger-effect-4160740

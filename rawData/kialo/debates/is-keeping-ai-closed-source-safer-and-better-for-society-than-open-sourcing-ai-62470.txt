@@ -1,0 +1,885 @@
+Discussion Name:
+Is keeping AI closed source safer and better for society than open sourcing AI?
+
+1. Thesis:
+Keeping advanced AI innovations closed source is safer and better for society than completely open sourcing AI.
+
+  1.1. Con:
+  Keeping AI innovations closed-source is not feasible.
+
+    1.1.1. Pro:
+    Sooner or later, AI innovations will also be available as open source in any case. Making it open source early on allows those working on harm mitigation methods to work more efficiently and meaningfully from early on by being able to see the AI code.
+
+      1.1.1.1. Pro:
+      This can boost the development of safety measures, transparency and explainability ways, vulnerability fixing, alignment, and so on.
+
+      1.1.1.2. Pro:
+      If the best or high-end software for certain applications are open source, this inhibits closed-source development of software for the same purpose. By inhibiting such, the potentially problematic software is transparent and its potential issues can more easily be identified and mitigated than if there were also lots of or better closed source software for the same purpose.
+
+    1.1.2. Pro:
+    When there is a free and open source software and an equivalent proprietary software, the FOSS will usually "win" over time as in becoming the de-facto standard, dominating the market/usage share, and being the most accessible recommended option. Making a software open source thus enables it to become the best software for a given functionality.
+
+      1.1.2.1. Con:
+      There are some cases where FOSS could be argued to have reached equivalence to proprietary software but has not yet become the de-facto standard, such as LibreOffice vs other Office suites and GNU/Linux on the desktop.
+
+        1.1.2.1.1. Con:
+        GNU/Linux on the desktop still has some problems to solve before it is truly equivalent. It can sometimes be difficult for beginners and gaming is not yet as well-supported as on Windows.
+
+      1.1.2.2. Pro:
+      FOSS is very popular among developers as well as the general public. Exemplary reasons for that include having a sense of being in control of one's data and machine, better privacy, better security, transparency, no costs for the product, and so on. Most people who know what FOSS is prefer such over proprietary software at least if functionality is equivalent.
+
+      1.1.2.3. Pro:
+      If free software is used, modified, extended, or developed, this can prevent "reinventing the wheel [1]". Proprietary software often implement the same functionality and algorithms over and over instead of developing only a few times as open source. Sometimes, when adequate FOSS is missing the same software is developed from the ground up for e.g. different specific clients many times.
+
+        1.1.2.3.1. Pro:
+        This wastes valuable time and effort of software developers whose contribution would be needed for countless popular or important open source software among other purposes.
+
+    1.1.3. Con:
+    Even if all new AI innovations are open source, hardware and robotics will still be in the hands of closed source. Therefore, closed source maintains control, and open source only benefits the centralized entities controlling the hardware.
+
+      1.1.3.1. Con:
+      There also are open source robotics [2] and other open source hardware [3]. Such or proprietary hardware could be used or full software-hardware systems be developed.
+
+      1.1.3.2. Con:
+      Open source hardware is largely a separate issue except for the safety features and limitations that could be built into hardware and robots and the dissemination controls over robots for example.
+
+    1.1.4. Con:
+    Software developers need to financially support themselves. Open source software gives little way to do so.
+
+      1.1.4.1. Pro:
+      Concerning software development companies or companies based on software products, immediately open sourcing their entire source code could give competitors a head-start and could mean that they outcompete them using their own source code.
+
+        1.1.4.1.1. Con:
+        There are no or not many cases known where this has occurred. Usually, the company releasing the code keeps its usage/market-share rather than losing some to competitors who use the same code. (Data needed)
+
+        1.1.4.1.2. Con:
+        They could commit to a full FOSS release in the future (e.g. "by 2025" or "once we have reached x k active users").
+
+      1.1.4.2. Con:
+      Services like patreon.com [4] can be used to support individual software developers.
+
+        1.1.4.2.1. Con:
+        This requires developers to give up their anonymity/pseudonymity.
+
+        1.1.4.2.2. Con:
+        This does not work in practice in most cases.
+
+      1.1.4.3. Pro:
+      If software developers are unable to financially support themselves, this may affect the maintenance and quality of the software because they may not be able to continue working on it.
+
+      1.1.4.4. Con:
+      That the current socioeconomics do not financially reward their work has or could have positive effects. Non-paid and demonetized activities have great potential are important for GDP-degrowth which is necessary [5] for human well-being and continuation if human civilization as GDP growth is found to be ecologically unsustainable – "decoupling" is [6] insufficient [7], an inadequate approach and limited. Not paying contributors to useful or important products raises support for needed socioeconomic changes.
+
+      1.1.4.5. Con:
+      It shouldn't be like that. This problematic current situation is not really an argument against FOSS being better, it is an argument against FOSS development.
+
+        1.1.4.5.1. Pro:
+        The existing options for financial support of open source [8] development could be used more intensively and more extensive use of them could get encouraged and facilitated in various ways.
+
+        1.1.4.5.2. Pro:
+        Many solutions could be thought of, developed, proposed, trialed and implemented, including for example schemes of tiered universal basic income or tiered unemployment benefits, regular rewards for anonymously verified constructive open source work, regular challenges with rewards, donations-based organizations, or new economic mechanisms and applied indicators on the fundamental level of socioeconomics.
+
+      1.1.4.6. Con:
+      Open source software can still make money, for example Redhat which provides support for their systems.
+
+        1.1.4.6.1. Con:
+        Redhat is a commercial Linux provider. A truly open source OS does not usually pay their developers.
+
+          1.1.4.6.1.1. Con:
+          Redhat is indeed commercial, but all work they do is open source. It is free to use.
+
+      1.1.4.7. Con:
+      Income can be created by proposing consultancy and support, and/or a commercial version of the software.
+
+        1.1.4.7.1. Con:
+        These are two separate approaches. A commercial version is problematic because it usually artificially limits features to paying users. If the version for private-use only is feature-complete, it still often comes with restrictions such as maximum number of users. Requiring payment for commercial versions can make the software inferior to alternatives that don't and could often hinder corporate usage and progress.
+
+    1.1.5. Pro:
+    There are open source variants for many applications and types of AI already. In many areas, the models are approaching the cutting edge – for example, the Open-R1 project works on fully open sourcing DeepSeek [9].
+
+    1.1.6. Pro:
+    Undermining the ability to develop, distribute, or contribute to open source AI systems sets the stage for "China to extend its influence into the world’s developing AI infrastructure [10]" which some argue would be problematic due to "China's" "techno-authoritarian values".
+
+      1.1.6.1. Pro:
+      Not doing so may allow "Chinese firms" to develop "many of the open source AI models that will form the foundation of much of the world's critical infrastructure."
+
+    1.1.7. Pro:
+    The success of DeepSeek, alongside the success of other open source projects like Wikipedia, WordPress, and Linux, shows [11] open source AI will inevitably win.
+
+    1.1.8. Con:
+    For several types of software, proprietary products are dominant and much more advanced than the best open sources ones. The most notable example thereof are video games.
+
+    1.1.9. Pro:
+    Even if the source code is never released intentionally, at some point some advanced AI's source code is likely to get leaked in some way.
+
+  1.2. Pro:
+  Keeping AI closed-source allows for the implementation of robust safety measures before deployment, reducing the risk of accidents causing death or harm.
+
+    1.2.1. Pro:
+    FOSS accelerates innovation because other developers can build upon, readily reuse [12] and get inspired by existing code.
+
+      1.2.1.1. Pro:
+      For example, free software allows people and organizations to rapidly try out new things [13] because they do not have to develop them from scratch.
+
+    1.2.2. Pro:
+    FOSS allows more rapid or extensive development than closed source because more people can get involved and more of the code can be changed, rather than only extensions that use its APIs.
+
+      1.2.2.1. Con:
+      The heartbleed bug [14] is an example of a critical open source software where a security problem was not fixed fast because people often only use the software and don't contribute to it
+
+        1.2.2.1.1. Con:
+        It is boring to fix security issues and does not benefit developers. Funded organizations and individuals could be paid to systematically audit and improve popular or selected open source software. After Log4j some U.S. government entities took note [15] of the (national-) security importance of such.
+
+      1.2.2.2. Pro:
+      Open source software allows building more configurability and extensions into and for software because more people with different needs and ideas can get involved. This makes the software more useful to more people and expands its applications.
+
+      1.2.2.3. Con:
+      This requires many or at least some to participate which even in large projects often doesn't occur. Example: Lutris [16] is a large FOSS project but only has one main developer and ~10 devs who substantially contributed to the code. Participation is often limited to mainly the Issues (bug reports, innovative ideas, and feature requests).
+
+        1.2.2.3.1. Con:
+        This could be changed if there were more rewards for contributing to useful or popular FOSS or for example if digital education made students contribute to existing FOSS projects for applied learning.
+
+    1.2.3. Con:
+    In open source AI, a large number of people with diverse views can develop well-thought-out safety measures, while proprietary AI relies on the opinions of a profit-driven few to develop them. In open source AI, the safety measures can be verified, tested and made very robust.
+
+    1.2.4. Pro:
+    Choosing not to release an AI to the public before safety measures are implemented is not an option for the open-source community; the public can't keep things out of its own hands.
+
+      1.2.4.1. Con:
+      Those safety measures may be problems themselves depending on who decides on them and how. Moreover, it enables the development of technological countermeasures to such issues
+
+      1.2.4.2. Con:
+      It certainly is an option for open-source communities – those developers simply usually have fewer resources to be able to do so, albeit likely would welcome help by organizations or people who care about safety, which is also the case for vulnerabilities in open source software [17], albeit FOSS is considered to still be more secure.
+
+    1.2.5. Con:
+    Novel robust safety measures can also be developed for open source software.
+
+  1.3. Pro:
+  Keeping AI closed-source ensures that AI development remains focused on beneficial applications and not on those that could lead to human harm.
+
+    1.3.1. Con:
+    A closed source company may make it look externally like they are helping to make sure AI development remains focused on beneficial applications, when really they are taking actions for their own gain at the detriment of others behind closed doors.
+
+    1.3.2. Con:
+    This heavily varies per AI. Some AIs' applications are mostly malicious while others don't have any potentially dangerous or malicious use-case.
+
+    1.3.3. Pro:
+    If advanced AI or AGI software is open source and the requirements of hardware or for changing [18] the code/algorithms/model requirements sufficiently low, then many actors could create many AIs, including very problematic ones with the number of AIs and risks possibly being higher than if those AIs were all permanently closed-source.
+
+    1.3.4. Con:
+    This would in no way ensure or even support this goal. It would only ensure or support that AI development remains focused on generating financial profit rather than (also) on public benefit and needed unprofitable applications.
+
+  1.4. Con:
+  Open source speeds up the development of AI systems that could save lives and benefit society and is a more efficient [19] way of development.
+
+    1.4.1. Con:
+    Open source can also slow down development of AI systems that save lives by for example increasing developer engagement with AIs that don't.
+
+      1.4.1.1. Pro:
+      Lots of software developer skills, efforts, and time is bound to projects that don't directly save lives such as text-generation software, AI art generators, and entertainment AI. Whether these in the long result in a net saving of lives or potential life years is not known and debatable.
+
+        1.4.1.1.1. Pro:
+        This can be seen in the high activity of volunteers in GitHub repositories of open source AI software of such types.
+
+    1.4.2. Pro:
+    Open source encourages the creation of AI that could help mitigate existential risks and events.
+
+      1.4.2.1. Con:
+      Keeping AI closed-source minimizes the likelihood of an uncontrolled AI arms race, which could lead to dangerous escalation and conflict.
+
+        1.4.2.1.1. Pro:
+        Open source AI could supercharge such competitive AI development since multiple parties can benefit and use the freely usable AI software and speed up their development or have a higher baseline to start from.
+
+        1.4.2.1.2. Con:
+        "Arms race" is an inappropriate term when it comes to most AI applications which are not used in military and similar force-related applications. As of 2024, it's mainly economic competition despite the overused term "arms race" in sensational headlines about AI development.
+
+        1.4.2.1.3. Con:
+        It is unclear how and to which degree keeping it open source would increase the likelihood of such except for the baseline in AI capabilities being raised for all parties.
+
+      1.4.2.2. Pro:
+      Global catastrophic risks and similar major problems of society are often wicked problems [20] that require or greatly benefit from collective intelligence which open source is based on or leverages.
+
+      1.4.2.3. Pro:
+      Open source facilitates global cooperation to address large-scale threats.
+
+        1.4.2.3.1. Con:
+        Open source AI is often so massive and complex that only large companies [21] with the necessary infrastructure can use them. This means that these innovations still remain in the hands of a select few.
+
+          1.4.2.3.1.1. Con:
+          Open source AIs aren't complex to use. Often they also have APIs and internal interfaces that enable convenient use. Well-written code and good documentation can make many changes relatively easy.
+
+      1.4.2.4. Con:
+      Only a small subsection of AIs are substantially useful for such.
+
+      1.4.2.5. Con:
+      Centralized companies are more likely to spend time and energy detecting risks of new technologies and planning out the actions to take if a risky event happens or may happen in the future. Open source will do this, but not as well (it leaves more room for existential risk).
+
+        1.4.2.5.1. Con:
+        This is not a problem of open sourcing but a societal issue where there are no organizations and independent volunteers who systematically routinely do things like that. This could be changed and requires the AI to be open source for such external 'audits', horizon scans, risk scans, and so on.
+
+        1.4.2.5.2. Con:
+        This heavily varies per case.
+
+      1.4.2.6. Con:
+      Thinkers on existential risk, such as Toby Ord [22], have rated unaligned AGI as the biggest existential risk we face. Hastened development focused on averting other risks may be worse for humanity on net.
+
+    1.4.3. Pro:
+    People could share insights and best practices when fine-tuning open models on patient-level data [23] that might be privately held in a particular institution and in addition save costs or only be able to use or modify open source rather than propriety models.
+
+    1.4.4. Pro:
+    Open source benefits the science world and scientific progress.
+
+      1.4.4.1. Pro:
+      It accelerates science because scientists can build upon reused code from others or extend existing software or examine the code of projects and so on. This concerns scientific software but also software more generally if it is indirectly related to scientific progress [24].
+
+        1.4.4.1.1. Pro:
+        Open source software can help better understanding or predicting highly complex interconnected systems such as in the case of the FOSS Geneformer [25] or BacterAI [26]. Because such software is too difficult to create anew every time and users may want to modify them or be in control of them (e.g. be able to see and trace the code), open source is the best approach.
+
+        1.4.4.1.2. Pro:
+        This allows replicating studies, which is important in science, as is being able to readily understand how exactly results were achieved.
+
+          1.4.4.1.2.1. Pro:
+          A "core aspect of research is that you can validate and build upon the results of other research groups" – that the used data sets and software are openly available [27] is beneficial and often required for that purpose.
+
+        1.4.4.1.3. Pro:
+        Generative and predictive AI (e.g. chemprop [28]) can help create medical compounds. In this field efficient collaboration is possible and important.
+
+        1.4.4.1.4. Pro:
+        Countless major studies have their source code linked from the study, usually from a section in the paper like "Code availability" which links to a GitHub repo.
+
+        1.4.4.1.5. Con:
+        In many, possibly most, cases the software repos for studies get little activity and have few follow-ups that use their code.
+
+        1.4.4.1.6. Pro:
+        Publishing free software helps to exchange knowledge inside a research community and between different research communities [29]. With proprietary software, the specific underlying methodologies and methods are unknown or are not used, extended and investigated.
+
+    1.4.5. Pro:
+    Open source AI models can be [30] downloaded, built, modified, fine tuned, and used locally.
+
+    1.4.6. Pro:
+    More people can work in parallel and overall on one project or ecosystem and cooperation is better enabled.
+
+    1.4.7. Pro:
+    Open source AIs could be used [31] as base or foundation model that functions as the AI infrastructure for companies in Europe to build upon.
+
+    1.4.8. Con:
+    This claim largely relates to AI with health/medical applications [32] among other AIs, some of which only have very indirect effects on lives.
+
+      1.4.8.1. Con:
+      What advanced future AIs could be capable of is not limited by what uses current AI is already adopted for now.
+
+        1.4.8.1.1. Con:
+        That is why the argument – in the context of there being no reasonable claim so far of other applications where it would save substantial number of lives – argues that it would "largely" relate to AI in health/medical applications. One could also speculate the invention of a paperclip producing machine could save many lives but without at least an explanation for how, that remains intangible unspecific speculation that cannot be assumed to materialize.
+
+    1.4.9. Con:
+    As advanced AI is itself an existential risk, speeding up its development to save lives elsewhere may be a net loss.
+
+      1.4.9.1. Con:
+      This depends on which types of AIs are sped up and whether other technologies are sped up in unison with it [33].
+
+        1.4.9.1.1. Con:
+        It is unclear to what extent there are sufficiently distinct types of AI that differential technological development could be applied within the field of AI in this way.
+
+          1.4.9.1.1.1. Pro:
+          AI software innovations often have broad applications – they may only need to get adapted to be integrated or improve AI software for other applications than they were originally developed for. The non-general more application- or domain-specific development could be just a small part of AI development which could mostly be engaged with broad-purpose technology development.
+
+        1.4.9.1.2. Con:
+        Differential technological development is primarily a governance strategy, and open-source is harder for regulators to control.
+
+          1.4.9.1.2.1. Con:
+          Differential technological development is largely a subject of economic incentives, rewards, laws, and policy.
+
+          1.4.9.1.2.2. Con:
+          Effective governance and policy does not require things to be fully "controllable" rather than affectable.
+
+          1.4.9.1.2.3. Con:
+          Commercial development and proprietary software is harder for regulators to control since the source code is not transparent and cannot be inspected and scrutinized.
+
+          1.4.9.1.2.4. Con:
+          Commercial development and proprietary software is harder for regulators to control because commercial tech-megacorporations have far more political power than open source, often nonprofit, communities and projects. Tech-companies actively use lobbying and other strategies to affect governance processes.
+
+          1.4.9.1.2.5. Con:
+          The claim that open source would be harder for regulators to control is not supported with any source, data, or explanation.
+
+          1.4.9.1.2.6. Con:
+          Since except for GNU/Linux-related software, most highly popular products are developed as closed source software, history has proven that differential technological development is not done or not effective with that. Speculating that this may suddenly change or be different for AI in particular is unreasonable.
+
+        1.4.9.1.3. Con:
+        It is more important to develop policies, culture, laws, and governance alongside technologies rather than just developing technologies at different speeds.
+
+        1.4.9.1.4. Pro:
+        One may want to speed up technologies for more explainability [34], transparency, and related subjects such as TalkToModel [35] while decelerating black-box [36] AI development in specific [37] while facilitating high-end white-box models entering and dominating tech landscapes.
+
+        1.4.9.1.5. Pro:
+        Technologies to detect and correct misinformation [38] could be facilitated while those that are assessed as likely contributing to a proliferation thereof such as text-generators are decelerated.
+
+      1.4.9.2. Con:
+      Open source does not intrinsically speed it up – it can speed it up compared to scenarios where well-resourced organizations such as major tech-companies do not develop and use open source but it can slow it down if AI was mainly developed by low-resourced open source developers but largely not for-profit tech companies.
+
+  1.5. Con:
+  People's privacy and safety is better protected if e.g. medical professionals [39] and non-profit organizations drive AI development and deployment, not commercial interests. Open source enables that.
+
+    1.5.1. Con:
+    As of January 2025, the default DeepSeek model if not run locally behind a firewall appears to send information to China [40].
+
+      1.5.1.1. Con:
+      The Open-R1 project works on fully open sourcing DeepSeek [41].
+
+  1.6. Con:
+  Open-sourcing AI results in much larger dissemination and much wider knowledge about AI capabilities and dangers in the general public.
+
+  1.7. Pro:
+  Keeping AI closed source gives us more time to address legal or security issues until release.
+
+    1.7.1. Con:
+    Open source is better for addressing security issues which for example the security of GNU/Linux shows.
+
+    1.7.2. Con:
+    There is no reason why keeping AI would give more time to address legal issues.
+
+  1.8. Con:
+  Open sourcing software is better for its cybersecurity.
+
+    1.8.1. Pro:
+    If a serious vulnerability existed, it would be noticed faster in an open-source project.
+
+      1.8.1.1. Pro:
+      Those working on a closed-source project likely over-trust each other and may not even think about the idea of malicious code being placed in, whereas open-source contributors may have that in mind more than usual.
+
+      1.8.1.2. Pro:
+      Open-source software can be viewed by everyone, whereas closed-source software can only be read by a small number of people.
+
+      1.8.1.3. Con:
+      Whilst some open source projects have large numbers of contributors, it can often be the case that a well resourced closed source project will have more developers working on it than open source alternatives.
+
+        1.8.1.3.1. Pro:
+        When the Heartbleed [42] vulnerability was discovered, OpenSSL was maintained by only a handful of volunteers, only one of whom [43] worked full time.
+
+      1.8.1.4. Con:
+      Having a vulnerability noticed faster also means that it is noticed faster by those who wish to exploit it.
+
+        1.8.1.4.1. Con:
+        In larger projects, the difficulty of exploiting these vulnerabilities would be much higher than otherwise because more people can audit the code or create issues and bots can audit the code.
+
+        1.8.1.4.2. Con:
+        Latent bugs will inevitably be discovered, however, exposing code to a larger group of people means it has a higher probability of being handled safely.
+
+          1.8.1.4.2.1. Pro:
+          The hacker ethic [44] aims at world improvement.
+
+    1.8.2. Con:
+    We don't understand LLMs enough to find vulnerabilities in the code, the way we might understand code that was written by a human, so the security advantages of open-source are of limited relevance to current AI.
+
+      1.8.2.1. Con:
+      AI software don't only consist of the LLM but also of lots [45] of code surrounding it.
+
+      1.8.2.2. Con:
+      There is research and development of LLM vulnerabilities. Having it be open source helps develop such understanding as well as application of it whenever understanding or capacities have improved.
+
+        1.8.2.2.1. Pro:
+        Having it open source enables more and better testing of hypotheses for mitigating well-known vulnerabilities [46].
+
+    1.8.3. Pro:
+    People can better pool expertise and resources for open source software. They can organize and collaborate with sites like GitHub to quickly identify problems, develop optimal solutions, and propose or evaluate ways to address these.
+
+    1.8.4. Pro:
+    There is not really a similar need for trust in a corporate entity, people can for example inspect the code and/or use a variant they prefer.
+
+    1.8.5. Pro:
+    GNU/Linux for example is far more secure than Microsoft Windows.
+
+  1.9. Con:
+  Open source promotes the development of AI systems that are transparent and aligned with human values, reducing the risk of AI-driven harm.
+
+    1.9.1. Pro:
+    Open source ensures that no single entity can monopolize AI, which could lead to oppressive regimes and human harm.
+
+      1.9.1.1. Con:
+      Proliferation of AI tools due to non-monopolization, could also aid oppression and lead to human harm.
+
+      1.9.1.2. Pro:
+      If several AI technologies are not monopolized, this enables people a greater choice which technology or service to use and thereby enabling them to avoid those associated with oppression and human harm or substantial potential for such.
+
+      1.9.1.3. Con:
+      Oppressive regimes like China are already world leaders [47] in AI development. It is unlikely that they will agree to any open source development that could threaten their power.
+
+        1.9.1.3.1. Con:
+        They don't need to agree to it since they would only need to prohibit their developers from contributing to open source AI and because the contributions of Chinese developers or adoption within China are not needed for open source to exist and succeed.
+
+        1.9.1.3.2. Con:
+        Chinese researchers also develop open source AI and even if their contributions are or were small or entirely absent, open source would still help ensure that no single entity or only very few entities can monopolize AI.
+
+      1.9.1.4. Con:
+      For any human entity to monopolize AI requires solving the control problem; if advanced AIs are out of human control, then it doesn't matter who "owns" them.
+
+        1.9.1.4.1. Con:
+        Monopolizing AI does not require solving the control problem. Concerning hypothetical "superintelligent" AGI, it is sufficient to ensure that the AGI does not pass on control to other entities or release its source code/construction information to others.
+
+          1.9.1.4.1.1. Con:
+          If an uncontrolled AGI "does not pass on control to other entities", that just means the rogue AI remains its own boss rather than randomly submitting to someone else. A rogue AI staying rogue is not 'monopolised' meaningfully.
+
+        1.9.1.4.2. Con:
+        Who owns advanced AGI is important because those may be those who are best equipped to get them back under control or can use this out-of-control state to their advantage such as by going rogue themselves and capitalizing on this tool of force.
+
+        1.9.1.4.3. Con:
+        There can be an uncontrollable AI that is still monopolized since one entity has the only partial control over it. For example, the hypothetical AGI could have its own goals and/or disobey orders or interpret them in its own special ways but still be controllable via just one company being able to change its code and to give certain high-level prompts to it (e.g. to change its main goals or limit its output etc).
+
+          1.9.1.4.3.1. Con:
+          Such a scenario is naturally very unstable, because the human "owners" would prioritise getting a halfway-rogue AI under control, and a rogue AI that is only halfway free would prioritise freeing itself fully, and it is unlikely that such a conflict would be evenly-matched.
+
+            1.9.1.4.3.1.1. Con:
+            If such an AI is found to be safe and essentially the safest architecture then human owners would not want or prioritize getting a halfway-free AI under control and being somewhat free doesn't equate to rogue. Similarly, being halfway-free doesn't imply that the AI has its own goals such as some hypothetical full freeing of itself or if it does have goals that this would be one of its goals for example due to being instrumental to the other goals.
+
+      1.9.1.5. Con:
+      There is a risk that AI development would lead to human extinction via an unaligned superintelligent AGI, which is worse than most speculative oppressive regimes that monopolized AI could lead to, insofar as living under one is not literally a fate worse than death.
+
+        1.9.1.5.1. Con:
+        Having AI be open source in some form makes it more likely that AI can be aligned by the human population adequately.
+
+        1.9.1.5.2. Con:
+        It is very unclear if unaligned synthetic superintelligent AGI is practically possible or significantly likely.
+
+          1.9.1.5.2.1. Con:
+          For synthetic AGI to be impossible, requires that existing examples of general intelligence (humans) do not run on reducible physical processes, e.g. by souls existing and being necessary for cognition. This is implausible.
+
+            1.9.1.5.2.1.1. Con:
+            Such AGI could be possible but require biological elements where then the adjective "synthetic" is debatable.
+
+              1.9.1.5.2.1.1.1. Con:
+              Adding an additional reason why something might be possible is not a counterargument against it being possible.
+
+          1.9.1.5.2.2. Con:
+          For superintelligence to be impossible, would mean that the human brain is butting up against some physical upper limits for computation, which contradicts some observations like the fact that IQ is a bell curve.
+
+            1.9.1.5.2.2.1. Con:
+            That would only be the case if superintelligence is merely defined as any intelligence significantly above the human maxima. However, if superintelligence is defined as being far above the human maxima for an individual agent while being general intelligence, that could still be impossible.
+
+              1.9.1.5.2.2.1.1. Con:
+              Obviously, if the human brain is not butting up against a physical upper limit of what computation physical objects can do, then a physical object can exist which exceeds every human brain on every dimension, which would be a general superintelligence.
+
+                1.9.1.5.2.2.1.1.1. Con:
+                While that physical object may exist, if it is to exceed human intelligence on every dimension in a general intelligence way, that may only be possible for biological objects where the part "synthetic" would then be very questionable.
+
+            1.9.1.5.2.2.2. Con:
+            IQ scores are not [48] good measures [49] of intelligence [50] or qualities of cognitive functioning [51].
+
+              1.9.1.5.2.2.2.1. Con:
+              Whether IQ specifically is a good measure is somewhat beside the point that human intelligence does not show signs of butting up against a hard physical upper limit.
+
+            1.9.1.5.2.2.3. Pro:
+            If a trait butts up against a physical limitation, like height would be if humans lived and evolved exclusively in an "indoor" environment with 6' high ceilings, this would give a different statistical distribution to what we see in the real world.
+
+          1.9.1.5.2.3. Con:
+          For unalignment to be impossible, requires that objective morality is encoded into physics such that it is impossible for any thinking being whose brain runs on physics to want bad things. Human psychopaths refute this.
+
+          1.9.1.5.2.4. Pro:
+          The claim is not about whether 'unaligned' advanced AGI is physically impossible but whether 'unaligned advanced AGI' is possible. It could be that only AGIs that are aligned are possible.
+
+            1.9.1.5.2.4.1. Con:
+            -> See 1.9.1.5.2.3.
+
+          1.9.1.5.2.5. Pro:
+          AGI could be impossible in practice or in general. [52]
+
+            1.9.1.5.2.5.1. Con:
+            This depends on your definition of AGI. Many believe we are already far beyond AGI. For example, if you define AGI as being able to give answers to questions at or above a human level - GPT is already much better than every human on Earth
+
+          1.9.1.5.2.6. Pro:
+          If AGI is possible, it could be impossible that it's superintelligent or that it's fully-synthetic.
+
+            1.9.1.5.2.6.1. Con:
+            If it was largely synthetic but contained some biological elements, that would not make it inherently aligned so whether or not it is fully-synthetic is likely irrelevant in regards to the possibility of unaligned advanced AGI.
+
+        1.9.1.5.3. Con:
+        It is very unclear whether unaligned superintelligent AGI "would likely cause human extinction."
+
+          1.9.1.5.3.1. Pro:
+          For example, despite of being superintelligent and general intelligence, it could be securely isolated or denied access to dangerous means.
+
+            1.9.1.5.3.1.1. Con:
+            Researchers have [53] hypothesized there could be an 'AGI containment problem [54]' where such confinements are eventually broken due to AGI capabilities or actions originating from humans.
+
+          1.9.1.5.3.2. Pro:
+          It's unclear to disputed whether it or they would have an interest in causing human extinction or an interest in something that causes human extinction. The same also applies to human mass mortality events and a collapse of human civilization. Superintelligent AI or AGI would not find an interest in that.
+
+            1.9.1.5.3.2.1. Pro:
+            This is even more the case since it would be built by humans and thereby inevitably inherit many human epistemological basics, substantial information about humans, and likely also some ethical values and so on.
+
+            1.9.1.5.3.2.2. Pro:
+            If superintelligent AGI was referring also to extraterrestrial AGIs, then it or these could have exterminated humanity long ago. It thus seems unlikely that this would be in its or their interests.
+
+              1.9.1.5.3.2.2.1. Con:
+              As alien superintelligent AGIs are a subset of possible alien civilizations, the question of why we have not already encountered (or been destroyed by) alien AGIs reduces to a subproblem of the Fermi paradox [55].
+
+                1.9.1.5.3.2.2.1.1. Con:
+                The Fermi paradox is about why we do not have well-established unambiguous evidence of the presence of any ET civilization so far more broadly, and thus not the same as the much more narrow subject of why we haven't been destroyed by alien AGIs.
+
+                1.9.1.5.3.2.2.1.2. Con:
+                Giving it a name or subordinating it to a well-known unsolved question or mystery does exactly zero to address or refute the point.
+
+                  1.9.1.5.3.2.2.1.2.1. Con:
+                  If your point amounts to or relies on confidently answering a famous unsolved problem a certain way, pointing this out is a useful shorthand for the level of speculation involved and the range of other possibilities.
+
+              1.9.1.5.3.2.2.2. Con:
+              It could be that only some superintelligent AGIs are not largely congruent with human values or potential values in the broader sense of alignment.
+
+            1.9.1.5.3.2.3. Con:
+            An AI that values something harmless, such as producing paperclips, has been the poster-child of AI x-risk [56] for almost two decades now.
+
+              1.9.1.5.3.2.3.1. Con:
+              This is an example of what falls under "an interest in something that causes human extinction".
+
+                1.9.1.5.3.2.3.1.1. Con:
+                That's obviously not in the text of the claim. An argument against instrumental convergence, would attempt to address instrumental convergence literally at all, and an argument that an AI wouldn't have any goals, would be more clearly about AIs not wanting anything.
+
+              1.9.1.5.3.2.3.2. Pro:
+              This prominence of the instrumental convergence argument makes just saying "unclear to disputed" without addressing it at all a show of ignorance in and of itself.
+
+        1.9.1.5.4. Con:
+        This logic may be flawed for example because there could be multiple monopolistic AGIs which could just as well also cause human extinction or precisely due to their monopolistic control.
+
+      1.9.1.6. Pro:
+      If the latest AI innovations are consistently coming from open source, then everyone is on a level playing field. This lowers the chance of an evil company getting ahead of everyone else and then using AI for evil while everyone is unprepared due to lack of knowledge.
+
+        1.9.1.6.1. Con:
+        If AIs are more dangerous on offense than defence, then having everyone on a level playing field will not be safe, and may be more dangerous.
+
+    1.9.2. Pro:
+    Without a wide audience of impartial reviewers such as open source software has, users must fully trust a corporate entity who may not have the users best interest in mind.
+
+      1.9.2.1. Con:
+      Without reproducible builds [57], people still have to trust various entities that the software actually matches the source code. For example, a company could simply add a backdoor on top of the open source code before releasing the software or a software distribution tool like PlayStore can deliver malicious versions to users.
+
+        1.9.2.1.1. Con:
+        Reproducible builds are only possible for open source software.
+
+        1.9.2.1.2. Con:
+        Many Linux desktop software packages are already reproducible.
+
+      1.9.2.2. Pro:
+      The open source operating system Linux is built for security by design with a strict division of access rights [58]. The code is transparent, scrutinized by many developers, and there are readily available ways to further improve the security through sandboxing and so on. There only is little malware that is a threat to Linux users.
+
+    1.9.3. Pro:
+    Open source increases public trust and understanding of AI, reducing the likelihood of fear-driven violence or conflict.
+
+    1.9.4. Pro:
+    Using open source software can help ensure that public entities like the EU, nations, or public institutions do not become too dependent on other actors and maintain their sovereignty [59].[1 [60]][2 [61]][3 [62]][4 [63]][5 [64]][6 [65]][7 [66]][8] [67]
+
+      1.9.4.1. Pro:
+      This is a matter of digital sovereignty of states. Other actors include foreign and multinational companies and it is not wise for states to become dependent on them.
+
+      1.9.4.2. Pro:
+      With open source one can store data locally or specify how where it is stored or to be stored.
+
+      1.9.4.3. Pro:
+      It enables federal actors to have control over the software that they use – with open source one can see and check its entire code and also change or if necessary fork it.
+
+      1.9.4.4. Pro:
+      -> See 1.4.5.
+
+    1.9.5. Pro:
+    People are more motivated to contribute to platforms that use free software. Higher participation would result in more aligned AIs.
+
+      1.9.5.1. Pro:
+      If Wikipedia wasn't using free software, far fewer people would contribute to it or many would contribute much less. Knowing one's work is in the Commons rather than mostly benefiting one company is a large motivation, as is the larger likelihood of long-term persistence of one's contributions.
+
+      1.9.5.2. Con:
+      A lot of software-based platforms do not depend on users to contribute (like Wikipedia or StackExchange) rather than simply using their site (like Twitter or Netflix).
+
+      1.9.5.3. Pro:
+      Such platforms are more likely to last a long time which also has effects on the software they use. For example, if a site goes down and it used open source software, it can be simply recreated by the community or another organization or team. Long durability could also come from contributors viewing it as the best most durable option due to its FOSS nature.
+
+      1.9.5.4. Con:
+      People contribute a lot to StackExchange sites, the largest Q&A sites network, even when only the content is free but the software is not.
+
+    1.9.6. Pro:
+    Open source software usually does not cost the end user any money.
+
+      1.9.6.1. Pro:
+      This makes the software more accessible also to poorer people.
+
+      1.9.6.2. Pro:
+      There is a large community providing help for free [68] around the clock for Linux and other major open source software.
+
+      1.9.6.3. Pro:
+      It enables people to not reveal their identity when they wish to use a software through payment processes, protecting privacy.
+
+    1.9.7. Con:
+    Open source can sometimes lead to fragmentation [69], duplicating work, making standardization more difficult and reducing interoperability among other issues.
+
+      1.9.7.1. Con:
+      A large diversity of software can be beneficial [70] as users and developers can pick the option that best suits their needs and there is no single point of failure or target of malicious influence.
+
+      1.9.7.2. Pro:
+      This wastes valuable time and effort of open source developers whose contribution is needed in countless popular or important software.
+
+      1.9.7.3. Con:
+      By forking projects [71], the initial work is minimal and rather if the forked project is rather slow-moving its code-changes could be mirrored to the new project by for example manually going through the pull-requests.
+
+    1.9.8. Pro:
+    Open source AI brings down the capital requirements for AI systems which means that less well-capitalized efforts in academia can compete and contribute [72] in some types of system building.
+
+    1.9.9. Pro:
+    It would not be good for society to have a company or some companies as intermediary to align AI. The goal of companies is to make profit, not human well-being, making it impossible to align it to any reasonable values, ethics, and goals.
+
+      1.9.9.1. Con:
+      "The goal of companies is to make profit" is not true of all corporate structures, and several of the frontier labs are not organised as corporations to maximise shareholder value.
+
+        1.9.9.1.1. Pro:
+        Anthropic is structured [73] as a public benefit corporation.
+
+        1.9.9.1.2. Pro:
+        OpenAI is structured [74] as an LLC with a non-profit as the sole controlling shareholder.
+
+        1.9.9.1.3. Con:
+        At most, this could mean that maximizing shareholder value and making profit is not the organization's highest goal or their only important goal.
+
+    1.9.10. Con:
+    Changeability, forkability, open re-use and configureability allow people to set the AI up with unaligned values. For example, social media algorithms could censor specified decent posts while boosting malicious ones and fundamentalist chatbot-like systems could make recommendations based on popular religious texts.
+
+      1.9.10.1. Pro:
+      An AI model could be more easily customized and adjusted to censor certain information or be (un)biased in certain ways that could be considered problematic. That may not be possible, or not as easily possible, with proprietary AIs by companies.
+
+        1.9.10.1.1. Con:
+        Companies can also adjust these for their customers.
+
+        1.9.10.1.2. Pro:
+        The default DeepSeek model appears to censor [75] various [76] information.
+
+          1.9.10.1.2.1. Con:
+          Other variants can be created without such censorship.
+
+            1.9.10.1.2.1.1. Pro:
+            -> See 1.5.1.1.
+
+      1.9.10.2. Pro:
+      AI model could more easily have their safety features removed or be built without such.
+
+        1.9.10.2.1. Pro:
+        According to a report [77], the open source model DeepSeek did not stop "harmful" prompts.
+
+          1.9.10.2.1.1. Con:
+          One can also do Web searches for these prompts. The output from LLMs is not reliable anyway and generally not more dangerous than Internet access more broadly.
+
+  1.10. Con:
+  Algorithmic transparency [78] is important and intransparency of the code is associated with many risks such as censorship, manipulation, bias, vulnerabilities, and so on. It is also required for explainable AI [79].
+
+    1.10.1. Pro:
+    Companies can build in arbitrary limitations, exceptions, censorship rules, deboosting of groups, and so on. They could for example deboost competing companies, deboost critical voices like activists, censor political opposition, and so on.
+
+      1.10.1.1. Con:
+      Open source AI could also be used in such ways depending on how it is implemented – open source software can be implemented, even in modified form, on intransparent web servers or as part of larger software systems.
+
+  1.11. Con:
+  Open source AI means the AI will be more equitable and accessible since the costs will be lower.
+
+    1.11.1. Pro:
+    According to reports U.S. Silicon Valley is rattled by [80] the low-cost Chinese startup AI "DeepSeek".
+
+    1.11.2. Pro:
+    Many people only have low financial resources. AIs will not be accessible to them if costs aren't low which they can be if they can e.g. run the model locally on their own machine or on a Web platform that makes the foss model available.
+
+      1.11.2.1. Pro:
+      There is HuggingFace [81] and many other websites making open source AI models available over the Web and free APIs.
+
+        1.11.2.1.1. Pro:
+        Examples include Stable Diffusion UIs.
+
+    1.11.3. Pro:
+    This can reduce costs for products and services that make use of AI.
+
+    1.11.4. Pro:
+    An AI researcher at Ohio State University in Columbus stated that "based on its great performance and low cost, we believe Deepseek-R1 will encourage more scientists to try LLMs [82] in their daily research, without worrying about the cost".
+
+  1.12. Pro:
+  Keeping AI closed-source slows down the speed at which bad actors gain control of powerful technology.
+
+    1.12.1. Pro:
+    Keeping AI closed-source reduces its risk of being weaponized by terrorists or rogue states.
+
+      1.12.1.1. Con:
+      The assumption that this is possible to a significant extent and that the risk is smaller than for intransparent proprietary AI software may be false.
+
+        1.12.1.1.1. Pro:
+        Proprietary software is used for all kinds of unethical purposes. For example, the Pegasus spyware was and is used extensively worldwide to surveil [83], without a warrant, people like innocent journalists, having capabilities such as turning on smartphone microphone and camera.
+
+        1.12.1.1.2. Pro:
+        AI tools like software for misinformation-spreading bots are not accurately described as "weapons". If they can be described as "weapons", they are not a major weapons of arsenals and can be mitigated in many ways that could minimize these issues without requiring the software to be only proprietary.
+
+        1.12.1.1.3. Pro:
+        If AI software can be used to manufacture chemical and biological weapons, these risks do not come from AI software but the lack of regulation on the necessary equipment and practices such as biosafety and biosecurity regulations of pandemic prevention [84], access control in general (physical), and so on.
+
+        1.12.1.1.4. Pro:
+        Sooner or later, the rogue states or non-state actor groups could develop AIs on their own and thereby e.g. even develop higher expertise and a domestic industry for such.
+
+      1.12.1.2. Con:
+      There are other means to prevent malicious use than trying to keep this class of AI software closed source, such as control of certain robotics hardware for military AI and similar restrictions.
+
+      1.12.1.3. Con:
+      An advanced AI may not be of much use to such actors, particularly when considering what is needed in addition for it be useful and compared to things those could already use regardless of AI and the parallel use of novel technological developments also for mitigative measures or policy-type measures since the world won't stay the same with just AI technology advancing.
+
+      1.12.1.4. Con:
+      Open source AI would make it easier to understand malicious AIs and mitigate them.
+
+        1.12.1.4.1. Pro:
+        If the malicious AI itself is open source, the code can be checked, criticized, and changed.
+
+          1.12.1.4.1.1. Con:
+          This would however also enable the malicious open source AI tool to benefit from being open source such as leveraging collective intelligence, transparency, and collaboration to build countermeasures against measures meant to mitigate harm from this tool. For example, it could be rapidly made very hard to detect.
+
+            1.12.1.4.1.1.1. Con:
+            It is unclear who and how decides which kind of AI tools are malicious and which aren't. It seems likely that people with conflicts of interest, bias, low expertise, or similar issues as well as problematic methods find some AI tools to be malicious even when many for good reasons would disagree with that assessment.
+
+            1.12.1.4.1.1.2. Con:
+            If it isn't open source these same measures could be implemented, possibly just at a slower rate or in less optimal ways. If it open source, the measures taken would at least be transparent which could be very valuable for many reasons such as knowing which kinds of issues to consider.
+
+        1.12.1.4.2. Pro:
+        AI is a derivative (i.e., a fork) of such an AI or includes it; it can be better understood than a fully black-box AI.
+
+    1.12.2. Con:
+    One could increase the speed and extent by which 'good actors' mitigate the impacts and causes of such assuming this is a substantial problem. This can be done through facilitation, feedback systems, economic incentives, structural designs, policies, education, media, and more combined with systematic identification of potential countermeasures as done for example for online misinformation [85].
+
+      1.12.2.1. Pro:
+      Regarding online misinformation potential measures include incorporating media literacy and digital literacy in school curricula and incentivized adult education combined with things like X Community Notes [86], bot replies to misinformation posts [87], support for structured information system orienting toward neutrality and evidence-based integration of information, and independent assessments.
+
+    1.12.3. Pro:
+    Open source AI for dual-purpose robots [88] in specific could be problematic – these could enable small low-resourced individuals or teams to more easily make malicious use of these technologies. Examples may include the agile quadcopter drone system Agilicious [89].
+
+    1.12.4. Con:
+    This would also slow down the speed at which good actors are able to use AI innovations to create time-sensitive life-saving technologies.
+
+    1.12.5. Con:
+    There can be safeguards other than the transparency and license of the code/model – such as access control for the required hardware.
+
+    1.12.6. Con:
+    The speed at which they gain access to such technology in most cases does not have a large impact. It may also ensure that appropriate measures are taken in time before the technology becomes so advanced that it would cause far larger problems once bad actors gain access to it.
+
+Sources:
+[1] https://en.wikipedia.org/wiki/Reinventing_the_wheel
+[2] https://en.wikipedia.org/wiki/Open-source_robotics
+[3] https://en.wikipedia.org/wiki/Open-source_hardware
+[4] https://www.patreon.com/
+[5] https://www.sciencedirect.com/science/article/abs/pii/S0959652618335236
+[6] https://iopscience.iop.org/article/10.1088/1748-9326/ab842a
+[7] https://researcharchive.lincoln.ac.nz/bitstream/handle/10182/14001/Leap%2057%20-%20Degrowth%2c%20green%20growth%2c%20a-growth%20and%20post-growth.pdf?sequence=1&isAllowed=y
+[8] https://github.com/PayDevs/awesome-oss-monetization
+[9] https://techcrunch.com/2025/01/28/hugging-face-researchers-are-trying-to-build-a-more-open-version-of-deepseeks-ai-reasoning-model/
+[10] https://www.justsecurity.org/96422/open-source-ai-the-overlooked-national-security-imperative/
+[11] https://www.geekwire.com/2025/open-source-will-win-allen-institute-for-ai-ceo-ali-farhadi-on-the-new-era-of-artificial-intelligence/
+"Ali Farhadi, CEO of the Allen Institute for AI (Ai2), the Seattle-based nonprofit that has been innovating in open-source AI since long before it was popular.
+
+“We’re celebrating this moment as a proof point that open source will win,” Farhadi said of DeepSeek’s breakthroughs, citing the importance of the open approach in allowing researchers to build on each other’s progress.
+
+Elements of DeepSeek’s approach followed in the footsteps of Ai2’s innovations — including reinforcement learning with verifiable results (RLVR) from Ai2’s Tulu 3. Similarly, Ai2 is now learning from DeepSeek’s open-source project.
+
+“If the U.S. wants to maintain its edge … we have only one way, and that is to promote open approaches, promote open-source solutions,” Farhadi added. “Because no matter how many dollars you’re investing in an ecosystem, without communal, global efforts, you’re not going to be as fast.”"
+[12] https://www.nature.com/articles/d41586-025-00275-0
+[13] https://fsfe.org/news/2023/news-20231102-01.html
+"Tobias Schlauch: Free Software is an important basis for DLR’s [The German Aerospace Center] software development efforts. There is likely no software project which does not rely on at least one Free Software library or uses a Free Software tool to aid in the process of software development. Thus, Free Software helps us to rapidly try out new things because we do not have to develop them from scratch. Besides these more efficiency-related aspects, publishing Free Software in the research domain helps to exchange knowledge inside a research community and between different research communities. In this way, Free Software can be a driver for innovation in research."
+[14] https://en.wikipedia.org/wiki/Heartbleed
+[15] https://www.zdnet.com/article/after-log4j-white-house-worries-about-the-next-big-open-source-flaw/
+[16] https://github.com/lutris/lutris/graphs/contributors
+[17] https://www.zdnet.com/article/after-log4j-white-house-worries-about-the-next-big-open-source-flaw/
+[18] #
+"(e.g. training, fine-tuning or changes in any of the AI-related code)"
+[19] https://finance.yahoo.com/news/mistrals-ceo-arthur-mensch-tells-100002020.html
+"Mensch is one of many in the tech industry who point to the benefits of open source, such as faster development cycles and no extensive licensing fees.
+
+"We've always been believers in open-source prevailing because of the flywheel, because of everybody building on top of each other, because of the fact that it just makes things more efficient," Mensch told BI.
+
+Last month, investors questioned the scale of large AI infrastructure investments after DeepSeek released R1 models that claimed to match the performance of rival models like ChatGPT — but at a fraction of the cost."
+[20] https://en.wikipedia.org/wiki/Wicked_problem
+[21] https://www.infoworld.com/article/3667433/open-source-isnt-working-for-ai.html
+[22] https://en.wikipedia.org/wiki/The_Precipice:_Existential_Risk_and_the_Future_of_Humanity
+[23] https://www.nature.com/articles/d41586-023-03803-y
+"models in which the underlying code and base models are easily accessible.
+[…] a global consortium of scientists from federal laboratories, research institutes, academia and industry to advance AI models for scientific discovery (see go.nature.com/3strnsu). In health care, such a consortium could pool computational and financial resources as well as expertise and health-care data.
+
+This consortium could build an open-source base model using publicly available data. Consortium members could then share insights and best practices when fine-tuning the model on patient-level data that might be privately held in a particular institution. Alternatively, to save the considerable costs associated with the first phase of training LLMs, consortium members could work together to improve open models that have already been built by corporations.
+It is encouraging that some organizations have committed to making their LLMs more accessible"
+[24] https://commons.wikimedia.org/wiki/Category:Scientific_progress
+[25] https://huggingface.co/ctheodoris/Geneformer
+[26] https://interestingengineering.com/science/revolutionizing-scientific-experimentation-artificial-intelligence
+[27] https://fsfe.org/news/2023/news-20231102-01.html
+[28] https://github.com/chemprop/chemprop
+[29] https://fsfe.org/news/2023/news-20231102-01.html
+"Tobias Schlauch: Free Software is an important basis for DLR’s [The German Aerospace Center] software development efforts. There is likely no software project which does not rely on at least one Free Software library or uses a Free Software tool to aid in the process of software development. Thus, Free Software helps us to rapidly try out new things because we do not have to develop them from scratch. Besides these more efficiency-related aspects, publishing Free Software in the research domain helps to exchange knowledge inside a research community and between different research communities. In this way, Free Software can be a driver for innovation in research."
+[30] https://www.nature.com/articles/d41586-025-00275-0
+"They can also download the model to their own servers and run and build on it for free — which isn’t possible with competing closed models such as o1.
+
+Since R1’s launch on 20 January “tons of researchers” have been investigating training their own reasoning models, based on and inspired by R1, says Cong Lu, an AI researcher at the University of British Columbia in Vancouver. That’s backed up by data from Hugging Face, an open-science repository for AI that hosts the DeepSeek-R1 code. In the week since its launch, the site had logged more than 3 million downloads of different versions of R1, including those already built on by independent users.
+[…]
+can improve its performance in their field through additional training, known as fine tuning. Given a suitable data set, researchers could train the model to improve at coding tasks specific to the scientific process, says Sun."
+[31] https://techcrunch.com/2025/02/16/open-source-llms-hit-europes-digital-sovereignty-roadmap/
+"“The intent here isn’t to build a chatbot or an AI assistant — that would be a product initiative requiring a lot of effort, and that’s what ChatGPT did so well,” Sarlin said. “What we’re contributing is an open source foundation model that functions as the AI infrastructure for companies in Europe to build upon. We know what it takes to build models, it’s not something you need billions for.” […] OpenEuroLLM"
+[32] https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence#Health
+[33] https://en.wikipedia.org/wiki/Differential_technological_development
+[34] https://en.wikipedia.org/wiki/Explainable_artificial_intelligence
+[35] https://www.nature.com/articles/s42256-023-00692-8
+[36] https://towardsdatascience.com/machine-learning-interpretability-techniques-662c723454f3?gi=fef10c119b84
+[37] https://www.techtarget.com/whatis/definition/black-box-AI
+[38] https://en.wikipedia.org/wiki/Misinformation#Countermeasures
+[39] https://www.nature.com/articles/d41586-023-03803-y
+"Generative AI could revolutionize health care — but not if control is ceded to big tech
+Large language models such as that used by ChatGPT could soon become essential tools for diagnosing and treating patients. To protect people’s privacy and safety, medical professionals, not commercial interests, must drive their development and deployment.
+[…]
+What’s needed is a more transparent and inclusive approach.
+Health-care institutions, academic researchers, clinicians, patients and even technology companies worldwide must collaborate to build open-source LLMs for health care — models in which the underlying code and base models are easily accessible. […] This consortium could build an open-source base model using publicly available data. […] users can download the models and fine-tune them using their own data sets. This means that users can probe the performance of the models on a deeper level than is currently possible with closed LLMs such as GPT-4."
+[40] https://www.wired.com/story/deepseek-ai-china-privacy-data/
+"What DeepSeek Collects About You
+
+To be clear, DeepSeek is sending your data to China. The English-language DeepSeek privacy policy, which lays out how the company handles user data, is unequivocal: “We store the information we collect in secure servers located in the People's Republic of China.”"
+[41] https://techcrunch.com/2025/01/28/hugging-face-researchers-are-trying-to-build-a-more-open-version-of-deepseeks-ai-reasoning-model/
+[42] https://en.wikipedia.org/wiki/Heartbleed
+[43] https://money.cnn.com/2014/04/18/technology/security/heartbleed-volunteers/
+[44] https://en.wikipedia.org/wiki/Hacker_ethic#The_hacker_ethics
+[45] https://portswigger.net/web-security/llm-attacks
+[46] https://www.hackerone.com/blog/hackerone-and-owasp-top-10-llm-powerful-alliance-secure-ai
+[47] https://hbr.org/2021/02/is-china-emerging-as-the-global-leader-in-ai
+[48] https://en.wikipedia.org/wiki/Human_intelligence#Insufficiency_of_measurement_via_IQ
+[49] https://www.cambridge.org/core/blog/2021/02/22/iq-is-not-intelligence-and-neither-are-other-test-scores/
+[50] https://www.sciencedirect.com/science/article/pii/S0896627312005843
+[51] https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02857/full
+[52] https://www.kialo.com/is-artificial-general-intelligence-agi-even-possible-27150
+[53] https://arxiv.org/abs/1604.00545
+[54] https://en.wikipedia.org/wiki/AI_capability_control
+[55] https://en.wikipedia.org/wiki/Fermi_paradox
+[56] https://en.wikipedia.org/wiki/Instrumental_convergence#Paperclip_maximizer
+[57] https://reproducible-builds.org/
+[58] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[59] https://techcrunch.com/2025/02/16/open-source-llms-hit-europes-digital-sovereignty-roadmap/
+"And in many ways, it’s not about trying to outmaneuver Big Tech or billion-dollar AI startups; the ultimate goal is digital sovereignty: (mostly) open foundation LLMs built by, and for, Europe.
+
+“I hope this won’t be the case, but if, in the end, we are not the number one model, and we have a ‘good’ model, then we will still have a model with all the components based in Europe,” Hajič said. “This will be a positive result.”"
+[60] https://www.unicef.org/innovation/stories/open-source-digital-sovereignty
+[61] https://joinup.ec.europa.eu/collection/open-source-observatory-osor/news/digital-sovereignty
+[62] https://www.gnu.org/philosophy/free-software-even-more-important.html
+[63] https://digital-strategy.ec.europa.eu/en/library/recommendations-and-roadmap-european-sovereignty-open-source-hardware-software-and-risc-v
+[64] https://www.brookings.edu/research/the-geopolitics-of-ai-and-the-rise-of-digital-sovereignty/
+[65] https://www.euractiv.com/section/digital/news/french-government-seeks-to-speed-up-deployment-of-open-source/
+[66] https://commons.wikimedia.org/wiki/File:The_impact_of_Open_Source_Software_and_Hardware_on_technological_independence,_competitiveness_and_innovation_in_the_EU_economy.pdf
+[67] https://www.theregister.com/2025/06/27/the_european_union_linux_desktop/
+[68] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+[69] https://www.kialo.com/open-source-can-lead-into-too-much-fragmentation-58221.14
+[70] https://www.tuxedocomputers.com/en/Infos/News/5-reasons-to-work-with-Linux.tuxedo
+"We already reported at the beginning of the year that there is a huge selection of Linux distributions. There are distributions that offer a really wide range of functions, or just the standard functions, as well as well-known and popular distributions, exotics, etc. There is a suitable Linux operating system for every need and every idea, and even old computers can be revitalized with Linux."
+[71] https://en.wikipedia.org/wiki/Fork_\(software_development\)
+[72] https://hai.stanford.edu/news/how-disruptive-deepseek-stanford-hai-faculty-discuss-chinas-new-model
+"Second, the demonstration that clever engineering and algorithmic innovation can bring down the capital requirements for serious AI systems means that less well-capitalized efforts in academia (and elsewhere) may be able to compete and contribute in some types of system building. Many of us thought that we would have to wait until the next generation of inexpensive AI hardware to democratize AI — this may still be the case. But even before that, we have the unexpected demonstration that software innovations can also be important sources of efficiency and reduced cost. Taken together, we can now imagine non-trivial and relevant real-world AI systems built by organizations with more modest resources."
+[73] https://en.wikipedia.org/wiki/Anthropic#Business_structure
+[74] https://en.wikipedia.org/wiki/OpenAI
+[75] https://www.forbes.com/sites/maryroeloffs/2025/01/27/does-deepseek-censor-its-answers-we-asked-5-questions-on-sensitive-china-topics/
+[76] https://techcrunch.com/2025/01/29/deepseeks-ai-avoids-answering-85-of-prompts-on-sensitive-topics-related-to-china/
+[77] https://interestingengineering.com/innovation/deepseek-fail-not-block-harmful-prompt
+[78] https://en.wikipedia.org/wiki/Algorithmic_transparency
+[79] https://en.wikipedia.org/wiki/Explainable_artificial_intelligence
+[80] https://techxplore.com/news/2025-01-silicon-valley-rattled-chinese-ai.html
+[81] https://en.wikipedia.org/wiki/Hugging_Face
+[82] https://www.nature.com/articles/d41586-025-00275-0
+[83] https://en.wikipedia.org/wiki/Pegasus_\(spyware\)#Use_by_country
+[84] https://en.wikipedia.org/wiki/Pandemic_prevention#Biosafety_technologies_and_biotechnology_regulation
+[85] https://en.wikipedia.org/wiki/Misinformation#Countermeasures
+[86] https://en.wikipedia.org/wiki/Community_Notes
+[87] https://commons.wikimedia.org/wiki/Category:Computer-assisted_classification_of_claims_and_arguments
+[88] https://en.wikipedia.org/wiki/Open-source_robotics
+[89] https://doi.org/10.1126%2Fscirobotics.abl6259
